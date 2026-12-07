@@ -103,8 +103,8 @@ null
 "name": "Думагете",
 "island": "о. Негрос",
 "ci": "2026-12-14",
-"co": "2026-12-23",
-"nights": 9,
+"co": "2026-12-20",
+"nights": 6,
 "coords": [
 9.3076,
 123.3087
@@ -129,7 +129,7 @@ null
 ],
 [
 "ср 16.12",
-"Работа. [Колокольня](Dumaguete Belfry), кампус [Силлимана](Silliman University), рынок у [Public Market](Dumaguete Public Market).",
+"Запасной день для визы. Если всё готово — [колокольня](Dumaguete Belfry), кампус [Силлимана](Silliman University), рынок [Public Market](Dumaguete Public Market).",
 null
 ],
 [
@@ -139,22 +139,12 @@ null
 ],
 [
 "пт 18.12",
-"Работа, вечером ужин на набережной.",
-null
-],
-[
-"сб 19.12",
 "[Водопад Касароро](Casaroro Falls Valencia): джипни до Валенсии ~₱30/чел, мототакси до водопада ~₱300, вход ~₱50/чел, ~330 ступенек.",
 "₱800"
 ],
 [
-"вс 20.12",
-"Отдых. По желанию [остров Апо](Apo Island) — туры от ~₱3 000 с человека, в бюджет не заложены.",
-null
-],
-[
-"пн 21.12 – вт 22.12",
-"Работа. 22.12 сборы и ранний отбой: автобус в 4:30.",
+"сб 19.12",
+"Работа, сборы. По желанию [остров Апо](Apo Island) — туры от ~₱3 000 с человека, в бюджет не заложены.",
 null
 ]
 ],
@@ -168,23 +158,23 @@ null
 "near": "центр, 350 м до набережной Ризаля",
 "prices": {
 "Booking": null,
-"Agoda": 282,
-"Trip.com": 286
+"Agoda": 197,
+"Trip.com": 196
 },
-"best": 282,
+"best": 196,
 "links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=5797966&checkin=2026-12-14&checkout=2026-12-23&adults=2&rooms=1&currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=25013748&checkIn=2026-12-14&checkOut=2026-12-23&adult=2&crn=1&curr=USD",
-"Booking": "https://www.booking.com/hotel/ph/henia.ru.html?checkin=2026-12-14&checkout=2026-12-23&group_adults=2&no_rooms=1&selected_currency=USD"
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=25013748&checkIn=2026-12-14&checkOut=2026-12-20&adult=2&crn=1&curr=USD",
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=5797966&checkin=2026-12-14&checkout=2026-12-20&adults=2&rooms=1&currency=USD",
+"Booking": "https://www.booking.com/hotel/ph/henia.ru.html?checkin=2026-12-14&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
 "В сводке отзывов: «надёжная горячая вода и Wi-Fi»",
 "Завтрак включён — меньше трат на еду",
-"Пешком до набережной, рынка и кафе"
+"Пешком до набережной, рынка и иммиграции"
 ],
 "cons": [
 "Номер 16 м² (номер 24 м² — примерно на $4 за ночь дороже)",
-"Без возврата, на Agoda остался последний номер",
+"Тариф без возврата",
 "На Booking на эти даты мест нет"
 ],
 "checks": {
@@ -203,18 +193,17 @@ null
 "near": "центр, 270 м до Силлимана",
 "prices": {
 "Booking": null,
-"Agoda": 242,
-"Trip.com": 260
+"Agoda": 167,
+"Trip.com": 169
 },
-"best": 242,
+"best": 167,
 "links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=10729764&checkin=2026-12-14&checkout=2026-12-23&adults=2&rooms=1&currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=22500453&checkIn=2026-12-14&checkOut=2026-12-23&adult=2&crn=1&curr=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=10729764&checkin=2026-12-14&checkout=2026-12-20&adults=2&rooms=1&currency=USD",
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=22500453&checkIn=2026-12-14&checkOut=2026-12-20&adult=2&crn=1&curr=USD"
 },
 "pros": [
 "Горячий душ в отзывах, «в центре, но не шумно»",
-"Бесплатная отмена до 11.12, оплата позже",
-"Дешевле всех: $242 за 9 ночей"
+"Дешевле всех: $167 за 6 ночей"
 ],
 "cons": [
 "Свободны только номера с двумя односпальными кроватями",
@@ -236,15 +225,14 @@ null
 "coords": "Koze Suites Dumaguete",
 "near": "2,2 км до центра, ближе к порту",
 "prices": {
-"Booking": 278,
-"Agoda": 296,
-"Trip.com": 449
+"Booking": 220,
+"Agoda": 204,
+"Trip.com": null
 },
-"best": 278,
+"best": 204,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/koze-suites.ru.html?checkin=2026-12-14&checkout=2026-12-23&group_adults=2&no_rooms=1&selected_currency=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=40148636&checkin=2026-12-14&checkout=2026-12-23&adults=2&rooms=1&currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=108792236&checkIn=2026-12-14&checkOut=2026-12-23&adult=2&crn=1&curr=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=40148636&checkin=2026-12-14&checkout=2026-12-20&adults=2&rooms=1&currency=USD",
+"Booking": "https://www.booking.com/hotel/ph/koze-suites.ru.html?checkin=2026-12-14&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
 "Просторные номера с рабочими столами",
@@ -266,12 +254,164 @@ null
 ]
 },
 {
+"id": "bacolod",
+"name": "Бакалод",
+"island": "о. Негрос",
+"ci": "2026-12-20",
+"co": "2026-12-26",
+"nights": 6,
+"coords": [
+10.6765,
+122.9509
+],
+"photos": [
+"bac_ruins",
+"bac_capitol",
+"bac_cathedral",
+"bac_silay",
+"bac_mambukal"
+],
+"lede": "«Город улыбок» по пути в Илоило: руины сахарного особняка, старинный Силай, горячие источники Мамбукал и рождественские огни у Капитолия.",
+"days": [
+[
+"вс 20.12",
+"Автобус Ceres из Думагете через Мабинай, ~6 ч. Вечером курица inasal на [Manokan Country](Manokan Country Bacolod).",
+null
+],
+[
+"пн 21.12",
+"Работа. Вечером рождественские огни у [озера Капитолия](Negros Occidental Provincial Capitol Lagoon) и [собор Сан-Себастьян](San Sebastian Cathedral Bacolod).",
+null
+],
+[
+"вт 22.12",
+"[The Ruins](The Ruins Talisay Negros Occidental) в Талисае — руины особняка 1920-х, лучше к закату (вход ~₱150/чел), Grab ~₱250 в одну сторону.",
+"₱800"
+],
+[
+"ср 23.12",
+"Работа, отдых.",
+null
+],
+[
+"чт 24.12",
+"Сочельник. Днём [Силай](Silay City): дом-музей [Balay Negrense](Balay Negrense Museum Silay) (~₱100/чел), пирожные в [El Ideal](El Ideal Bakery Silay). Джипни ~₱30/чел в одну сторону.",
+"₱400"
+],
+[
+"пт 25.12",
+"Рождество. По желанию [Мамбукал](Mambukal Mountain Resort): горячие источники и водопады (~₱100/чел + Grab), многие места открываются после обеда.",
+"₱800"
+]
+],
+"acts_php": 2000,
+"hotels": [
+{
+"name": "Le Chateau Residences",
+"rating": "Agoda 9,3 (802) · Booking 9,1 (369)",
+"size": "квартира с 2 спальнями и кухней",
+"coords": "10.650875,122.959861",
+"near": "тихий район на юге, ~3 км до центра (Grab ~₱150)",
+"prices": {
+"Booking": 134,
+"Agoda": 121,
+"Trip.com": null
+},
+"best": 121,
+"links": {
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=31488998&checkin=2026-12-20&checkout=2026-12-26&adults=2&rooms=1&currency=USD",
+"Booking": "https://www.booking.com/hotel/ph/le-chateau-residences.ru.html?checkin=2026-12-20&checkout=2026-12-26&group_adults=2&no_rooms=1&selected_currency=USD"
+},
+"pros": [
+"«Хороший кондиционер и горячий душ» в отзывах",
+"Тихо, своя кухня, чистота 9,4",
+"Самый дешёвый: $121 за 6 ночей"
+],
+"cons": [
+"До центра ~3 км — на Grab",
+"Wi-Fi 8,0 — для работы проверьте скорость в первый день",
+"В одном свежем отзыве неудобная кровать"
+],
+"checks": {
+"hot": "да",
+"wifi": "8,0",
+"ac": "да",
+"clean": "9,4",
+"quiet": "тихо"
+}
+},
+{
+"name": "The Suites at Calle Nueva",
+"rating": "Agoda 8,8 (2 526)",
+"size": "18 м², кровать queen",
+"coords": "The Suites at Calle Nueva Bacolod",
+"near": "центр, улица Calle Nueva",
+"prices": {
+"Booking": null,
+"Agoda": 130,
+"Trip.com": null
+},
+"best": 130,
+"links": {
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=256334&checkin=2026-12-20&checkout=2026-12-26&adults=2&rooms=1&currency=USD"
+},
+"pros": [
+"В сводке отзывов: «надёжная горячая вода и Wi-Fi»",
+"Центр: пешком до собора и кафе"
+],
+"cons": [
+"Номер 18 м²",
+"Только Agoda: на Trip.com цены на эти даты нет"
+],
+"checks": {
+"hot": "да",
+"wifi": "хороший",
+"ac": "да",
+"clean": "8,8",
+"quiet": "—"
+}
+},
+{
+"name": "Maharlika City Inn",
+"rating": "Agoda 9,0 (556)",
+"size": "12–13 м², кровать queen",
+"coords": "Maharlika City Inn Bacolod",
+"near": "центр, ~800 м до площади",
+"prices": {
+"Booking": null,
+"Agoda": 132,
+"Trip.com": 128
+},
+"best": 128,
+"links": {
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=124134532&checkIn=2026-12-20&checkOut=2026-12-26&adult=2&crn=1&curr=USD",
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=61863785&checkin=2026-12-20&checkout=2026-12-26&adults=2&rooms=1&currency=USD"
+},
+"pros": [
+"«Стабильная горячая вода» в отзывах",
+"Персонал 9,5, чистота 9,1"
+],
+"cons": [
+"Номер маленький, 12–13 м²",
+"На Booking нет"
+],
+"checks": {
+"hot": "да",
+"wifi": "—",
+"ac": "да",
+"clean": "9,1",
+"quiet": "—"
+}
+}
+]
+},
+{
 "id": "iloilo",
 "name": "Илоило",
 "island": "о. Панай",
-"ci": "2026-12-23",
+"ci": "2026-12-26",
 "co": "2027-01-02",
-"nights": 10,
+"nights": 7,
 "coords": [
 10.713,
 122.546
@@ -283,32 +423,27 @@ null
 "ilo_guimaras",
 "ilo_jaro"
 ],
-"lede": "Рождество и Новый год в городе испанских церквей: суп batchoy, остров манго Гимарас, салют на Esplanade.",
+"lede": "Новый год в городе испанских церквей: суп batchoy, остров манго Гимарас, салют на Esplanade.",
 "days": [
 [
-"ср 23.12",
-"Длинный переезд через Бакалод: автобус Ceres в ~4:30, паром OceanJet в 13:00 или 16:00. Вечер отдыха.",
-null
-],
-[
-"чт 24.12",
-"Сочельник: прогулка по [набережной Esplanade](Iloilo River Esplanade), вечерняя месса в [соборе Харо](Jaro Cathedral), ужин Noche Buena.",
-null
-],
-[
-"пт 25.12",
-"Рождество, день отдыха: многие кафе работают до обеда.",
-null
-],
-[
 "сб 26.12",
-"[Церковь Моло](Molo Church Iloilo) и суп в [Ted's La Paz Batchoy](Ted's Oldtimer La Paz Batchoy Iloilo) (~₱150).",
+"Паром OceanJet из Бакалода, ~1 ч. Вечер на [набережной Esplanade](Iloilo River Esplanade).",
+null
+],
+[
+"вс 27.12",
+"[Церковь Моло](Molo Church Iloilo), суп в [Ted's La Paz Batchoy](Ted's Oldtimer La Paz Batchoy Iloilo) (~₱150), вечером [собор Харо](Jaro Cathedral).",
 "₱400"
 ],
 [
 "пн 28.12",
 "[Церковь Миагао](Miagao Church) из списка ЮНЕСКО: автобус ~₱80/чел в одну сторону, ~1 ч.",
 "₱320"
+],
+[
+"вт 29.12",
+"Работа, отдых.",
+null
 ],
 [
 "ср 30.12",
@@ -336,16 +471,16 @@ null
 "near": "Мандурриао, ~600 м до Iloilo Business Park",
 "prices": {
 "Booking": null,
-"Agoda": 212,
+"Agoda": 151,
 "Trip.com": null
 },
-"best": 212,
+"best": 151,
 "links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=57157248&checkin=2026-12-23&checkout=2027-01-02&adults=2&rooms=1&currency=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=57157248&checkin=2026-12-26&checkout=2027-01-02&adults=2&rooms=1&currency=USD"
 },
 "pros": [
-"Дешевле всех хороших: $212 за 10 ночей",
-"Своя кухня, «отличный Wi-Fi», чистота 9,0",
+"Квартира с кухней за $151 на 7 ночей",
+"«Отличный Wi-Fi», чистота 9,0",
 "Рядом рестораны и Festive Walk"
 ],
 "cons": [
@@ -368,21 +503,20 @@ null
 "coords": "10.707941,122.545580",
 "near": "Avida/Zen Living, ~7 мин на Grab до центра Megaworld",
 "prices": {
-"Booking": 351,
+"Booking": 245,
 "Agoda": null,
 "Trip.com": null
 },
-"best": 351,
+"best": 245,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/sunset-suite.ru.html?checkin=2026-12-23&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=129458653&checkIn=2026-12-23&checkOut=2027-01-02&adult=2&crn=1&curr=USD"
+"Booking": "https://www.booking.com/hotel/ph/sunset-suite.ru.html?checkin=2026-12-26&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
 "Самая большая квартира — 37 м²",
 "Нагреватель в душе подтверждён, Wi-Fi 10"
 ],
 "cons": [
-"Дороже на $139: декабрь выйдет за 150 тыс. ₽",
+"Дороже на $94",
 "Рядом клуб: в отзыве соседнего отеля — музыка до полуночи"
 ],
 "checks": {
@@ -401,16 +535,15 @@ null
 "near": "старый центр, рядом улица Calle Real",
 "prices": {
 "Booking": null,
-"Agoda": 184,
-"Trip.com": 250
+"Agoda": 136,
+"Trip.com": null
 },
-"best": 184,
+"best": 136,
 "links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=247668&checkin=2026-12-23&checkout=2027-01-02&adults=2&rooms=1&currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=1284017&checkIn=2026-12-23&checkOut=2027-01-02&adult=2&crn=1&curr=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=247668&checkin=2026-12-26&checkout=2027-01-02&adults=2&rooms=1&currency=USD"
 },
 "pros": [
-"Самый дешёвый: $184 за 10 ночей",
+"Самый дешёвый: $136 за 7 ночей",
 "Обычный отель, стойка 24/7, 4 271 отзыв",
 "Пешком до старого центра и рынка"
 ],
@@ -1253,11 +1386,11 @@ null
 },
 {
 "id": "l4",
-"date": "ср 23.12",
+"date": "вс 20.12",
 "frm": "Думагете",
-"to": "Илоило",
-"dur": "~11 ч",
-"start": "выезд 4:30",
+"to": "Бакалод",
+"dur": "~6,5 ч",
+"start": "выезд ~7:00",
 "steps": [
 [
 "Трайсикл до [автовокзала Ceres](Ceres Bus Terminal Dumaguete)",
@@ -1272,7 +1405,24 @@ null
 200
 ],
 [
-"Такси от Bacolod South Terminal до порта BREDCO",
+"Grab от [Bacolod South Terminal](Ceres South Terminal Bacolod) до жилья",
+200
+]
+],
+"note": "Садитесь на утренний автобус, чтобы приехать засветло. Расписание и цены — по ссылке.",
+"src": "https://pamasahe.com/routes/bacolod-dumaguete-mabinay-ceres-liner-bus-schedule-fares",
+"total": 1500
+},
+{
+"id": "l4b",
+"date": "сб 26.12",
+"frm": "Бакалод",
+"to": "Илоило",
+"dur": "~2,5 ч",
+"start": "выезд 11:30",
+"steps": [
+[
+"Grab до порта [BREDCO](BREDCO Port Bacolod)",
 200
 ],
 [
@@ -1292,9 +1442,9 @@ null
 200
 ]
 ],
-"note": "Рейсы OceanJet Бакалод → Илоило: 5:45, 8:50, 13:00, 16:00. 23.12 перед Рождеством автобусы и паромы забиты — билет OceanJet купите на сайте заранее. Montenegro fastcraft ₱650/чел — та же цена, но норма багажа не опубликована.",
+"note": "Рейсы OceanJet Бакалод → Илоило: 5:45, 8:50, 13:00, 16:00. 26.12 после Рождества паромы забиты — билет купите на сайте заранее. Montenegro fastcraft ₱650/чел — та же цена, но норма багажа не опубликована.",
 "src": "https://www.oceanjet.net/",
-"total": 4100
+"total": 2800
 },
 {
 "id": "l5",
@@ -1572,6 +1722,10 @@ null
 "https://pamasahe.com/routes/caticlan-roxas-starlite-ferries-schedule-fares"
 ],
 [
+"Ceres Думагете → Бакалод через Мабинай",
+"https://pamasahe.com/routes/bacolod-dumaguete-mabinay-ceres-liner-bus-schedule-fares"
+],
+[
 "Atienza Батангас → Корон",
 "https://pamasahe.com/routes/batangas-coron-atienza-interisland-ferries-schedule-fares"
 ],
@@ -1617,11 +1771,11 @@ null
 "rows": [
 [
 "Жильё",
-725
+698
 ],
 [
 "Переезды с багажом",
-147
+150
 ],
 [
 "Виза",
@@ -1629,7 +1783,7 @@ null
 ],
 [
 "Экскурсии и входные",
-114
+144
 ],
 [
 "Еда (~₱1 000 в день на двоих)",
@@ -1648,8 +1802,8 @@ null
 45
 ]
 ],
-"total": 1692,
-"rub": 140405,
+"total": 1698,
+"rub": 140934,
 "limit_rub": 150000
 },
 {
@@ -1660,7 +1814,7 @@ null
 "rows": [
 [
 "Жильё",
-498
+499
 ],
 [
 "Переезды с багажом",
@@ -1672,7 +1826,7 @@ null
 ],
 [
 "Экскурсии и входные",
-222
+223
 ],
 [
 "Еда (~₱1 000 в день на двоих)",
@@ -1691,13 +1845,14 @@ null
 32
 ]
 ],
-"total": 1776,
-"rub": 147377,
+"total": 1779,
+"rub": 147657,
 "limit_rub": 150000
 }
 ],
 "pick": {
 "dumaguete": 0,
+"bacolod": 0,
 "iloilo": 0,
 "boracay": 0,
 "galera": 0,

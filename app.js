@@ -27,13 +27,15 @@ const CAP = {moal_sardines:"Сардины у Панагсамы",moal_turtle:"�
  pg_sabang:"Бухта Сабанг",pg_white:"Пляж White Beach",pg_tamaraw:"Водопад Тамарау",
  cor_kayangan:"Озеро Каянган",cor_twin:"Лагуна Twin Lagoon",cor_barracuda:"Озеро Барракуда",cor_tapyas:"Гора Тапьяс",cor_maquinit:"Источник Макинит",cor_town:"Корон вечером",
  eln_biglagoon:"Big Lagoon",eln_smalllagoon:"Small Lagoon",eln_bacuit:"Залив Бакуит",eln_nacpan:"Пляж Накпан",eln_corong:"Пляж Коронг-Коронг",eln_town:"Эль-Нидо",
+ bac_ruins:"Руины The Ruins",bac_capitol:"Озеро у Капитолия",bac_cathedral:"Собор Сан-Себастьян",bac_silay:"Balay Negrense в Силае",bac_mambukal:"Источники Мамбукал",
  mnl_intramuros:"Интрамурос",mnl_santiago:"Форт Сантьяго",mnl_agustin:"Церковь Сан-Агустин",mnl_binondo:"Чайнатаун Бинондо",mnl_museum:"Национальный музей",mnl_bay:"Манильский залив"};
 // короткая строка билета: значок, перевозчики, когда выезжать
 const LEG = {
   l1:["🚌","Автобус Ceres и паром Lite Ferries","выезд 8:30, паром в 14:00"],
   l2:["⛴","Паром OceanJet","15:20, в пути 1 ч 40 мин"],
   l3:["⛴","Паром Montenegro","10:00 или 14:00, в пути 2 ч"],
-  l4:["🚌","Автобус Ceres до Бакалода и паром OceanJet","выезд 4:30, паром в 13:00 или 16:00"],
+  l4:["🚌","Автобус Ceres через Мабинай","выезд ~7:00, в пути ~6 ч"],
+  l4b:["⛴","Паром OceanJet","13:00 или 16:00, в пути ~1 ч"],
   l5:["🚌","Автобус Ceres до Катиклана и лодка","выезд 7:00, в пути ~7,5 ч"],
   l6:["⛴","Паром Starlite до Роксаса и автобус","выезд 7:00, в пути 9–10 ч"],
   l7:["🚢","Паром до Батангаса и корабль Atienza","корабль в 18:00, ночь на борту"],

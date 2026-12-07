@@ -1,350 +1,380 @@
 {
-"moal_sardines": {
-"page": "https://commons.wikimedia.org/wiki/File:Sardine_run_over_seafloor_in_Moalboal_06.jpg",
-"author": "Iampjanz",
-"license": "CC BY-SA 4.0",
-"title": "File:Sardine run over seafloor in Moalboal 06.jpg"
-},
-"moal_turtle": {
-"page": "https://commons.wikimedia.org/wiki/File:Sea_Turtle_in_Moalboal_4.jpg",
-"author": "Iampjanz",
-"license": "CC BY-SA 4.0",
-"title": "File:Sea Turtle in Moalboal 4.jpg"
-},
-"moal_kawasan": {
-"page": "https://commons.wikimedia.org/wiki/File:Kawasan_Falls,_Cebu,_Philippines1.jpg",
-"author": "Andrewhaimerl",
-"license": "CC BY 4.0",
-"title": "File:Kawasan Falls, Cebu, Philippines1.jpg"
-},
-"moal_pescador": {
-"page": "https://commons.wikimedia.org/wiki/File:Pescador_Island.JPG",
-"author": "P199",
-"license": "CC BY-SA 4.0",
-"title": "File:Pescador Island.JPG"
-},
-"pang_choco": {
-"page": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_-_edit.jpg",
-"author": "Ramir Borja\nderivative work: MrPanyGoff",
-"license": "CC BY-SA 3.0",
-"title": "File:Chocolate Hills - edit.jpg"
-},
-"pang_tarsier": {
-"page": "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol_2.jpg",
-"author": "Charles J. Sharp",
-"license": "CC BY-SA 4.0",
-"title": "File:Philippine tarsier (Carlito syrichta fraterculus) Bohol 2.jpg"
-},
-"pang_loboc": {
-"page": "https://commons.wikimedia.org/wiki/File:Loboc_River,_Loboc_Poblacion_with_church_(Loboc,_Bohol;_01-12-2023).jpg",
-"author": "Patrickroque01",
-"license": "CC BY-SA 4.0",
-"title": "File:Loboc River, Loboc Poblacion with church (Loboc, Bohol; 01-12-2023).jpg"
-},
-"pang_cave": {
-"page": "https://commons.wikimedia.org/wiki/File:Hinagdanan_cave,_Bohol.jpg",
-"author": "Qaalvin",
-"license": "CC BY-SA 3.0",
-"title": "File:Hinagdanan cave, Bohol.jpg"
-},
-"siq_cambugahay": {
-"page": "https://commons.wikimedia.org/wiki/File:Cambugahay_Falls_01.JPG",
-"author": "Lawrence Ruiz",
-"license": "CC BY-SA 4.0",
-"title": "File:Cambugahay Falls 01.JPG"
-},
-"siq_lazi": {
-"page": "https://commons.wikimedia.org/wiki/File:Lazi_Church_of_Siquijor.jpg",
-"author": "Djhal107",
-"license": "CC BY-SA 4.0",
-"title": "File:Lazi Church of Siquijor.jpg"
-},
-"siq_balete": {
-"page": "https://commons.wikimedia.org/wiki/File:Enchanted_Balete_Tree_in_Lazi.JPG",
-"author": "Lawrence Ruiz",
-"license": "CC BY-SA 4.0",
-"title": "File:Enchanted Balete Tree in Lazi.JPG"
-},
-"siq_salagdoong": {
-"page": "https://commons.wikimedia.org/wiki/File:Salagdoong_Beach_Siquijor-Daylight.jpg",
-"author": "Genpasaporte2",
-"license": "CC BY-SA 4.0",
-"title": "File:Salagdoong Beach Siquijor-Daylight.jpg"
-},
-"siq_paliton": {
-"page": "https://commons.wikimedia.org/wiki/File:Paliton_Beach,_Siquijor,_Philippines.JPG",
-"author": "Checawey",
-"license": "CC BY-SA 3.0",
-"title": "File:Paliton Beach, Siquijor, Philippines.JPG"
-},
-"siq_sanjuan": {
-"page": "https://commons.wikimedia.org/wiki/File:San_Juan,_Siquijor_02.jpg",
-"author": "Lawrence Ruiz",
-"license": "CC BY-SA 4.0",
-"title": "File:San Juan, Siquijor 02.jpg"
-},
-"dum_rizal": {
-"page": "https://commons.wikimedia.org/wiki/File:Monument_of_Dr._Jose_Rizal_in_Dumaguete_City_09.jpg",
-"author": "Iampjanz",
-"license": "CC BY-SA 4.0",
-"title": "File:Monument of Dr. Jose Rizal in Dumaguete City 09.jpg"
-},
-"dum_apo": {
-"page": "https://commons.wikimedia.org/wiki/File:Sea_Turtle_in_Apo_Island.jpg",
-"author": "Anna Varona",
-"license": "CC BY 4.0",
-"title": "File:Sea Turtle in Apo Island.jpg"
-},
-"dum_belfry": {
-"page": "https://commons.wikimedia.org/wiki/File:Dumaguete_Church_and_Belfry_in_1891.jpg",
-"author": "Unknown, Published in 1891. Photoshopped by the uploader to remove some blemishe",
-"license": "Public domain",
-"title": "File:Dumaguete Church and Belfry in 1891.jpg"
-},
-"dum_silliman": {
-"page": "https://commons.wikimedia.org/wiki/File:Silliman_University_historical_marker_vicinity_-_1.jpg",
-"author": "Eugene Alvin Villar (seav)",
-"license": "CC BY-SA 4.0",
-"title": "File:Silliman University historical marker vicinity - 1.jpg"
-},
-"ilo_esplanade": {
-"page": "https://commons.wikimedia.org/wiki/File:Iloilo_River_Esplanade_signage.jpg",
-"author": "Constantine Agustin",
-"license": "CC BY-SA 2.0",
-"title": "File:Iloilo River Esplanade signage.jpg"
-},
-"ilo_molo": {
-"page": "https://commons.wikimedia.org/wiki/File:Molo_Church_(Molo,_Iloilo_City;_04-03-2024).jpg",
-"author": "Patrickroque01",
-"license": "CC BY-SA 4.0",
-"title": "File:Molo Church (Molo, Iloilo City; 04-03-2024).jpg"
-},
-"ilo_miagao": {
-"page": "https://commons.wikimedia.org/wiki/File:Miagao_Church_(Santo_Tom%C3%A1s_de_Villanueva_Parish_Church).jpg",
-"author": "Christopher Andres",
-"license": "CC BY-SA 4.0",
-"title": "File:Miagao Church (Santo Tomás de Villanueva Parish Church).jpg"
-},
-"ilo_guimaras": {
-"page": "https://commons.wikimedia.org/wiki/File:Church_at_Trappist_Monastery_Guimaras.jpg",
-"author": "Iloilo Wanderer",
-"license": "CC BY-SA 3.0",
-"title": "File:Church at Trappist Monastery Guimaras.jpg"
-},
-"ilo_jaro": {
-"page": "https://commons.wikimedia.org/wiki/File:Jaro_Cathedral,_Iloilo_City,_Aug_2024_(2).jpg",
-"author": "Ralff Nestor Nacor",
-"license": "CC BY-SA 4.0",
-"title": "File:Jaro Cathedral, Iloilo City, Aug 2024 (2).jpg"
-},
-"bor_white": {
-"page": "https://commons.wikimedia.org/wiki/File:Boracay_White_Beach.png",
-"author": "Jhun Sacapano",
-"license": "CC BY-SA 4.0",
-"title": "File:Boracay White Beach.png"
-},
-"bor_puka": {
-"page": "https://commons.wikimedia.org/wiki/File:Puka_beach,_boracay_island.jpg",
-"author": "Tirakatol",
-"license": "CC BY-SA 4.0",
-"title": "File:Puka beach, boracay island.jpg"
-},
-"bor_luho": {
-"page": "https://commons.wikimedia.org/wiki/File:Boracay_view_from_Mount_Luho_2012-10-27.jpg",
-"author": "LMP 2001",
-"license": "CC BY-SA 4.0",
-"title": "File:Boracay view from Mount Luho 2012-10-27.jpg"
-},
-"bor_paraw": {
-"page": "https://commons.wikimedia.org/wiki/File:Paraw_sailboats_in_Boracay_2.jpg",
-"author": "The Wandering Angel",
-"license": "CC BY 2.0",
-"title": "File:Paraw sailboats in Boracay 2.jpg"
-},
-"bor_bulabog": {
-"page": "https://commons.wikimedia.org/wiki/File:Bulabog_Beach_Boracay_-_panoramio.jpg",
-"author": "Tuderna",
-"license": "CC BY 3.0",
-"title": "File:Bulabog Beach Boracay - panoramio.jpg"
-},
-"pg_sabang": {
-"page": "https://commons.wikimedia.org/wiki/File:Sabang_-_Puerto_Galera_-_la_Spiaggia_-_panoramio.jpg",
-"author": "Andrea Albini",
-"license": "CC BY-SA 3.0",
-"title": "File:Sabang - Puerto Galera - la Spiaggia - panoramio.jpg"
-},
-"pg_white": {
-"page": "https://commons.wikimedia.org/wiki/File:PH_-_Puerto_Galera_-_White_Beach_2.jpg",
-"author": "Eugene Alvin Villar (Seav)",
-"license": "CC BY-SA 4.0",
-"title": "File:PH - Puerto Galera - White Beach 2.jpg"
-},
-"pg_tamaraw": {
-"page": "https://commons.wikimedia.org/wiki/File:Tamaraw_Falls,_Puerto_Galera.jpg",
-"author": "ChadsVlog",
-"license": "CC BY 3.0",
-"title": "File:Tamaraw Falls, Puerto Galera.jpg"
-},
-"cor_kayangan": {
-"page": "https://commons.wikimedia.org/wiki/File:Kayangan_Lake,_Coron_Island.jpg",
-"author": "Lyndon Aguila",
-"license": "CC BY-SA 4.0",
-"title": "File:Kayangan Lake, Coron Island.jpg"
-},
-"cor_twin": {
-"page": "https://commons.wikimedia.org/wiki/File:Twin_Lagoon_Coron_Palawan.jpg",
-"author": "Franz C. Trinidad",
-"license": "CC BY-SA 4.0",
-"title": "File:Twin Lagoon Coron Palawan.jpg"
-},
-"cor_barracuda": {
-"page": "https://commons.wikimedia.org/wiki/File:Barracuda_Lake_(Coron,_Palawan;_03-17-2024).jpg",
-"author": "Patrickroque01",
-"license": "CC BY-SA 4.0",
-"title": "File:Barracuda Lake (Coron, Palawan; 03-17-2024).jpg"
-},
-"cor_tapyas": {
-"page": "https://commons.wikimedia.org/wiki/File:Mount_Tapyas_(Coron,_Palawan;_03-16-2024).jpg",
-"author": "Patrickroque01",
-"license": "CC BY-SA 4.0",
-"title": "File:Mount Tapyas (Coron, Palawan; 03-16-2024).jpg"
-},
-"cor_town": {
-"page": "https://commons.wikimedia.org/wiki/File:Coron_Town_Proper_night_view_(Coron,_Palawan;_03-16-2024).jpg",
-"author": "Patrickroque01",
-"license": "CC BY-SA 4.0",
-"title": "File:Coron Town Proper night view (Coron, Palawan; 03-16-2024).jpg"
-},
-"eln_biglagoon": {
-"page": "https://commons.wikimedia.org/wiki/File:Big_Lagoon_at_El_Nido,_Palawan,_Philippines.jpg",
-"author": "Marciano Villavito",
-"license": "CC BY-SA 4.0",
-"title": "File:Big Lagoon at El Nido, Palawan, Philippines.jpg"
-},
-"eln_smalllagoon": {
-"page": "https://commons.wikimedia.org/wiki/File:Small_Lagoon,_El_Nido,_Philippines_(36957476521).jpg",
-"author": "Fabio Achilli from Milano, Italy",
-"license": "CC BY 2.0",
-"title": "File:Small Lagoon, El Nido, Philippines (36957476521).jpg"
-},
-"eln_bacuit": {
-"page": "https://commons.wikimedia.org/wiki/File:Island_lagoon_in_Bacuit_Bay,_El_Nido,_Palawan,_Philippines.jpg",
-"author": "Vyacheslav Argenberg",
-"license": "CC BY 4.0",
-"title": "File:Island lagoon in Bacuit Bay, El Nido, Palawan, Philippines.jpg"
-},
-"eln_nacpan": {
-"page": "https://commons.wikimedia.org/wiki/File:Nacpan_Beach,_El_Nido,_Philippines_(37099953655).jpg",
-"author": "Fabio Achilli from Milano, Italy",
-"license": "CC BY 2.0",
-"title": "File:Nacpan Beach, El Nido, Philippines (37099953655).jpg"
-},
-"eln_corong": {
-"page": "https://commons.wikimedia.org/wiki/File:Corong_Corong,_El_Nido,_Palawan_Island,_Philippines.jpg",
-"author": "Vyacheslav Argenberg",
-"license": "CC BY 4.0",
-"title": "File:Corong Corong, El Nido, Palawan Island, Philippines.jpg"
-},
-"eln_town": {
-"page": "https://commons.wikimedia.org/wiki/File:El_Nido_town_-_ElNido2132.jpg",
-"author": "lumoplank",
-"license": "CC0",
-"title": "File:El Nido town - ElNido2132.jpg"
-},
-"mnl_intramuros": {
-"page": "https://commons.wikimedia.org/wiki/File:Manila,_Intramuros,_Philippines.jpg",
-"author": "Vyacheslav Argenberg",
-"license": "CC BY 4.0",
-"title": "File:Manila, Intramuros, Philippines.jpg"
-},
-"mnl_santiago": {
-"page": "https://commons.wikimedia.org/wiki/File:Fuerte_de_Santiago,_Manila,_Filipinas,_2023-08-26,_DD_30.jpg",
-"author": "Diego Delso",
-"license": "CC BY-SA 4.0",
-"title": "File:Fuerte de Santiago, Manila, Filipinas, 2023-08-26, DD 30.jpg"
-},
-"mnl_agustin": {
-"page": "https://commons.wikimedia.org/wiki/File:Museo_de_la_iglesia_de_San_Agust%C3%ADn,_Manila,_Filipinas,_2023-08-27,_DD_91-93_HDR.jpg",
-"author": "Diego Delso",
-"license": "CC BY-SA 4.0",
-"title": "File:Museo de la iglesia de San Agustín, Manila, Filipinas, 2023-08-27, DD 91-93 HDR.jpg"
-},
-"mnl_binondo": {
-"page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Binondo,_Manila,_Filipinas,_2023-08-26,_DD_16-18_HDR.jpg",
-"author": "Diego Delso",
-"license": "CC BY-SA 4.0",
-"title": "File:Iglesia de Binondo, Manila, Filipinas, 2023-08-26, DD 16-18 HDR.jpg"
-},
-"mnl_museum": {
-"page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Fine_Arts_(Ermita,_Manila)(06-19-2024).jpg",
-"author": "PhiliptheNumber1",
-"license": "CC BY 4.0",
-"title": "File:National Museum of Fine Arts (Ermita, Manila)(06-19-2024).jpg"
-},
-"mnl_bay": {
-"page": "https://commons.wikimedia.org/wiki/File:Manila_Bay,_Sunset,_Philippines.jpg",
-"author": "Vyacheslav Argenberg",
-"license": "CC BY 4.0",
-"title": "File:Manila Bay, Sunset, Philippines.jpg"
-},
-"tr_oceanjet": {
-"page": "https://commons.wikimedia.org/wiki/File:Near-empty_OceanJet_vessel_during_the_COVID-19_pandemic.jpg",
-"author": "Howhontanozaz",
-"license": "CC BY-SA 4.0",
-"title": "File:Near-empty OceanJet vessel during the COVID-19 pandemic.jpg"
-},
-"tr_montenegro": {
-"page": "https://commons.wikimedia.org/wiki/File:Zamboanga_Port,_Montenegro_Lines_ferries_(Zamboanga_City;_10-11-2023).jpg",
-"author": "Patrickroque01",
-"license": "CC BY-SA 4.0",
-"title": "File:Zamboanga Port, Montenegro Lines ferries (Zamboanga City; 10-11-2023).jpg"
-},
-"tr_ceres": {
-"page": "https://commons.wikimedia.org/wiki/File:Ceres_liner_5604.jpg",
-"author": "Kingprince2424",
-"license": "CC0",
-"title": "File:Ceres liner 5604.jpg"
-},
-"tr_tricycle": {
-"page": "https://commons.wikimedia.org/wiki/File:Tricycle-Philippines-Dumaguete.JPG",
-"author": "Wtmitchell  (talk) (earlier Boracay Bill)",
-"license": "Public domain",
-"title": "File:Tricycle-Philippines-Dumaguete.JPG"
-},
-"tr_jeepney": {
-"page": "https://commons.wikimedia.org/wiki/File:Manila,_Jeepney,_Philippines.jpg",
-"author": "Vyacheslav Argenberg",
-"license": "CC BY 4.0",
-"title": "File:Manila, Jeepney, Philippines.jpg"
-},
-"tr_bangka": {
-"page": "https://commons.wikimedia.org/wiki/File:Malapascua_(island),_Traditional_Philippine_boat,_Bangka_boat,_Philippines.jpg",
-"author": "Vyacheslav Argenberg",
-"license": "CC BY 4.0",
-"title": "File:Malapascua (island), Traditional Philippine boat, Bangka boat, Philippines.jpg"
-},
-"moal_panagsama": {
-"page": "https://commons.wikimedia.org/wiki/File:Sea_floor_in_Panagsama_Beach,_Moalboal_04.jpg",
-"author": "Iampjanz",
-"license": "CC BY-SA 4.0",
-"title": "File:Sea floor in Panagsama Beach, Moalboal 04.jpg"
-},
-"pang_alona": {
-"page": "https://commons.wikimedia.org/wiki/File:Alona_Beach_Bohol.jpg",
-"author": "P199",
-"license": "CC BY-SA 3.0",
-"title": "File:Alona Beach Bohol.jpg"
-},
-"pang_balicasag": {
-"page": "https://commons.wikimedia.org/wiki/File:Balicasag_Reef.jpg",
-"author": "Thomas Brown",
-"license": "CC BY 2.0",
-"title": "File:Balicasag Reef.jpg"
-},
-"cor_maquinit": {
-"page": "https://commons.wikimedia.org/wiki/File:Maquinit_Hotspring_-_Mainit_na_Bukal_ng_Maquinit_-_Hotspring_in_Coron,_Palawan,_Philippines.jpg",
-"author": "Paul Christian B. Yang-ed",
-"license": "CC BY-SA 4.0",
-"title": "File:Maquinit Hotspring - Mainit na Bukal ng Maquinit - Hotspring in Coron, Palawan, Philippines.jpg"
-}
+ "moal_sardines": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sardine_run_over_seafloor_in_Moalboal_06.jpg",
+  "author": "Iampjanz",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Sardine run over seafloor in Moalboal 06.jpg"
+ },
+ "moal_turtle": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sea_Turtle_in_Moalboal_4.jpg",
+  "author": "Iampjanz",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Sea Turtle in Moalboal 4.jpg"
+ },
+ "moal_kawasan": {
+  "page": "https://commons.wikimedia.org/wiki/File:Kawasan_Falls,_Cebu,_Philippines1.jpg",
+  "author": "Andrewhaimerl",
+  "license": "CC BY 4.0",
+  "title": "File:Kawasan Falls, Cebu, Philippines1.jpg"
+ },
+ "moal_pescador": {
+  "page": "https://commons.wikimedia.org/wiki/File:Pescador_Island.JPG",
+  "author": "P199",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Pescador Island.JPG"
+ },
+ "pang_choco": {
+  "page": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_-_edit.jpg",
+  "author": "Ramir Borja\nderivative work: MrPanyGoff",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Chocolate Hills - edit.jpg"
+ },
+ "pang_tarsier": {
+  "page": "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol_2.jpg",
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Philippine tarsier (Carlito syrichta fraterculus) Bohol 2.jpg"
+ },
+ "pang_loboc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Loboc_River,_Loboc_Poblacion_with_church_(Loboc,_Bohol;_01-12-2023).jpg",
+  "author": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Loboc River, Loboc Poblacion with church (Loboc, Bohol; 01-12-2023).jpg"
+ },
+ "pang_cave": {
+  "page": "https://commons.wikimedia.org/wiki/File:Hinagdanan_cave,_Bohol.jpg",
+  "author": "Qaalvin",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Hinagdanan cave, Bohol.jpg"
+ },
+ "siq_cambugahay": {
+  "page": "https://commons.wikimedia.org/wiki/File:Cambugahay_Falls_01.JPG",
+  "author": "Lawrence Ruiz",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Cambugahay Falls 01.JPG"
+ },
+ "siq_lazi": {
+  "page": "https://commons.wikimedia.org/wiki/File:Lazi_Church_of_Siquijor.jpg",
+  "author": "Djhal107",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Lazi Church of Siquijor.jpg"
+ },
+ "siq_balete": {
+  "page": "https://commons.wikimedia.org/wiki/File:Enchanted_Balete_Tree_in_Lazi.JPG",
+  "author": "Lawrence Ruiz",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Enchanted Balete Tree in Lazi.JPG"
+ },
+ "siq_salagdoong": {
+  "page": "https://commons.wikimedia.org/wiki/File:Salagdoong_Beach_Siquijor-Daylight.jpg",
+  "author": "Genpasaporte2",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Salagdoong Beach Siquijor-Daylight.jpg"
+ },
+ "siq_paliton": {
+  "page": "https://commons.wikimedia.org/wiki/File:Paliton_Beach,_Siquijor,_Philippines.JPG",
+  "author": "Checawey",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Paliton Beach, Siquijor, Philippines.JPG"
+ },
+ "siq_sanjuan": {
+  "page": "https://commons.wikimedia.org/wiki/File:San_Juan,_Siquijor_02.jpg",
+  "author": "Lawrence Ruiz",
+  "license": "CC BY-SA 4.0",
+  "title": "File:San Juan, Siquijor 02.jpg"
+ },
+ "dum_rizal": {
+  "page": "https://commons.wikimedia.org/wiki/File:Monument_of_Dr._Jose_Rizal_in_Dumaguete_City_09.jpg",
+  "author": "Iampjanz",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Monument of Dr. Jose Rizal in Dumaguete City 09.jpg"
+ },
+ "dum_apo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sea_Turtle_in_Apo_Island.jpg",
+  "author": "Anna Varona",
+  "license": "CC BY 4.0",
+  "title": "File:Sea Turtle in Apo Island.jpg"
+ },
+ "dum_belfry": {
+  "page": "https://commons.wikimedia.org/wiki/File:Dumaguete_Church_and_Belfry_in_1891.jpg",
+  "author": "Unknown, Published in 1891. Photoshopped by the uploader to remove some blemishe",
+  "license": "Public domain",
+  "title": "File:Dumaguete Church and Belfry in 1891.jpg"
+ },
+ "dum_silliman": {
+  "page": "https://commons.wikimedia.org/wiki/File:Silliman_University_historical_marker_vicinity_-_1.jpg",
+  "author": "Eugene Alvin Villar (seav)",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Silliman University historical marker vicinity - 1.jpg"
+ },
+ "ilo_esplanade": {
+  "page": "https://commons.wikimedia.org/wiki/File:Iloilo_River_Esplanade_signage.jpg",
+  "author": "Constantine Agustin",
+  "license": "CC BY-SA 2.0",
+  "title": "File:Iloilo River Esplanade signage.jpg"
+ },
+ "ilo_molo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Molo_Church_(Molo,_Iloilo_City;_04-03-2024).jpg",
+  "author": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Molo Church (Molo, Iloilo City; 04-03-2024).jpg"
+ },
+ "ilo_miagao": {
+  "page": "https://commons.wikimedia.org/wiki/File:Miagao_Church_(Santo_Tom%C3%A1s_de_Villanueva_Parish_Church).jpg",
+  "author": "Christopher Andres",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Miagao Church (Santo Tomás de Villanueva Parish Church).jpg"
+ },
+ "ilo_guimaras": {
+  "page": "https://commons.wikimedia.org/wiki/File:Church_at_Trappist_Monastery_Guimaras.jpg",
+  "author": "Iloilo Wanderer",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Church at Trappist Monastery Guimaras.jpg"
+ },
+ "ilo_jaro": {
+  "page": "https://commons.wikimedia.org/wiki/File:Jaro_Cathedral,_Iloilo_City,_Aug_2024_(2).jpg",
+  "author": "Ralff Nestor Nacor",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Jaro Cathedral, Iloilo City, Aug 2024 (2).jpg"
+ },
+ "bor_white": {
+  "page": "https://commons.wikimedia.org/wiki/File:Boracay_White_Beach.png",
+  "author": "Jhun Sacapano",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Boracay White Beach.png"
+ },
+ "bor_puka": {
+  "page": "https://commons.wikimedia.org/wiki/File:Puka_beach,_boracay_island.jpg",
+  "author": "Tirakatol",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Puka beach, boracay island.jpg"
+ },
+ "bor_luho": {
+  "page": "https://commons.wikimedia.org/wiki/File:Boracay_view_from_Mount_Luho_2012-10-27.jpg",
+  "author": "LMP 2001",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Boracay view from Mount Luho 2012-10-27.jpg"
+ },
+ "bor_paraw": {
+  "page": "https://commons.wikimedia.org/wiki/File:Paraw_sailboats_in_Boracay_2.jpg",
+  "author": "The Wandering Angel",
+  "license": "CC BY 2.0",
+  "title": "File:Paraw sailboats in Boracay 2.jpg"
+ },
+ "bor_bulabog": {
+  "page": "https://commons.wikimedia.org/wiki/File:Bulabog_Beach_Boracay_-_panoramio.jpg",
+  "author": "Tuderna",
+  "license": "CC BY 3.0",
+  "title": "File:Bulabog Beach Boracay - panoramio.jpg"
+ },
+ "pg_sabang": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sabang_-_Puerto_Galera_-_la_Spiaggia_-_panoramio.jpg",
+  "author": "Andrea Albini",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Sabang - Puerto Galera - la Spiaggia - panoramio.jpg"
+ },
+ "pg_white": {
+  "page": "https://commons.wikimedia.org/wiki/File:PH_-_Puerto_Galera_-_White_Beach_2.jpg",
+  "author": "Eugene Alvin Villar (Seav)",
+  "license": "CC BY-SA 4.0",
+  "title": "File:PH - Puerto Galera - White Beach 2.jpg"
+ },
+ "pg_tamaraw": {
+  "page": "https://commons.wikimedia.org/wiki/File:Tamaraw_Falls,_Puerto_Galera.jpg",
+  "author": "ChadsVlog",
+  "license": "CC BY 3.0",
+  "title": "File:Tamaraw Falls, Puerto Galera.jpg"
+ },
+ "cor_kayangan": {
+  "page": "https://commons.wikimedia.org/wiki/File:Kayangan_Lake,_Coron_Island.jpg",
+  "author": "Lyndon Aguila",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Kayangan Lake, Coron Island.jpg"
+ },
+ "cor_twin": {
+  "page": "https://commons.wikimedia.org/wiki/File:Twin_Lagoon_Coron_Palawan.jpg",
+  "author": "Franz C. Trinidad",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Twin Lagoon Coron Palawan.jpg"
+ },
+ "cor_barracuda": {
+  "page": "https://commons.wikimedia.org/wiki/File:Barracuda_Lake_(Coron,_Palawan;_03-17-2024).jpg",
+  "author": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Barracuda Lake (Coron, Palawan; 03-17-2024).jpg"
+ },
+ "cor_tapyas": {
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Tapyas_(Coron,_Palawan;_03-16-2024).jpg",
+  "author": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Mount Tapyas (Coron, Palawan; 03-16-2024).jpg"
+ },
+ "cor_town": {
+  "page": "https://commons.wikimedia.org/wiki/File:Coron_Town_Proper_night_view_(Coron,_Palawan;_03-16-2024).jpg",
+  "author": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Coron Town Proper night view (Coron, Palawan; 03-16-2024).jpg"
+ },
+ "eln_biglagoon": {
+  "page": "https://commons.wikimedia.org/wiki/File:Big_Lagoon_at_El_Nido,_Palawan,_Philippines.jpg",
+  "author": "Marciano Villavito",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Big Lagoon at El Nido, Palawan, Philippines.jpg"
+ },
+ "eln_smalllagoon": {
+  "page": "https://commons.wikimedia.org/wiki/File:Small_Lagoon,_El_Nido,_Philippines_(36957476521).jpg",
+  "author": "Fabio Achilli from Milano, Italy",
+  "license": "CC BY 2.0",
+  "title": "File:Small Lagoon, El Nido, Philippines (36957476521).jpg"
+ },
+ "eln_bacuit": {
+  "page": "https://commons.wikimedia.org/wiki/File:Island_lagoon_in_Bacuit_Bay,_El_Nido,_Palawan,_Philippines.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "title": "File:Island lagoon in Bacuit Bay, El Nido, Palawan, Philippines.jpg"
+ },
+ "eln_nacpan": {
+  "page": "https://commons.wikimedia.org/wiki/File:Nacpan_Beach,_El_Nido,_Philippines_(37099953655).jpg",
+  "author": "Fabio Achilli from Milano, Italy",
+  "license": "CC BY 2.0",
+  "title": "File:Nacpan Beach, El Nido, Philippines (37099953655).jpg"
+ },
+ "eln_corong": {
+  "page": "https://commons.wikimedia.org/wiki/File:Corong_Corong,_El_Nido,_Palawan_Island,_Philippines.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "title": "File:Corong Corong, El Nido, Palawan Island, Philippines.jpg"
+ },
+ "eln_town": {
+  "page": "https://commons.wikimedia.org/wiki/File:El_Nido_town_-_ElNido2132.jpg",
+  "author": "lumoplank",
+  "license": "CC0",
+  "title": "File:El Nido town - ElNido2132.jpg"
+ },
+ "mnl_intramuros": {
+  "page": "https://commons.wikimedia.org/wiki/File:Manila,_Intramuros,_Philippines.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "title": "File:Manila, Intramuros, Philippines.jpg"
+ },
+ "mnl_santiago": {
+  "page": "https://commons.wikimedia.org/wiki/File:Fuerte_de_Santiago,_Manila,_Filipinas,_2023-08-26,_DD_30.jpg",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Fuerte de Santiago, Manila, Filipinas, 2023-08-26, DD 30.jpg"
+ },
+ "mnl_agustin": {
+  "page": "https://commons.wikimedia.org/wiki/File:Museo_de_la_iglesia_de_San_Agust%C3%ADn,_Manila,_Filipinas,_2023-08-27,_DD_91-93_HDR.jpg",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Museo de la iglesia de San Agustín, Manila, Filipinas, 2023-08-27, DD 91-93 HDR.jpg"
+ },
+ "mnl_binondo": {
+  "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Binondo,_Manila,_Filipinas,_2023-08-26,_DD_16-18_HDR.jpg",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Iglesia de Binondo, Manila, Filipinas, 2023-08-26, DD 16-18 HDR.jpg"
+ },
+ "mnl_museum": {
+  "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Fine_Arts_(Ermita,_Manila)(06-19-2024).jpg",
+  "author": "PhiliptheNumber1",
+  "license": "CC BY 4.0",
+  "title": "File:National Museum of Fine Arts (Ermita, Manila)(06-19-2024).jpg"
+ },
+ "mnl_bay": {
+  "page": "https://commons.wikimedia.org/wiki/File:Manila_Bay,_Sunset,_Philippines.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "title": "File:Manila Bay, Sunset, Philippines.jpg"
+ },
+ "tr_oceanjet": {
+  "page": "https://commons.wikimedia.org/wiki/File:Near-empty_OceanJet_vessel_during_the_COVID-19_pandemic.jpg",
+  "author": "Howhontanozaz",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Near-empty OceanJet vessel during the COVID-19 pandemic.jpg"
+ },
+ "tr_montenegro": {
+  "page": "https://commons.wikimedia.org/wiki/File:Zamboanga_Port,_Montenegro_Lines_ferries_(Zamboanga_City;_10-11-2023).jpg",
+  "author": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Zamboanga Port, Montenegro Lines ferries (Zamboanga City; 10-11-2023).jpg"
+ },
+ "tr_ceres": {
+  "page": "https://commons.wikimedia.org/wiki/File:Ceres_liner_5604.jpg",
+  "author": "Kingprince2424",
+  "license": "CC0",
+  "title": "File:Ceres liner 5604.jpg"
+ },
+ "tr_tricycle": {
+  "page": "https://commons.wikimedia.org/wiki/File:Tricycle-Philippines-Dumaguete.JPG",
+  "author": "Wtmitchell  (talk) (earlier Boracay Bill)",
+  "license": "Public domain",
+  "title": "File:Tricycle-Philippines-Dumaguete.JPG"
+ },
+ "tr_jeepney": {
+  "page": "https://commons.wikimedia.org/wiki/File:Manila,_Jeepney,_Philippines.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "title": "File:Manila, Jeepney, Philippines.jpg"
+ },
+ "tr_bangka": {
+  "page": "https://commons.wikimedia.org/wiki/File:Malapascua_(island),_Traditional_Philippine_boat,_Bangka_boat,_Philippines.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "title": "File:Malapascua (island), Traditional Philippine boat, Bangka boat, Philippines.jpg"
+ },
+ "moal_panagsama": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sea_floor_in_Panagsama_Beach,_Moalboal_04.jpg",
+  "author": "Iampjanz",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Sea floor in Panagsama Beach, Moalboal 04.jpg"
+ },
+ "pang_alona": {
+  "page": "https://commons.wikimedia.org/wiki/File:Alona_Beach_Bohol.jpg",
+  "author": "P199",
+  "license": "CC BY-SA 3.0",
+  "title": "File:Alona Beach Bohol.jpg"
+ },
+ "pang_balicasag": {
+  "page": "https://commons.wikimedia.org/wiki/File:Balicasag_Reef.jpg",
+  "author": "Thomas Brown",
+  "license": "CC BY 2.0",
+  "title": "File:Balicasag Reef.jpg"
+ },
+ "cor_maquinit": {
+  "page": "https://commons.wikimedia.org/wiki/File:Maquinit_Hotspring_-_Mainit_na_Bukal_ng_Maquinit_-_Hotspring_in_Coron,_Palawan,_Philippines.jpg",
+  "author": "Paul Christian B. Yang-ed",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Maquinit Hotspring - Mainit na Bukal ng Maquinit - Hotspring in Coron, Palawan, Philippines.jpg"
+ },
+ "bac_ruins": {
+  "page": "https://commons.wikimedia.org/wiki/File:The_Ruins,_Talisay,_Negros_Occidental,_Sep_2026_(1).jpg",
+  "author": "Ralff Nestor Nacor",
+  "license": "CC BY-SA 4.0",
+  "title": "File:The Ruins, Talisay, Negros Occidental, Sep 2026 (1).jpg"
+ },
+ "bac_capitol": {
+  "page": "https://commons.wikimedia.org/wiki/File:Negros_Occidental_Provincial_Capitol_2014_-_Flickr.jpg",
+  "author": "Constantine Agustin",
+  "license": "CC BY-SA 2.0",
+  "title": "File:Negros Occidental Provincial Capitol 2014 - Flickr.jpg"
+ },
+ "bac_cathedral": {
+  "page": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Cathedral_Bacolod_(Rizal_Street,_Bacolod,_Negros_Occidental;_10-31-2022).jpg",
+  "author": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "title": "File:San Sebastian Cathedral Bacolod (Rizal Street, Bacolod, Negros Occidental; 10-31-2022).jpg"
+ },
+ "bac_silay": {
+  "page": "https://commons.wikimedia.org/wiki/File:Balay_Negrense_Silay.jpg",
+  "author": "CharMel Creations",
+  "license": "CC0",
+  "title": "File:Balay Negrense Silay.jpg"
+ },
+ "bac_mambukal": {
+  "page": "https://commons.wikimedia.org/wiki/File:Mambukal_resort_Kanla-on_Volcano,_Murcia,_Negros_Occ._Philippines.jpg",
+  "author": "Paolobon140",
+  "license": "CC BY-SA 4.0",
+  "title": "File:Mambukal resort Kanla-on Volcano, Murcia, Negros Occ. Philippines.jpg"
+ }
 }
