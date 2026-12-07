@@ -10,8 +10,9 @@ window.TRIP = {
 "name": "Моалбоал",
 "island": "о. Себу",
 "ci": "2026-11-19",
-"co": "2026-12-14",
-"nights": 25,
+"co": "2026-11-28",
+"nights": 9,
+"past": true,
 "coords": [
 9.9491,
 123.3692
@@ -23,48 +24,22 @@ window.TRIP = {
 "moal_pescador",
 "moal_panagsama"
 ],
-"lede": "Вы здесь. Сардины и черепахи прямо у берега Панагсамы, каньонинг на Кавасане.",
+"lede": "Были 19–28.11: сардины и черепахи у Панагсамы, водопады Кавасан.",
 "stay": {
 "name": "3 Sisters Guest House 2",
-"note": "до 28.11 оплачено $192, с 28.11 по 14.12 — ₱1 100 за ночь (16 ночей = ₱17 600)",
-"usd_m1": 468.29513343799056
+"note": "оплачено $192 за 9 ночей"
 },
-"days": [
-[
-"пн 07.12 – ср 09.12",
-"Работа днём, вечером снорклинг у [рифа Панагсамы](Panagsama Beach Moalboal): сардины в 20–30 м от берега, маска ~₱150 в день.",
-null
-],
-[
-"чт 10.12",
-"[Каньонинг на Кавасане](Kawasan Canyoneering Badian): ~₱1 800–2 500 с человека с гидом, шлемом и обедом, трансфер из Моалбоала обычно включён. Выезд около 8:00.",
-"₱4 000"
-],
-[
-"пт 11.12",
-"День отдыха после каньонинга.",
-null
-],
-[
-"сб 12.12",
-"По желанию лодка к [острову Пескадор](Pescador Island Moalboal): черепахи и стена рифа, ₱1 500–2 000 за лодку + сбор ₱100 с человека. В бюджет не заложено.",
-null
-],
-[
-"вс 13.12",
-"[White Beach Basdaku](White Beach Basdaku Moalboal), трайсикл ~₱200 туда-обратно. Сбор вещей.",
-"₱200"
-]
-],
-"acts_php": 4200
+"days": [],
+"acts_php": 0
 },
 {
 "id": "panglao",
 "name": "Панглао",
 "island": "о. Бохол",
-"ci": "2026-12-14",
-"co": "2026-12-20",
+"ci": "2026-11-28",
+"co": "2026-12-04",
 "nights": 6,
+"past": true,
 "coords": [
 9.5487,
 123.7737
@@ -77,151 +52,21 @@ null
 "pang_cave",
 "pang_balicasag"
 ],
-"lede": "Шоколадные холмы, долгопяты, река Лобок и пляж Алона. Здесь первое продление визы.",
-"days": [
-[
-"пн 14.12",
-"Переезд через Аргао (паром 14:00, приезд 16:00). Вечер на [пляже Алона](Alona Beach Panglao).",
-null
-],
-[
-"вт 15.12",
-"**Продление визы №1** в [иммиграции Тагбиларана](Bureau of Immigration Tagbilaran) с утра (подробно — в разделе «Виза»). Обратно на Grab ~₱500.",
-"₱6 060 + ₱1 000"
-],
-[
-"ср 16.12",
-"Тур с водителем (~₱2 500–3 000 за машину, выезд 10:00): [долгопяты в Корелле](Philippine Tarsier Sanctuary Corella) (~₱150/чел), [рукотворный лес Билар](Bilar Man-made Forest), [Шоколадные холмы](Chocolate Hills Complex Carmen Bohol) (~₱150/чел), по желанию круиз по [реке Лобок](Loboc River Cruise) с обедом (~₱850/чел).",
-"₱3 300"
-],
-[
-"чт 17.12",
-"Работа. [Пещера Хинагданан](Hinagdanan Cave) (~₱100/чел) и [пляж Думалуан](Dumaluan Beach Panglao), трайсикл ~₱400 туда-обратно.",
-"₱600"
-],
-[
-"пт 18.12",
-"Снорклинг с берега на [рифе Напалинг](Napaling Reef Panglao): сардины и кораллы, вход ~₱50/чел, маска ~₱150.",
-"₱600"
-],
-[
-"сб 19.12",
-"День отдыха. По желанию лодка к [острову Бальикасаг](Balicasag Island) (~₱2 500–3 500 за лодку).",
-null
-]
-],
-"acts_php": 3900,
-"hotels": [
-{
+"lede": "Были 28.11–04.12: Шоколадные холмы, долгопяты, пляж Алона.",
+"stay": {
 "name": "Island Stays",
-"rating": "Agoda 8,9 (117) · Booking 8,5 (32)",
-"size": "26 м², кровать queen",
-"coords": "9.549847,123.764935",
-"near": "13 мин пешком до пляжа Алона",
-"prices": {
-"Booking": 133,
-"Agoda": 135,
-"Trip.com": null
+"note": "в бюджете декабря посчитано по старому плану: $121 за 6 ночей"
 },
-"best": 133,
-"links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=81348985&checkin=2026-12-14&checkout=2026-12-20&adults=2&rooms=1&currency=USD",
-"Booking": "https://www.booking.com/hotel/ph/island-stays.ru.html?checkin=2026-12-14&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"Большой номер 26 м²",
-"Горячий душ с хорошим напором (апрель, май 2026)",
-"Тихий район, Wi-Fi 10/10, ресторан Mist в 150 м"
-],
-"cons": [
-"В двух отзывах запах сырости",
-"Вечером к дому ведёт тёмная дорожка",
-"До пляжа 13 мин"
-],
-"checks": {
-"hot": "да",
-"wifi": "10",
-"ac": "да",
-"clean": "8,4",
-"quiet": "тихо"
-}
-},
-{
-"name": "JMC4 Cozy Room1 Near Alona Beach",
-"rating": "Booking 8,9 (22)",
-"size": "15 м², своя кухня",
-"coords": "9.553062,123.777534",
-"near": "18 мин пешком до пляжа Алона",
-"prices": {
-"Booking": 133,
-"Agoda": null,
-"Trip.com": null
-},
-"best": 133,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/jmc4-cozy-room1-near-alona-beach.ru.html?checkin=2026-12-14&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=63077090&checkin=2026-12-14&checkout=2026-12-20&adults=2&rooms=1&currency=USD"
-},
-"pros": [
-"Горячий душ (отзывы 2024–2025)",
-"Своя кухня, новое здание, чистота 9,3",
-"Бесплатная отмена"
-],
-"cons": [
-"Номер 15 м²",
-"На 1 этаже шумят мотобайки — просите номер наверху",
-"До пляжа 18 мин"
-],
-"checks": {
-"hot": "да",
-"wifi": "—",
-"ac": "да",
-"clean": "9,3",
-"quiet": "шумно на 1 этаже"
-}
-},
-{
-"name": "Alona Gecko Inn",
-"rating": "Booking 9,1 (245) · Agoda 8,8 (767)",
-"size": "20 м², кровать queen, бассейн",
-"coords": "9.552116,123.772785",
-"near": "450 м до пляжа Алона",
-"prices": {
-"Booking": 226,
-"Agoda": 204,
-"Trip.com": 200
-},
-"best": 200,
-"links": {
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=9077593&checkIn=2026-12-14&checkOut=2026-12-20&adult=2&crn=1&curr=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=1195789&checkin=2026-12-14&checkout=2026-12-20&adults=2&rooms=1&currency=USD",
-"Booking": "https://www.booking.com/hotel/ph/alona-gecko-inn.ru.html?checkin=2026-12-14&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"Бассейн, 450 м до пляжа, тихий переулок",
-"Горячий душ (апрель 2026), Wi-Fi 9,0"
-],
-"cons": [
-"Дороже на $65: декабрь выходит впритык к 150 тыс.",
-"В одном отзыве шумный кондиционер"
-],
-"checks": {
-"hot": "да",
-"wifi": "9,0",
-"ac": "да",
-"clean": "9,3",
-"quiet": "тихо"
-}
-}
-]
+"days": [],
+"acts_php": 3900
 },
 {
 "id": "siquijor",
 "name": "Сикихор",
 "island": "о. Сикихор",
-"ci": "2026-12-20",
-"co": "2026-12-26",
-"nights": 6,
+"ci": "2026-12-04",
+"co": "2026-12-14",
+"nights": 10,
 "coords": [
 9.158,
 123.4955
@@ -234,153 +79,32 @@ null
 "siq_salagdoong",
 "siq_sanjuan"
 ],
-"lede": "«Остров ведьм»: бирюзовые водопады, закаты Палитона и тихое Рождество.",
+"lede": "Вы здесь до понедельника 14.12. Если ещё не успели — водопады Камбугахай и закат на Палитоне.",
+"stay": {
+"name": "Жильё на Сикихоре",
+"note": "04–09.12 посчитано по старому плану (Denzel's Cosy Inn, $105 за 5 ночей), 09–14.12 — ₱1 100 за ночь, ₱5 500 за 5 ночей"
+},
 "days": [
 [
-"вс 20.12",
-"OceanJet из Тагбиларана в 15:20, в 17:00 Сикихор. Трайсикл до Сан-Хуана.",
-null
+"вт 08.12 – сб 12.12",
+"Если ещё не были: тур на трайсикле с водителем (~₱1 000–1 500 за день) — [водопады Камбугахай](Cambugahay Falls) (₱10 + тарзанка ₱20), [церковь Ласи](Lazi Church Siquijor), [дерево балете](Old Enchanted Balete Tree Siquijor) (₱20), [пляж Салагдунг](Salagdoong Beach) (₱25–50). Закат на [пляже Палитон](Paliton Beach Siquijor), снорклинг в [заповеднике Тубод](Tubod Marine Sanctuary San Juan Siquijor) (~₱100/чел).",
+"₱1 900"
 ],
 [
-"пн 21.12",
-"Работа. Закат на [пляже Палитон](Paliton Beach Siquijor), трайсикл ~₱200 туда-обратно.",
-"₱200"
-],
-[
-"вт 22.12",
-"Тур на трайсикле с водителем (~₱1 000–1 500 за день): [водопады Камбугахай](Cambugahay Falls) (₱10 + тарзанка ₱20), [церковь Ласи](Lazi Church Siquijor), [дерево балете](Old Enchanted Balete Tree Siquijor) (₱20), [пляж Салагдунг](Salagdoong Beach) (₱25–50).",
-"₱1 700"
-],
-[
-"ср 23.12",
-"День отдыха. Снорклинг в [заповеднике Тубод](Tubod Marine Sanctuary San Juan Siquijor) (~₱100/чел), маска ~₱150.",
-"₱350"
-],
-[
-"чт 24.12",
-"Сочельник: ужин Noche Buena в Сан-Хуане, закат на [пляже Солангон](Solangon Beach Siquijor).",
-null
-],
-[
-"пт 25.12",
-"Рождество, день отдыха. Многие кафе работают до обеда.",
+"вс 13.12",
+"Сборы. Билеты Montenegro на понедельник можно купить в [порту Сикихор](Siquijor Port) накануне.",
 null
 ]
 ],
-"acts_php": 1900,
-"hotels": [
-{
-"name": "Denzel's Cosy Inn",
-"rating": "Booking 9,0 (98) · Agoda 9,1 (108)",
-"size": "30 м², двуспальная + двухъярусная",
-"coords": "9.159051,123.495533",
-"near": "6 мин пешком до моря",
-"prices": {
-"Booking": 126,
-"Agoda": 114,
-"Trip.com": null
-},
-"best": 114,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/denzels-cosy-inn.ru.html?checkin=2026-12-20&checkout=2026-12-26&group_adults=2&no_rooms=1&selected_currency=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=78203116&checkin=2026-12-20&checkout=2026-12-26&adults=2&rooms=1&currency=USD"
-},
-"pros": [
-"Горячий душ в 6 отзывах за 2026 год",
-"Солнечные панели: свет не пропадает, можно работать",
-"Просторно, персонал 9,7"
-],
-"cons": [
-"Не у самого моря",
-"В номере ещё стоит двухъярусная кровать",
-"На Trip.com нет"
-],
-"checks": {
-"hot": "да",
-"wifi": "8,8",
-"ac": "да",
-"clean": "9,2",
-"quiet": "тихо"
-}
-},
-{
-"name": "Uptown Guesthouse",
-"rating": "Booking 9,1 (344) · Agoda 9,3 (116)",
-"size": "30 м², кровать queen",
-"coords": "9.160199,123.495775",
-"near": "200 м до центра Сан-Хуана",
-"prices": {
-"Booking": 169,
-"Agoda": 148,
-"Trip.com": null
-},
-"best": 148,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/uptown-guesthouse.ru.html?checkin=2026-12-20&checkout=2026-12-26&group_adults=2&no_rooms=1&selected_currency=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=7821935&checkin=2026-12-20&checkout=2026-12-26&adults=2&rooms=1&currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=47007338&checkIn=2026-12-20&checkOut=2026-12-26&adult=2&crn=1&curr=USD"
-},
-"pros": [
-"Большой номер, мощный кондиционер, горячая вода",
-"Персонал 9,9, аренда скутера на месте",
-"344 отзыва, стабильное качество"
-],
-"cons": [
-"В одном отзыве тонкие стены",
-"Иногда отключают свет или воду, лают собаки",
-"На Trip.com на эти даты цен нет"
-],
-"checks": {
-"hot": "да",
-"wifi": "9,0",
-"ac": "да",
-"clean": "9,3",
-"quiet": "бывает шумно"
-}
-},
-{
-"name": "Stella'z Guesthouse",
-"rating": "Agoda 9,0 (397) · Booking 8,7 (557)",
-"size": "18 м², кровать queen",
-"coords": "9.150700,123.501068",
-"near": "1 км до центра, рядом Infinity Sands",
-"prices": {
-"Booking": 169,
-"Agoda": 144,
-"Trip.com": null
-},
-"best": 144,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/stella-39-z-guesthouse.ru.html?checkin=2026-12-20&checkout=2026-12-26&group_adults=2&no_rooms=1&selected_currency=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=46749358&checkin=2026-12-20&checkout=2026-12-26&adults=2&rooms=1&currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=47453615&checkIn=2026-12-20&checkOut=2026-12-26&adult=2&crn=1&curr=USD"
-},
-"pros": [
-"Горячая вода, рядом пляж и ресторан Infinity Sands",
-"Последние 37 отзывов в среднем 9,1"
-],
-"cons": [
-"На Booking оценка 8,7",
-"Температура воды в душе скачет",
-"Номер 18 м²"
-],
-"checks": {
-"hot": "да",
-"wifi": "—",
-"ac": "да",
-"clean": "—",
-"quiet": "тихо"
-}
-}
-]
+"acts_php": 1900
 },
 {
 "id": "dumaguete",
 "name": "Думагете",
 "island": "о. Негрос",
-"ci": "2026-12-26",
-"co": "2026-12-29",
-"nights": 3,
+"ci": "2026-12-14",
+"co": "2026-12-23",
+"nights": 9,
 "coords": [
 9.3076,
 123.3087
@@ -391,120 +115,152 @@ null
 "dum_belfry",
 "dum_silliman"
 ],
-"lede": "Студенческий город у моря: набережная Ризала, черепахи в Дауине.",
+"lede": "Спокойный студенческий город у моря: набережная Ризаля, черепахи в Дауине, водопад Касароро. Здесь первое продление визы.",
 "days": [
 [
-"сб 26.12",
-"Паром Montenegro в 10:00 или 14:00 (₱260). Вечер на [набережной Rizal Boulevard](Rizal Boulevard Dumaguete).",
+"пн 14.12",
+"Паром Montenegro с Сикихора в 10:00 или 14:00. Вечер на [набережной Ризаля](Rizal Boulevard Dumaguete).",
 null
 ],
 [
-"вс 27.12",
-"Снорклинг с черепахами в [заповеднике Масаплод](Masaplod Norte Marine Sanctuary Dauin) (~₱150/чел + маска), джипни до Дауина ~₱40/чел. Остров Апо — только по желанию: туры от ~₱3 000 с человека.",
+"вт 15.12",
+"**Продление визы №1** в [иммиграции Думагете](Bureau of Immigration Dumaguete) с утра, срок — до 17.12 (подробно в разделе «Виза»).",
+"₱6 060"
+],
+[
+"ср 16.12",
+"Работа. [Колокольня](Dumaguete Belfry), кампус [Силлимана](Silliman University), рынок у [Public Market](Dumaguete Public Market).",
+null
+],
+[
+"чт 17.12",
+"Снорклинг с черепахами в [заповеднике Масаплод](Masaplod Norte Marine Sanctuary Dauin) (~₱150/чел + маска), джипни до Дауина ~₱40/чел.",
 "₱600"
 ],
 [
-"пн 28.12",
-"Работа. [Колокольня Думагете](Dumaguete Belfry), кампус [Силлимана](Silliman University), рынок. Ложимся рано: выезд в 5 утра.",
+"пт 18.12",
+"Работа, вечером ужин на набережной.",
+null
+],
+[
+"сб 19.12",
+"[Водопад Касароро](Casaroro Falls Valencia): джипни до Валенсии ~₱30/чел, мототакси до водопада ~₱300, вход ~₱50/чел, ~330 ступенек.",
+"₱800"
+],
+[
+"вс 20.12",
+"Отдых. По желанию [остров Апо](Apo Island) — туры от ~₱3 000 с человека, в бюджет не заложены.",
+null
+],
+[
+"пн 21.12 – вт 22.12",
+"Работа. 22.12 сборы и ранний отбой: автобус в 4:30.",
 null
 ]
 ],
-"acts_php": 600,
+"acts_php": 1400,
 "hotels": [
 {
-"name": "Mountain View Studio (Marina Spatial)",
-"rating": "Agoda 9,0 (51) · Booking 8,8 (26)",
-"size": "22 м², queen, бассейн",
-"coords": "9.321703,123.312141",
-"near": "50 м до моря, кафе в 10 м",
+"name": "Henia Hotel",
+"rating": "Agoda 8,8 (2 962) · Booking 8,4 (23)",
+"size": "16 м², кровать king, завтрак включён",
+"coords": "Henia Hotel Dumaguete",
+"near": "центр, 350 м до набережной Ризаля",
 "prices": {
 "Booking": null,
-"Agoda": 81,
-"Trip.com": null
+"Agoda": 282,
+"Trip.com": 286
 },
-"best": 81,
+"best": 282,
 "links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=60713131&checkin=2026-12-26&checkout=2026-12-29&adults=2&rooms=1&currency=USD",
-"Booking": "https://www.booking.com/hotel/ph/mountain-views-studio-dumaguete.ru.html?checkin=2026-12-26&checkout=2026-12-29&group_adults=2&no_rooms=1&selected_currency=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=5797966&checkin=2026-12-14&checkout=2026-12-23&adults=2&rooms=1&currency=USD",
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=25013748&checkIn=2026-12-14&checkOut=2026-12-23&adult=2&crn=1&curr=USD",
+"Booking": "https://www.booking.com/hotel/ph/henia.ru.html?checkin=2026-12-14&checkout=2026-12-23&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
-"Горячий душ подтверждён, есть водонагреватель",
-"Интернет 300 Мбит/с, бассейн",
-"Самый дешёвый: $81 за 3 ночи"
+"В сводке отзывов: «надёжная горячая вода и Wi-Fi»",
+"Завтрак включён — меньше трат на еду",
+"Пешком до набережной, рынка и кафе"
 ],
 "cons": [
-"На Booking оценка 8,8 (на Agoda 9,0)",
-"Охрана на въезде просит заполнить бумаги",
-"Без возврата"
+"Номер 16 м² (номер 24 м² — примерно на $4 за ночь дороже)",
+"Без возврата, на Agoda остался последний номер",
+"На Booking на эти даты мест нет"
 ],
 "checks": {
 "hot": "да",
-"wifi": "300 Мбит/с",
+"wifi": "хороший",
 "ac": "да",
-"clean": "9,5",
-"quiet": "тихо"
+"clean": "8,9",
+"quiet": "—"
 }
 },
 {
-"name": "Gab's Place Studio (Marina Spatial)",
-"rating": "Booking 9,2 (27)",
-"size": "27 м², студия",
-"coords": "9.321668,123.311618",
-"near": "тот же комплекс у моря",
-"prices": {
-"Booking": 104,
-"Agoda": null,
-"Trip.com": null
-},
-"best": 104,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/gabs-place-sudio-unit-marina-spatial.ru.html?checkin=2026-12-26&checkout=2026-12-29&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"Оценка 9,2, студия больше (27 м²)",
-"Бассейн и кафе того же комплекса"
-],
-"cons": [
-"Горячая вода в отзывах не упоминается — спросите хозяина",
-"В двух отзывах шумный кондиционер"
-],
-"checks": {
-"hot": "?",
-"wifi": "—",
-"ac": "да",
-"clean": "—",
-"quiet": "тихо"
-}
-},
-{
-"name": "PVL Suites",
-"rating": "Agoda 9,1 (631)",
-"size": "номер в отеле",
-"coords": "9.31,123.30",
-"near": "1,2 км до набережной",
+"name": "Fiesole Residence Inn",
+"rating": "Agoda 8,7 (989)",
+"size": "номер с двумя односпальными кроватями",
+"coords": "Fiesole Residence Inn Dumaguete",
+"near": "центр, 270 м до Силлимана",
 "prices": {
 "Booking": null,
-"Agoda": 100,
-"Trip.com": null
+"Agoda": 242,
+"Trip.com": 260
 },
-"best": 100,
+"best": 242,
 "links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=5693068&checkin=2026-12-26&checkout=2026-12-29&adults=2&rooms=1&currency=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=10729764&checkin=2026-12-14&checkout=2026-12-23&adults=2&rooms=1&currency=USD",
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=22500453&checkIn=2026-12-14&checkOut=2026-12-23&adult=2&crn=1&curr=USD"
 },
 "pros": [
-"631 отзыв с оценкой 9,1",
-"Обычный отель: стойка 24/7"
+"Горячий душ в отзывах, «в центре, но не шумно»",
+"Бесплатная отмена до 11.12, оплата позже",
+"Дешевле всех: $242 за 9 ночей"
 ],
 "cons": [
-"Горячую воду в отзывах не проверял — уточните",
-"До моря дальше, чем у студий"
+"Свободны только номера с двумя односпальными кроватями",
+"Кондиционер старый, но работает",
+"На Booking нет"
+],
+"checks": {
+"hot": "да",
+"wifi": "—",
+"ac": "да",
+"clean": "9,0",
+"quiet": "тихо"
+}
+},
+{
+"name": "Koze Suites",
+"rating": "Agoda 9,1 (803) · Booking 8,7 (48)",
+"size": "делюкс с кроватью king и рабочим столом",
+"coords": "Koze Suites Dumaguete",
+"near": "2,2 км до центра, ближе к порту",
+"prices": {
+"Booking": 278,
+"Agoda": 296,
+"Trip.com": 449
+},
+"best": 278,
+"links": {
+"Booking": "https://www.booking.com/hotel/ph/koze-suites.ru.html?checkin=2026-12-14&checkout=2026-12-23&group_adults=2&no_rooms=1&selected_currency=USD",
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=40148636&checkin=2026-12-14&checkout=2026-12-23&adults=2&rooms=1&currency=USD",
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=108792236&checkIn=2026-12-14&checkOut=2026-12-23&adult=2&crn=1&curr=USD"
+},
+"pros": [
+"Просторные номера с рабочими столами",
+"Оценка 9,1 на Agoda по 803 отзывам, персонал 9,5"
+],
+"cons": [
+"Вода греется солнечным нагревателем: в 2 отзывах душ был холодный",
+"Муравьи в ванной (2 отзыва)",
+"До центра 2,2 км"
 ],
 "checks": {
 "hot": "?",
 "wifi": "—",
 "ac": "да",
-"clean": "—",
-"quiet": "—"
+"clean": "9,0",
+"quiet": "бывает шум с улицы"
 }
 }
 ]
@@ -513,9 +269,9 @@ null
 "id": "iloilo",
 "name": "Илоило",
 "island": "о. Панай",
-"ci": "2026-12-29",
+"ci": "2026-12-23",
 "co": "2027-01-02",
-"nights": 4,
+"nights": 10,
 "coords": [
 10.713,
 122.546
@@ -527,31 +283,84 @@ null
 "ilo_guimaras",
 "ilo_jaro"
 ],
-"lede": "Новый год в городе с испанскими церквями, суп La Paz batchoy и остров манго Гимарас.",
+"lede": "Рождество и Новый год в городе испанских церквей: суп batchoy, остров манго Гимарас, салют на Esplanade.",
 "days": [
 [
-"вт 29.12",
-"Длинный переезд через Бакалод: автобус Ceres в ~5:00, паром OceanJet в 13:00 или 16:00. Вечер отдыха.",
+"ср 23.12",
+"Длинный переезд через Бакалод: автобус Ceres в ~4:30, паром OceanJet в 13:00 или 16:00. Вечер отдыха.",
 null
 ],
 [
-"ср 30.12",
-"День Ризаля. [Набережная Esplanade](Iloilo River Esplanade), [церковь Моло](Molo Church Iloilo), суп в [Ted's La Paz Batchoy](Ted's Oldtimer La Paz Batchoy Iloilo) (~₱150).",
+"чт 24.12",
+"Сочельник: прогулка по [набережной Esplanade](Iloilo River Esplanade), вечерняя месса в [соборе Харо](Jaro Cathedral), ужин Noche Buena.",
+null
+],
+[
+"пт 25.12",
+"Рождество, день отдыха: многие кафе работают до обеда.",
+null
+],
+[
+"сб 26.12",
+"[Церковь Моло](Molo Church Iloilo) и суп в [Ted's La Paz Batchoy](Ted's Oldtimer La Paz Batchoy Iloilo) (~₱150).",
 "₱400"
 ],
 [
-"чт 31.12",
-"[Остров Гимарас](Guimaras Island): лодка от [порта Ortiz](Ortiz Wharf Iloilo) ~₱20/чел, трайсикл на полдня ~₱1 200, [монастырь траппистов](Trappist Monastery Guimaras), манго. Вернуться до 17:00. Новогодняя ночь — салют на Esplanade.",
+"пн 28.12",
+"[Церковь Миагао](Miagao Church) из списка ЮНЕСКО: автобус ~₱80/чел в одну сторону, ~1 ч.",
+"₱320"
+],
+[
+"ср 30.12",
+"День Ризаля. [Остров Гимарас](Guimaras Island): лодка от [порта Ortiz](Ortiz Wharf Iloilo) ~₱20/чел, трайсикл на полдня ~₱1 200, [монастырь траппистов](Trappist Monastery Guimaras), манго. Вернуться до 17:00.",
 "₱1 500"
 ],
 [
+"чт 31.12",
+"Новогодняя ночь — салют на Esplanade.",
+null
+],
+[
 "пт 01.01",
-"Отдых. По желанию [церковь Миагао](Miagao Church) из ЮНЕСКО, автобус ~₱80/чел в одну сторону.",
-"₱320"
+"Отдых и сборы. По желанию [острова Гигантес](Islas de Gigantes) — тур на 2 дня ~₱2 500–3 500 с человека, в бюджет не заложен.",
+null
 ]
 ],
-"acts_php": 1500,
+"acts_php": 2220,
 "hotels": [
+{
+"name": "R2 Minimalist Snug Haven",
+"rating": "Agoda 9,3 (107)",
+"size": "22 м², квартира с кухней, двуспальная кровать",
+"coords": "Iloilo Business Park Mandurriao",
+"near": "Мандурриао, ~600 м до Iloilo Business Park",
+"prices": {
+"Booking": null,
+"Agoda": 212,
+"Trip.com": null
+},
+"best": 212,
+"links": {
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=57157248&checkin=2026-12-23&checkout=2027-01-02&adults=2&rooms=1&currency=USD"
+},
+"pros": [
+"Дешевле всех хороших: $212 за 10 ночей",
+"Своя кухня, «отличный Wi-Fi», чистота 9,0",
+"Рядом рестораны и Festive Walk"
+],
+"cons": [
+"Водонагреватель есть, но слабый (отзыв)",
+"Только Agoda",
+"Квартира в жилом комплексе — заселение по инструкции хозяина"
+],
+"checks": {
+"hot": "слабый",
+"wifi": "отличный",
+"ac": "да",
+"clean": "9,0",
+"quiet": "—"
+}
+},
 {
 "name": "Sunset Suite",
 "rating": "Booking 9,6 (35)",
@@ -559,22 +368,22 @@ null
 "coords": "10.707941,122.545580",
 "near": "Avida/Zen Living, ~7 мин на Grab до центра Megaworld",
 "prices": {
-"Booking": 147,
+"Booking": 351,
 "Agoda": null,
 "Trip.com": null
 },
-"best": 147,
+"best": 351,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/sunset-suite.ru.html?checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD"
+"Booking": "https://www.booking.com/hotel/ph/sunset-suite.ru.html?checkin=2026-12-23&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD",
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=129458653&checkIn=2026-12-23&checkOut=2027-01-02&adult=2&crn=1&curr=USD"
 },
 "pros": [
 "Самая большая квартира — 37 м²",
-"Нагреватель в душе подтверждён",
-"Бесплатная отмена до 28.12"
+"Нагреватель в душе подтверждён, Wi-Fi 10"
 ],
 "cons": [
-"Рядом клуб: в отзыве соседнего отеля — музыка до полуночи",
-"До набережной на Grab"
+"Дороже на $139: декабрь выйдет за 150 тыс. ₽",
+"Рядом клуб: в отзыве соседнего отеля — музыка до полуночи"
 ],
 "checks": {
 "hot": "да",
@@ -585,64 +394,36 @@ null
 }
 },
 {
-"name": "Kathy's Place at Style Residences",
-"rating": "Booking 9,7 (27)",
-"size": "28 м², студия",
-"coords": "10.715402,122.548937",
-"near": "450 м до Iloilo Business Park",
-"prices": {
-"Booking": 168,
-"Agoda": null,
-"Trip.com": null
-},
-"best": 168,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/kathys-place-at-style-residences.ru.html?checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"Оценка 9,7, нагреватель работает (отзыв 16.12)",
-"Пешком до Festive Walk и ресторанов"
-],
-"cons": [
-"Дороже на $21",
-"Без возврата"
-],
-"checks": {
-"hot": "да",
-"wifi": "—",
-"ac": "да",
-"clean": "9,7",
-"quiet": "тихо"
-}
-},
-{
-"name": "Cozy Studio Unit Condominium",
-"rating": "Agoda 9,2 (162)",
-"size": "студия",
-"coords": "10.715,122.547",
-"near": "0,8 км до Megaworld",
+"name": "People's Hotel",
+"rating": "Agoda 8,5 (4 271)",
+"size": "19 м², две односпальные кровати",
+"coords": "People's Hotel Iloilo",
+"near": "старый центр, рядом улица Calle Real",
 "prices": {
 "Booking": null,
-"Agoda": 90,
-"Trip.com": null
+"Agoda": 184,
+"Trip.com": 250
 },
-"best": 90,
+"best": 184,
 "links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=67876157&checkin=2026-12-29&checkout=2027-01-02&adults=2&rooms=1&currency=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=247668&checkin=2026-12-23&checkout=2027-01-02&adults=2&rooms=1&currency=USD",
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=1284017&checkIn=2026-12-23&checkOut=2027-01-02&adult=2&crn=1&curr=USD"
 },
 "pros": [
-"Дешевле всех — $90 за 4 ночи",
-"162 отзыва с оценкой 9,2"
+"Самый дешёвый: $184 за 10 ночей",
+"Обычный отель, стойка 24/7, 4 271 отзыв",
+"Пешком до старого центра и рынка"
 ],
 "cons": [
-"Горячую воду в отзывах не проверял — уточните у хозяина",
-"Только Agoda"
+"Горячую воду в отзывах не нашёл — спросите при брони",
+"Две односпальные кровати, удобства 7,9",
+"До Megaworld ~2,5 км"
 ],
 "checks": {
 "hot": "?",
 "wifi": "—",
 "ac": "да",
-"clean": "—",
+"clean": "8,7",
 "quiet": "—"
 }
 }
@@ -1361,7 +1142,7 @@ null
 "legs": [
 {
 "id": "l1",
-"date": "пн 14.12",
+"date": "сб 28.11",
 "frm": "Моалбоал",
 "to": "Панглао",
 "dur": "~7 ч",
@@ -1406,7 +1187,7 @@ null
 },
 {
 "id": "l2",
-"date": "вс 20.12",
+"date": "пт 04.12",
 "frm": "Панглао",
 "to": "Сикихор",
 "dur": "~3,5 ч",
@@ -1439,7 +1220,7 @@ null
 },
 {
 "id": "l3",
-"date": "сб 26.12",
+"date": "пн 14.12",
 "frm": "Сикихор",
 "to": "Думагете",
 "dur": "~2 ч",
@@ -1462,7 +1243,7 @@ null
 60
 ],
 [
-"Трайсикл от [порта Думагете](Dumaguete Port) до Marina Spatial",
+"Трайсикл от [порта Думагете](Dumaguete Port) до отеля",
 80
 ]
 ],
@@ -1472,7 +1253,7 @@ null
 },
 {
 "id": "l4",
-"date": "вт 29.12",
+"date": "ср 23.12",
 "frm": "Думагете",
 "to": "Илоило",
 "dur": "~11 ч",
@@ -1511,7 +1292,7 @@ null
 200
 ]
 ],
-"note": "Рейсы OceanJet Бакалод → Илоило: 5:45, 8:50, 13:00, 16:00. Montenegro fastcraft ₱650/чел — та же цена, но норма багажа не опубликована.",
+"note": "Рейсы OceanJet Бакалод → Илоило: 5:45, 8:50, 13:00, 16:00. 23.12 перед Рождеством автобусы и паромы забиты — билет OceanJet купите на сайте заранее. Montenegro fastcraft ₱650/чел — та же цена, но норма багажа не опубликована.",
 "src": "https://www.oceanjet.net/",
 "total": 4100
 },
@@ -1728,8 +1509,8 @@ null
 "title": "Продление №1 — 29 дней",
 "deadline": "до чт 17.12.2026",
 "when": "вт 15.12, с утра",
-"where": "Иммиграция Тагбиларана (Bureau of Immigration Tagbilaran Field Office). В путеводителе адрес: Galleria Luisa Building, Gallares St — проверьте по телефону до поездки.",
-"map": "https://www.google.com/maps/search/?api=1&query=Bureau%20of%20Immigration%20Tagbilaran",
+"where": "Иммиграция Думагете (Bureau of Immigration Dumaguete Field Office). По старым данным: Lu Pega Building, 38 Dr. V. Locsin St, тел. (035) 225-4401 — проверьте до поездки",
+"map": "https://www.google.com/maps/search/?api=1&query=Bureau%20of%20Immigration%20Dumaguete",
 "valid": "до пт 15.01.2027 (59 дней)",
 "cost": "₱3 030 с человека, ₱6 060 на двоих",
 "cost_php": 6060,
@@ -1739,7 +1520,7 @@ null
 "Заполненная анкета CGAF (на месте)",
 "Билет дальше или бронь — иногда спрашивают"
 ],
-"alt": "Можно подать онлайн на e-services.immigration.gov.ph: продление visa waiver там принимают, квитанцию присылают на почту."
+"alt": "На Сикихоре офиса иммиграции нет. Можно подать и онлайн на e-services.immigration.gov.ph: продление visa waiver там принимают, квитанцию присылают на почту."
 },
 {
 "n": 2,
@@ -1757,7 +1538,7 @@ null
 "Ксерокопии паспорта",
 "2 фото 2×2 на белом фоне (для ACR I-Card)"
 ],
-"alt": "Спросите в Тагбиларане 15.12, можно ли сразу продлить до 2 месяцев: тогда второй визит не нужен. Карту ACR I-Card печатают 1–3 недели — уточните, где её забрать (можно в Маниле)."
+"alt": "Спросите в Думагете 15.12, можно ли сразу продлить до 2 месяцев: тогда второй визит не нужен. Карту ACR I-Card печатают 1–3 недели — уточните, где её забрать (можно в Маниле)."
 }
 ],
 "sources": [
@@ -1839,11 +1620,11 @@ null
 "rows": [
 [
 "Жильё",
-663
+725
 ],
 [
 "Переезды с багажом",
-180
+147
 ],
 [
 "Виза",
@@ -1851,7 +1632,7 @@ null
 ],
 [
 "Экскурсии и входные",
-184
+114
 ],
 [
 "Еда (~₱1 000 в день на двоих)",
@@ -1870,8 +1651,8 @@ null
 45
 ]
 ],
-"total": 1733,
-"rub": 143798,
+"total": 1692,
+"rub": 140405,
 "limit_rub": 150000
 },
 {
@@ -1882,7 +1663,7 @@ null
 "rows": [
 [
 "Жильё",
-514
+498
 ],
 [
 "Переезды с багажом",
@@ -1894,7 +1675,7 @@ null
 ],
 [
 "Экскурсии и входные",
-224
+222
 ],
 [
 "Еда (~₱1 000 в день на двоих)",
@@ -1913,14 +1694,12 @@ null
 32
 ]
 ],
-"total": 1794,
-"rub": 148867,
+"total": 1776,
+"rub": 147377,
 "limit_rub": 150000
 }
 ],
 "pick": {
-"panglao": 0,
-"siquijor": 0,
 "dumaguete": 0,
 "iloilo": 0,
 "boracay": 0,
@@ -1929,5 +1708,5 @@ null
 "elnido": 0,
 "manila": 0
 },
-"updated": "07.12.2026"
+"updated": "08.12.2026"
 };

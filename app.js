@@ -70,7 +70,7 @@ $("#line").innerHTML = "<ol>" + S.map((s, i) => {
 }).join("") + "</ol>";
 const lineEl = $("#line"), lineHint = () => lineEl.classList.toggle("more", lineEl.scrollLeft + lineEl.clientWidth < lineEl.scrollWidth - 4);
 lineEl.addEventListener("scroll", lineHint, {passive:true}); addEventListener("resize", lineHint); requestAnimationFrame(lineHint);
-if (curIdx > 1) requestAnimationFrame(() => { const el = $("#line"), st = el.querySelectorAll(".st")[curIdx - 1]; if (el.scrollWidth > el.clientWidth) el.scrollLeft = st.offsetLeft; });
+if (curIdx > 1) requestAnimationFrame(() => { const el = $("#line"), st = el.querySelectorAll(".st")[curIdx - 1]; if (el.scrollWidth > el.clientWidth) el.scrollLeft = st.getBoundingClientRect().left - el.querySelector("ol").getBoundingClientRect().left; });
 
 /* ---------- виза и бюджет ---------- */
 (function(){
@@ -91,7 +91,7 @@ const cap1 = s => s.charAt(0).toUpperCase() + s.slice(1);
 function hotelHTML(h, j, s){
   const c = h.checks || {};
   const facts = [esc(h.rating.replace(/ · /g, ", ")), esc(h.size), esc(cap1(h.near))];
-  facts.push(c.hot === "да" ? `<span class="ok">Горячая вода есть</span>` : `<span class="no">Горячую воду уточнить у хозяина</span>`);
+  facts.push(c.hot === "да" ? `<span class="ok">Горячая вода есть</span>` : c.hot === "слабый" ? `<span class="no">Нагреватель есть, но слабый</span>` : `<span class="no">Горячую воду уточнить у хозяина</span>`);
   const w = wifiText(c.wifi); if (w) facts.push(esc(w));
   const extra = [];
   if (c.clean && c.clean !== "—") extra.push(/\d/.test(c.clean) ? `чистота ${c.clean}` : `чистоту ${c.clean}`);
@@ -99,7 +99,7 @@ function hotelHTML(h, j, s){
   if (extra.length) facts.push(esc(cap1(extra.join(", "))));
   const plats = ["Booking", "Agoda", "Trip.com"].filter(p => (h.links || {})[p]).map(p => {
     const v = h.prices[p];
-    return ext(h.links[p], v == null ? p : `${p} $${fmt(v)}`, v === h.best ? "best" : "");
+    return ext(h.links[p], v == null ? `${p}: мест нет` : `${p} $${fmt(v)}`, v === h.best ? "best" : "");
   }).join("");
   return `<article class="hotel${j === 0 ? " pick" : ""}">
     <div><h4>${ext(gm(h.coords), esc(h.name))}</h4>${j === 0 ? '<p class="tag">Входит в бюджет</p>' : ""}</div>
@@ -110,7 +110,7 @@ function hotelHTML(h, j, s){
 }
 function legHTML(l, i){
   const [ico, who, when] = LEG[l.id];
-  return `<details class="leg" id="${l.id}"><summary><span class="ico" aria-hidden="true">${ico}</span>
+  return `<details class="leg${day(S[i].co) < today ? " past" : ""}" id="${l.id}"><summary><span class="ico" aria-hidden="true">${ico}</span>
     <span class="w"><b>${dm(S[i].co)}: ${esc(l.frm)} → ${esc(l.to)}</b><span>${esc(who)}, ${esc(when)}</span></span>
     <span class="sum"><b>₱${fmt(l.total)}</b><small>${phpRub(l.total)} на двоих</small></span></summary>
     <ol class="steps">${l.steps.map(([t, c]) => `<li><span>${rich(t)}</span><em>₱${fmt(c)}</em></li>`).join("")}</ol>
@@ -118,8 +118,8 @@ function legHTML(l, i){
 }
 function stopHTML(s, i){
   const cur = i === curIdx, past = day(s.co) <= today, pick = s.hotels && s.hotels[0];
-  const hn = s.stay ? s.stay.name : pick ? pick.name : "";
-  const pr = s.stay ? `<b>₱1 100</b><small>за ночь</small>` : pick ? `<b>$${fmt(pick.best)}</b><small>${usdRub(pick.best)}</small>` : "";
+  const hn = s.past ? "" : s.stay ? s.stay.name : pick ? pick.name : "";
+  const pr = s.past ? `<small>пройдено</small>` : s.stay ? `<b>₱1 100</b><small>за ночь</small>` : pick ? `<b>$${fmt(pick.best)}</b><small>${usdRub(pick.best)}</small>` : "";
   const photos = s.photos.filter(k => CAP[k]);
   const days = s.days.map(([d, t, c]) =>
     `<li><span class="dd">${esc(d)}</span><span>${rich(t)}${c ? ` <span class="cost">${esc(c)}</span>` : ""}</span></li>`).join("");
@@ -128,12 +128,12 @@ function stopHTML(s, i){
     <div class="body">
       <p class="lede">${rich(s.lede)}</p>
       <div class="photos" style="--n:${photos.length}">${photos.map((k, n) => `<button type="button" data-s="${i}" data-i="${n}" aria-label="Фото: ${esc(CAP[k])}"><img loading="lazy" src="img/${k}.jpg" alt=""><span>${esc(CAP[k])}</span></button>`).join("")}</div>
-      <ul class="days">${days}</ul>
+      ${days ? `<ul class="days">${days}</ul>` : ""}
       ${s.stay ? `<p class="stay">${esc(s.stay.name)}: ${esc(s.stay.note)}.</p>` : ""}
       ${s.hotels ? `<h3 class="hh">Где жить</h3><p>Цены за ${nights(s.nights)} на двоих, с налогами. Подсвечена самая низкая.</p><div class="hotels">${s.hotels.map((h, j) => hotelHTML(h, j, s)).join("")}</div>` : ""}
     </div></details>`;
 }
-$("#stops").innerHTML = S.map((s, i) => stopHTML(s, i) + (L[i] ? legHTML(L[i], i) : "")).join("");
+$("#stops").innerHTML = S.map((s, i) => stopHTML(s, i) + (L[i] && day(S[i].co) >= today ? legHTML(L[i], i) : "")).join("");
 
 /* ---------- ссылки на разделы открывают их ---------- */
 function openTarget(id){ const el = document.getElementById(id); if (el && el.tagName === "DETAILS") el.open = true; }

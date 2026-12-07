@@ -82,7 +82,7 @@ summary::-webkit-details-marker{display:none}
 .stop .pr{text-align:right;line-height:1.25}
 .stop .pr b{display:block;font:600 18px/1.2 var(--head)}
 .stop .pr small{font-size:13px;color:var(--muted)}
-.stop.past>summary{opacity:.6}
+.stop.past>summary,.leg.past>summary{opacity:.6}
 .stop>summary:hover h2{color:var(--sea)}
 .body{padding:0 0 var(--s4) 52px}
 .lede{max-width:72ch;color:var(--muted)}
