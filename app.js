@@ -9,6 +9,7 @@ const fmt = n => Math.round(n).toLocaleString("ru-RU");
 const rub = usd => fmt(usd * R.rub_usd) + " ₽";
 const phpRub = php => fmt(php / R.php_usd * R.rub_usd) + " ₽";
 const dm = s => s.slice(8,10) + "." + s.slice(5,7);
+const rng = (a,b) => (a.slice(5,7) === b.slice(5,7) ? a.slice(8,10) : dm(a)) + "–" + dm(b);
 const day = s => new Date(s + "T00:00:00");
 const nightsW = n => n + " " + (n % 10 === 1 && n !== 11 ? "ночь" : (n % 10 >= 2 && n % 10 <= 4 && (n < 10 || n > 20)) ? "ночи" : "ночей");
 
@@ -61,7 +62,7 @@ $("#span").textContent = `19.11.2026 – 21.01.2027, 10 остановок, па
 /* ---------- route line ---------- */
 $("#line").innerHTML = "<ol>" + S.map((s,i) => {
   const cls = i === curIdx ? "cur" : (day(s.co) <= today ? "past" : "");
-  return `<li class="st ${cls}">${i === curIdx ? '<span class="boat" aria-hidden="true">⛵</span>' : ""}<a href="#${s.id}"><i>${i+1}</i><b>${esc(s.name)}</b><span>${dm(s.ci)}–${dm(s.co)}</span></a></li>`;
+  return `<li class="st ${cls}">${i === curIdx ? '<span class="boat" aria-hidden="true">⛵</span>' : ""}<a href="#${s.id}"><i>${i+1}</i><b>${esc(s.name)}</b><span>с ${dm(s.ci)}</span></a></li>`;
 }).join("") + "</ol>";
 if (curIdx > 1) requestAnimationFrame(() => { const el = $("#line"); el.scrollLeft = (curIdx - 1) * 76; });
 
@@ -71,7 +72,7 @@ if (curIdx > 1) requestAnimationFrame(() => { const el = $("#line"); el.scrollLe
   const vDl = vNext.n === 1 ? "2026-12-17" : "2027-01-15";
   const vDays = Math.ceil((day(vDl) - today)/864e5);
   const visa = `<a class="tile" href="#d-visa" data-open="d-visa"><h2>Виза</h2><div class="v ${vDays <= 10 ? "warn" : ""}">до ${dm(vDl)}</div><p>продление №${vNext.n}, через ${vDays} дн.</p></a>`;
-  const money = `<a class="tile" href="#d-budget" data-open="d-budget"><h2>Расходы, тыс. ₽ из 150</h2>` + T.budget.map(b => { const r = b.total * R.rub_usd, p = Math.min(100, r / b.limit_rub * 100);
+  const money = `<a class="tile" href="#d-budget" data-open="d-budget"><h2>Лимит 150 тыс. ₽</h2>` + T.budget.map(b => { const r = b.total * R.rub_usd, p = Math.min(100, r / b.limit_rub * 100);
     return `<div class="mrow"><span>${esc(b.label.split(" ")[0])}</span><b>${(r/1000).toFixed(1).replace(".",",")}</b></div><div class="bar ${p > 97 ? "hot" : ""}"><i style="width:${p.toFixed(1)}%"></i></div>`; }).join("") + `</a>`;
   $("#tiles").innerHTML = visa + money;
 })();
@@ -86,10 +87,10 @@ function hotel(h, j){
   }).join("");
   const c = h.checks || {};
   const hot = c.hot === "да" ? `<span class="ok">горячая вода есть</span>` : c.hot === "?" ? `<span class="no">горячую воду уточнить</span>` : `<span class="no">горячая вода: ${esc(c.hot)}</span>`;
-  const wifi = c.wifi && c.wifi !== "—" ? `, Wi-Fi ${esc(c.wifi)}` : "";
+  const wifi = c.wifi && c.wifi !== "—" ? `, Wi-Fi ${esc(c.wifi)}/10` : "";
   return `<div class="hotel ${j === 0 ? "pick" : ""}">
     <h4><a href="${gm(h.coords)}" target="_blank" rel="noopener">${esc(h.name)}</a>${j === 0 ? '<span class="tag">в бюджете</span>' : ""}</h4>
-    <div class="facts">${esc(h.rating)}. ${esc(h.size)}, ${esc(h.near)}. ${hot}${wifi}</div>
+    <div class="facts">${esc(h.rating.replace(/ · /g, ", "))}. ${esc(h.size)}, ${esc(h.near)}. ${hot}${wifi}</div>
     <div class="plat">${plats}</div>
     <div class="pm"><div class="p">${esc(h.pros[0])}</div><div class="m">${esc(h.cons[0])}</div></div>
   </div>`;
@@ -111,7 +112,7 @@ $("#stops").innerHTML = S.map((s,i) => {
   const stay = s.stay ? `<p class="stay">${esc(s.stay.name)}: ${esc(s.stay.note)}.</p>` : "";
   const hotels = s.hotels ? `<h4 class="sub">Где жить</h4>${s.hotels.map(hotel).join("")}` : "";
   return `<details class="stop ${cur ? "cur" : ""} ${past ? "past" : ""}" id="${s.id}" ${cur ? "open" : ""}>
-    <summary><span class="n">${i+1}</span><span><h3>${esc(s.name)}</h3><span class="d">${dm(s.ci)}–${dm(s.co)}, ${nightsW(s.nights)}</span></span><span class="h">${right}</span></summary>
+    <summary><span class="n">${i+1}</span><span><h3>${esc(s.name)}</h3><span class="d">${rng(s.ci,s.co)}, ${nightsW(s.nights)}</span></span><span class="h">${right}</span></summary>
     <div class="body"><p class="lede">${rich(s.lede)}</p><div class="strip">${photos}</div><ul class="days">${days}</ul>${stay}${hotels}</div>
   </details>` + (L[i] ? leg(L[i], i) : "");
 }).join("");
