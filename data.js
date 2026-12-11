@@ -86,8 +86,8 @@ window.TRIP = {
 },
 "days": [
 [
-"вт 08.12 – сб 12.12",
-"Если ещё не были: тур на трайсикле с водителем (~₱1 000–1 500 за день) — [водопады Камбугахай](Cambugahay Falls) (₱10 + тарзанка ₱20), [церковь Ласи](Lazi Church Siquijor), [дерево балете](Old Enchanted Balete Tree Siquijor) (₱20), [пляж Салагдунг](Salagdoong Beach) (₱25–50). Закат на [пляже Палитон](Paliton Beach Siquijor), снорклинг в [заповеднике Тубод](Tubod Marine Sanctuary San Juan Siquijor) (~₱100/чел).",
+"сб 12.12",
+"Если ещё не были: тур на трайсикле с водителем (~₱1 000–1 500 за день) — [водопады Камбугахай](Cambugahay Falls) (₱10 + тарзанка ₱20), [церковь Ласи](Lazi Church Siquijor), [дерево балете](Old Enchanted Balete Tree Siquijor) (₱20), [пляж Салагдунг](Salagdoong Beach) (₱25–50). Закат на [пляже Палитон](Paliton Beach Siquijor).",
 "₱1 900"
 ],
 [
@@ -103,8 +103,8 @@ null
 "name": "Думагете",
 "island": "о. Негрос",
 "ci": "2026-12-14",
-"co": "2026-12-20",
-"nights": 6,
+"co": "2026-12-19",
+"nights": 5,
 "coords": [
 9.3076,
 123.3087
@@ -139,76 +139,36 @@ null
 ],
 [
 "пт 18.12",
-"[Водопад Касароро](Casaroro Falls Valencia): джипни до Валенсии ~₱30/чел, мототакси до водопада ~₱300, вход ~₱50/чел, ~330 ступенек.",
+"[Водопад Касароро](Casaroro Falls Valencia): джипни до Валенсии ~₱30/чел, мототакси до водопада ~₱300, вход ~₱50/чел. Вечером сборы — автобус утром 19.12.",
 "₱800"
-],
-[
-"сб 19.12",
-"Работа, сборы. По желанию [остров Апо](Apo Island) — туры от ~₱3 000 с человека, в бюджет не заложены.",
-null
 ]
 ],
 "acts_php": 1400,
 "hotels": [
 {
-"name": "Henia Hotel",
-"rating": "Agoda 8,8 (2 962) · Booking 8,4 (23)",
-"size": "16 м², кровать king, завтрак включён",
-"coords": "Henia Hotel Dumaguete",
-"near": "центр, 350 м до набережной Ризаля",
-"prices": {
-"Booking": null,
-"Agoda": 197,
-"Trip.com": 196
-},
-"best": 196,
-"links": {
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=25013748&checkIn=2026-12-14&checkOut=2026-12-20&adult=2&crn=1&curr=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=5797966&checkin=2026-12-14&checkout=2026-12-20&adults=2&rooms=1&currency=USD",
-"Booking": "https://www.booking.com/hotel/ph/henia.ru.html?checkin=2026-12-14&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"В сводке отзывов: «надёжная горячая вода и Wi-Fi»",
-"Завтрак включён — меньше трат на еду",
-"Пешком до набережной, рынка и иммиграции"
-],
-"cons": [
-"Номер 16 м² (номер 24 м² — примерно на $4 за ночь дороже)",
-"Тариф без возврата",
-"На Booking на эти даты мест нет"
-],
-"checks": {
-"hot": "да",
-"wifi": "хороший",
-"ac": "да",
-"clean": "8,9",
-"quiet": "—"
-}
-},
-{
 "name": "Fiesole Residence Inn",
-"rating": "Agoda 8,7 (989)",
+"rating": "Agoda 8,7 (991)",
 "size": "номер с двумя односпальными кроватями",
 "coords": "Fiesole Residence Inn Dumaguete",
 "near": "центр, 270 м до Силлимана",
 "prices": {
 "Booking": null,
-"Agoda": 167,
-"Trip.com": 169
+"Agoda": 127,
+"Trip.com": 156,
+"Airbnb": null
 },
-"best": 167,
+"best": 127,
 "links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=10729764&checkin=2026-12-14&checkout=2026-12-20&adults=2&rooms=1&currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=22500453&checkIn=2026-12-14&checkOut=2026-12-20&adult=2&crn=1&curr=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=10729764&checkin=2026-12-14&checkout=2026-12-19&adults=2&rooms=1&currency=USD",
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=22500453&checkIn=2026-12-14&checkOut=2026-12-19&adult=2&crn=1&curr=USD"
 },
 "pros": [
 "Горячий душ в отзывах, «в центре, но не шумно»",
-"Дешевле всех: $167 за 6 ночей"
+"Пешком до набережной, рынка и иммиграции"
 ],
 "cons": [
-"Свободны только номера с двумя односпальными кроватями",
-"Кондиционер старый, но работает",
-"На Booking нет"
+"Две односпальные кровати",
+"Кондиционер старый, но работает"
 ],
 "checks": {
 "hot": "да",
@@ -217,49 +177,17 @@ null
 "clean": "9,0",
 "quiet": "тихо"
 }
-},
-{
-"name": "Koze Suites",
-"rating": "Agoda 9,1 (803) · Booking 8,7 (48)",
-"size": "делюкс с кроватью king и рабочим столом",
-"coords": "Koze Suites Dumaguete",
-"near": "2,2 км до центра, ближе к порту",
-"prices": {
-"Booking": 220,
-"Agoda": 204,
-"Trip.com": null
-},
-"best": 204,
-"links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=40148636&checkin=2026-12-14&checkout=2026-12-20&adults=2&rooms=1&currency=USD",
-"Booking": "https://www.booking.com/hotel/ph/koze-suites.ru.html?checkin=2026-12-14&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"Просторные номера с рабочими столами",
-"Оценка 9,1 на Agoda по 803 отзывам, персонал 9,5"
-],
-"cons": [
-"Вода греется солнечным нагревателем: в 2 отзывах душ был холодный",
-"Муравьи в ванной (2 отзыва)",
-"До центра 2,2 км"
-],
-"checks": {
-"hot": "?",
-"wifi": "—",
-"ac": "да",
-"clean": "9,0",
-"quiet": "бывает шум с улицы"
 }
-}
-]
+],
+"chosen": true
 },
 {
 "id": "bacolod",
 "name": "Бакалод",
 "island": "о. Негрос",
-"ci": "2026-12-20",
+"ci": "2026-12-19",
 "co": "2026-12-26",
-"nights": 6,
+"nights": 7,
 "coords": [
 10.6765,
 122.9509
@@ -274,13 +202,18 @@ null
 "lede": "«Город улыбок» по пути в Илоило: руины сахарного особняка, старинный Силай, горячие источники Мамбукал и рождественские огни у Капитолия.",
 "days": [
 [
-"вс 20.12",
+"сб 19.12",
 "Автобус Ceres из Думагете через Мабинай, ~6 ч. Вечером курица inasal на [Manokan Country](Manokan Country Bacolod).",
 null
 ],
 [
+"вс 20.12",
+"Отдых. Вечером рождественские огни у [озера Капитолия](Negros Occidental Provincial Capitol Lagoon) и [собор Сан-Себастьян](San Sebastian Cathedral Bacolod).",
+null
+],
+[
 "пн 21.12",
-"Работа. Вечером рождественские огни у [озера Капитолия](Negros Occidental Provincial Capitol Lagoon) и [собор Сан-Себастьян](San Sebastian Cathedral Bacolod).",
+"Работа.",
 null
 ],
 [
@@ -308,29 +241,29 @@ null
 "hotels": [
 {
 "name": "Le Chateau Residences",
-"rating": "Agoda 9,3 (802) · Booking 9,1 (369)",
+"rating": "Agoda 9,3 (805) · Booking 9,1 (365)",
 "size": "квартира с 2 спальнями и кухней",
 "coords": "10.650875,122.959861",
 "near": "тихий район на юге, ~3 км до центра (Grab ~₱150)",
 "prices": {
-"Booking": 134,
-"Agoda": 121,
-"Trip.com": null
+"Booking": 155,
+"Agoda": 136,
+"Trip.com": null,
+"Airbnb": null
 },
-"best": 121,
+"best": 136,
 "links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=31488998&checkin=2026-12-20&checkout=2026-12-26&adults=2&rooms=1&currency=USD",
-"Booking": "https://www.booking.com/hotel/ph/le-chateau-residences.ru.html?checkin=2026-12-20&checkout=2026-12-26&group_adults=2&no_rooms=1&selected_currency=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=31488998&checkin=2026-12-19&checkout=2026-12-26&adults=2&rooms=1&currency=USD",
+"Booking": "https://www.booking.com/hotel/ph/le-chateau-residences.ru.html?checkin=2026-12-19&checkout=2026-12-26&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
 "«Хороший кондиционер и горячий душ» в отзывах",
 "Тихо, своя кухня, чистота 9,4",
-"Самый дешёвый: $121 за 6 ночей"
+"Самый дешёвый: $136 за 7 ночей"
 ],
 "cons": [
 "До центра ~3 км — на Grab",
-"Wi-Fi 8,0 — для работы проверьте скорость в первый день",
-"В одном свежем отзыве неудобная кровать"
+"Wi-Fi 8,0 — проверьте скорость в первый день"
 ],
 "checks": {
 "hot": "да",
@@ -341,65 +274,65 @@ null
 }
 },
 {
-"name": "The Suites at Calle Nueva",
-"rating": "Agoda 8,8 (2 526)",
-"size": "18 м², кровать queen",
-"coords": "The Suites at Calle Nueva Bacolod",
-"near": "центр, улица Calle Nueva",
+"name": "Студия в Amaia Steps",
+"rating": "Airbnb 4,9 (99)",
+"size": "студия с кухней",
+"coords": "Amaia Steps Capitol Central Bacolod",
+"near": "центр, квартал от Капитолия",
 "prices": {
 "Booking": null,
-"Agoda": 130,
-"Trip.com": null
+"Agoda": null,
+"Trip.com": null,
+"Airbnb": 182
 },
-"best": 130,
+"best": 182,
 "links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=256334&checkin=2026-12-20&checkout=2026-12-26&adults=2&rooms=1&currency=USD"
+"Airbnb": "https://www.airbnb.com/rooms/30069126?check_in=2026-12-19&check_out=2026-12-26&adults=2"
 },
 "pros": [
-"В сводке отзывов: «надёжная горячая вода и Wi-Fi»",
-"Центр: пешком до собора и кафе"
+"Горячая вода, кондиционер и Wi-Fi в удобствах",
+"Центр: пешком до Капитолия и торгового центра"
 ],
 "cons": [
-"Номер 18 м²",
-"Только Agoda: на Trip.com цены на эти даты нет"
+"Дороже Le Chateau на $46",
+"Заселение по инструкции хозяина"
 ],
 "checks": {
 "hot": "да",
-"wifi": "хороший",
+"wifi": "есть",
 "ac": "да",
-"clean": "8,8",
+"clean": "—",
 "quiet": "—"
 }
 },
 {
-"name": "Maharlika City Inn",
-"rating": "Agoda 9,0 (556)",
-"size": "12–13 м², кровать queen",
-"coords": "Maharlika City Inn Bacolod",
-"near": "центр, ~800 м до площади",
+"name": "Zen's Pad",
+"rating": "Airbnb 4,89 (180)",
+"size": "студия с кухней и стиральной машиной",
+"coords": "Ayala Malls Capitol Central Bacolod",
+"near": "пешком до Ayala Capitol Central",
 "prices": {
 "Booking": null,
-"Agoda": 132,
-"Trip.com": 128
+"Agoda": null,
+"Trip.com": null,
+"Airbnb": 215
 },
-"best": 128,
+"best": 215,
 "links": {
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=124134532&checkIn=2026-12-20&checkOut=2026-12-26&adult=2&crn=1&curr=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=61863785&checkin=2026-12-20&checkout=2026-12-26&adults=2&rooms=1&currency=USD"
+"Airbnb": "https://www.airbnb.com/rooms/27899004?check_in=2026-12-19&check_out=2026-12-26&adults=2"
 },
 "pros": [
-"«Стабильная горячая вода» в отзывах",
-"Персонал 9,5, чистота 9,1"
+"Горячая вода, своя кухня и стиральная машина",
+"180 отзывов, рейтинг 4,89"
 ],
 "cons": [
-"Номер маленький, 12–13 м²",
-"На Booking нет"
+"Дороже Le Chateau на $79"
 ],
 "checks": {
 "hot": "да",
-"wifi": "—",
+"wifi": "есть",
 "ac": "да",
-"clean": "9,1",
+"clean": "—",
 "quiet": "—"
 }
 }
@@ -464,99 +397,99 @@ null
 "acts_php": 2220,
 "hotels": [
 {
+"name": "Hop Inn Hotel Iloilo",
+"rating": "Agoda 9,0 (5 406)",
+"size": "16 м², двуспальная кровать",
+"coords": "Hop Inn Hotel Iloilo",
+"near": "Megaworld, ~600 м до Iloilo Business Park",
+"prices": {
+"Booking": null,
+"Agoda": 188,
+"Trip.com": 195,
+"Airbnb": null
+},
+"best": 188,
+"links": {
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=55641493&checkin=2026-12-26&checkout=2027-01-02&adults=2&rooms=1&currency=USD",
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=119743268&checkIn=2026-12-26&checkOut=2027-01-02&adult=2&crn=1&curr=USD"
+},
+"pros": [
+"«Мощный кондиционер, много горячей воды» в отзывах",
+"Чистота 9,3, сетевой отель"
+],
+"cons": [
+"Номера на дорогу шумные — просите тихий",
+"Номер 16 м²"
+],
+"checks": {
+"hot": "да",
+"wifi": "—",
+"ac": "да",
+"clean": "9,3",
+"quiet": "просите номер не на дорогу"
+}
+},
+{
+"name": "Студия в One Madison Place",
+"rating": "Airbnb 4,93 (100)",
+"size": "32 м², студия с кухней",
+"coords": "One Madison Place Iloilo",
+"near": "Megaworld, рядом Festive Walk",
+"prices": {
+"Booking": null,
+"Agoda": null,
+"Trip.com": null,
+"Airbnb": 196
+},
+"best": 196,
+"links": {
+"Airbnb": "https://www.airbnb.com/rooms/673387572820536174?check_in=2026-12-26&check_out=2027-01-02&adults=2"
+},
+"pros": [
+"Горячая вода и кухня в удобствах, 32 м²",
+"Рядом Festive Walk и рестораны"
+],
+"cons": [
+"Без стиральной машины",
+"Заселение по инструкции хозяина"
+],
+"checks": {
+"hot": "да",
+"wifi": "есть",
+"ac": "да",
+"clean": "—",
+"quiet": "—"
+}
+},
+{
 "name": "R2 Minimalist Snug Haven",
 "rating": "Agoda 9,3 (107)",
-"size": "22 м², квартира с кухней, двуспальная кровать",
+"size": "22 м², квартира с кухней",
 "coords": "Iloilo Business Park Mandurriao",
 "near": "Мандурриао, ~600 м до Iloilo Business Park",
 "prices": {
 "Booking": null,
-"Agoda": 151,
-"Trip.com": null
+"Agoda": 149,
+"Trip.com": null,
+"Airbnb": null
 },
-"best": 151,
+"best": 149,
 "links": {
 "Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=57157248&checkin=2026-12-26&checkout=2027-01-02&adults=2&rooms=1&currency=USD"
 },
 "pros": [
-"Квартира с кухней за $151 на 7 ночей",
-"«Отличный Wi-Fi», чистота 9,0",
-"Рядом рестораны и Festive Walk"
+"Дешевле всех: $149 за 7 ночей",
+"«Отличный Wi-Fi», чистота 9,0"
 ],
 "cons": [
-"Водонагреватель есть, но слабый (отзыв)",
-"Только Agoda",
-"Квартира в жилом комплексе — заселение по инструкции хозяина"
+"Водонагреватель слабый (отзыв)",
+"Только Agoda"
 ],
 "checks": {
 "hot": "слабый",
 "wifi": "отличный",
 "ac": "да",
 "clean": "9,0",
-"quiet": "—"
-}
-},
-{
-"name": "Sunset Suite",
-"rating": "Booking 9,6 (35)",
-"size": "37 м², отдельная спальня",
-"coords": "10.707941,122.545580",
-"near": "Avida/Zen Living, ~7 мин на Grab до центра Megaworld",
-"prices": {
-"Booking": 245,
-"Agoda": null,
-"Trip.com": null
-},
-"best": 245,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/sunset-suite.ru.html?checkin=2026-12-26&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"Самая большая квартира — 37 м²",
-"Нагреватель в душе подтверждён, Wi-Fi 10"
-],
-"cons": [
-"Дороже на $94",
-"Рядом клуб: в отзыве соседнего отеля — музыка до полуночи"
-],
-"checks": {
-"hot": "да",
-"wifi": "10",
-"ac": "да",
-"clean": "9,6",
-"quiet": "обычно тихо"
-}
-},
-{
-"name": "People's Hotel",
-"rating": "Agoda 8,5 (4 271)",
-"size": "19 м², две односпальные кровати",
-"coords": "People's Hotel Iloilo",
-"near": "старый центр, рядом улица Calle Real",
-"prices": {
-"Booking": null,
-"Agoda": 136,
-"Trip.com": null
-},
-"best": 136,
-"links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=247668&checkin=2026-12-26&checkout=2027-01-02&adults=2&rooms=1&currency=USD"
-},
-"pros": [
-"Самый дешёвый: $136 за 7 ночей",
-"Обычный отель, стойка 24/7, 4 271 отзыв",
-"Пешком до старого центра и рынка"
-],
-"cons": [
-"Горячую воду в отзывах не нашёл — спросите при брони",
-"Две односпальные кровати, удобства 7,9",
-"До Megaworld ~2,5 км"
-],
-"checks": {
-"hot": "?",
-"wifi": "—",
-"ac": "да",
-"clean": "8,7",
 "quiet": "—"
 }
 }
@@ -611,101 +544,99 @@ null
 "acts_php": 2240,
 "hotels": [
 {
-"name": "Boracay Breeze Resort",
-"rating": "Agoda 8,7 (2 597)",
-"size": "стандартный номер, есть с балконом",
-"coords": "11.968829,121.920221",
-"near": "1 мин до White Beach (Станция 1)",
+"name": "Gracias Inn Boracay",
+"rating": "Booking 8,9 (70)",
+"size": "стандартный двухместный",
+"coords": "11.950696,121.931374",
+"near": "~750 м до White Beach, ближе к Булабогу",
 "prices": {
-"Booking": 113,
-"Agoda": 113,
-"Trip.com": 252
+"Booking": 136,
+"Agoda": null,
+"Trip.com": 180,
+"Airbnb": null
 },
-"best": 113,
+"best": 136,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/po-boracay-breeze-hotel.ru.html?checkin=2027-01-02&checkout=2027-01-07&group_adults=2&no_rooms=1&selected_currency=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=129581&checkin=2027-01-02&checkout=2027-01-07&adults=2&rooms=1&currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=699271&checkIn=2027-01-02&checkOut=2027-01-07&adult=2&crn=1&curr=USD"
+"Booking": "https://www.booking.com/hotel/ph/gracias-inn.ru.html?checkin=2027-01-02&checkout=2027-01-07&group_adults=2&no_rooms=1&selected_currency=USD",
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=62614178&checkIn=2027-01-02&checkOut=2027-01-07&adult=2&crn=1&curr=USD"
 },
 "pros": [
-"Прямо у White Beach, рядом Jonah's и кафе",
-"2 597 отзывов: хвалят чистоту и персонал",
-"Бесплатная отмена до 02.01 (Booking)"
+"Горячий душ и холодный кондиционер в отзывах",
+"Wi-Fi 9,0, кафе в 50 м"
 ],
 "cons": [
-"Здание старое: в части отзывов сырость и муравьи",
-"Горячую воду в отзывах не нашёл — спросите при брони",
-"На Trip.com дороже ($252)"
+"В апреле мешала стройка напротив",
+"Свежие отзывы в среднем 8,3"
 ],
 "checks": {
-"hot": "?",
-"wifi": "—",
+"hot": "да",
+"wifi": "9,0",
 "ac": "да",
-"clean": "хвалят",
-"quiet": "у пляжа"
+"clean": "9,0",
+"quiet": "бывает стройка рядом"
 }
 },
 {
-"name": "Vicente Aguirre Rooms",
-"rating": "Booking 8,6 (22) · Agoda 8,9 (50)",
-"size": "бюджетный двухместный",
-"coords": "11.956134,121.929767",
-"near": "у Станции 2, ресторан Traviesa в 50 м",
+"name": "Студия у White Beach (Блок 5)",
+"rating": "Airbnb 4,88 (66)",
+"size": "студия с кухней",
+"coords": "White Beach Station 2 Boracay",
+"near": "3 минуты пешком до White Beach",
 "prices": {
-"Booking": 127,
+"Booking": null,
 "Agoda": null,
-"Trip.com": null
+"Trip.com": null,
+"Airbnb": 193
 },
-"best": 127,
+"best": 193,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/vicente-aguirre-rooms.ru.html?checkin=2027-01-02&checkout=2027-01-07&group_adults=2&no_rooms=1&selected_currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=61936777&checkIn=2027-01-02&checkOut=2027-01-07&adult=2&crn=1&curr=USD"
+"Airbnb": "https://www.airbnb.com/rooms/21084725?check_in=2027-01-02&check_out=2027-01-07&adults=2"
 },
 "pros": [
-"Центр острова: до White Beach пешком",
-"Кафе и рестораны в 50–100 м"
+"Горячая вода, кухня и кондиционер в удобствах",
+"Ближе всех к пляжу"
 ],
 "cons": [
-"Последние отзывы в среднем 8,4",
-"Горячую воду в отзывах не нашёл",
-"Без возврата"
+"Дороже на $57"
 ],
 "checks": {
-"hot": "?",
-"wifi": "—",
+"hot": "да",
+"wifi": "есть",
 "ac": "да",
 "clean": "—",
-"quiet": "центр"
+"quiet": "тихо"
 }
 },
 {
-"name": "Ralph's Place",
-"rating": "Booking 9,3 (420)",
-"size": "20 м², queen, бассейн",
-"coords": "11.968296,121.926270",
-"near": "у Булабога, 900 м до Станции 1",
+"name": "Marnin's Place",
+"rating": "Booking 9,0 (171)",
+"size": "делюкс",
+"coords": "11.951560,121.946660",
+"near": "восток острова, ~2 км до White Beach",
 "prices": {
-"Booking": 294,
+"Booking": 122,
 "Agoda": null,
-"Trip.com": null
+"Trip.com": 392,
+"Airbnb": null
 },
-"best": 294,
+"best": 122,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/ralphsplace.ru.html?checkin=2027-01-02&checkout=2027-01-07&group_adults=2&no_rooms=1&selected_currency=USD"
+"Booking": "https://www.booking.com/hotel/ph/marnin-39-s-bora-place.ru.html?checkin=2027-01-02&checkout=2027-01-07&group_adults=2&no_rooms=1&selected_currency=USD",
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=9228391&checkIn=2027-01-02&checkOut=2027-01-07&adult=2&crn=1&curr=USD"
 },
 "pros": [
-"Лучшая оценка из доступных — 9,3",
-"Бассейн, тихо"
+"Горячий душ с напором, Wi-Fi 8,5",
+"Самый дешёвый: $122 за 5 ночей"
 ],
 "cons": [
-"Не влезает в бюджет января: +$181",
-"Горячую воду в отзывах не нашёл"
+"Далеко от White Beach и кафе",
+"На Trip.com втрое дороже"
 ],
 "checks": {
-"hot": "?",
-"wifi": "—",
+"hot": "да",
+"wifi": "8,5",
 "ac": "да",
-"clean": "—",
+"clean": "9,1",
 "quiet": "тихо"
 }
 }
@@ -766,7 +697,8 @@ null
 "prices": {
 "Booking": 129,
 "Agoda": null,
-"Trip.com": null
+"Trip.com": null,
+"Airbnb": null
 },
 "best": 129,
 "links": {
@@ -797,11 +729,12 @@ null
 "coords": "13.513679,120.969228",
 "near": "1,9 км до центра Сабанга",
 "prices": {
-"Booking": 146,
+"Booking": 125,
 "Agoda": null,
-"Trip.com": null
+"Trip.com": null,
+"Airbnb": null
 },
-"best": 146,
+"best": 125,
 "links": {
 "Booking": "https://www.booking.com/hotel/ph/palma.ru.html?checkin=2027-01-07&checkout=2027-01-11&group_adults=2&no_rooms=1&selected_currency=USD"
 },
@@ -824,16 +757,17 @@ null
 },
 {
 "name": "Badladz Beach and Dive Resort",
-"rating": "Booking 9,0 (191)",
+"rating": "Booking 9,0 (188)",
 "size": "номер у моря",
 "coords": "13.509,120.954",
 "near": "город Пуэрто-Галера, рядом причал Muelle",
 "prices": {
-"Booking": 137,
+"Booking": 149,
 "Agoda": null,
-"Trip.com": null
+"Trip.com": null,
+"Airbnb": null
 },
-"best": 137,
+"best": 149,
 "links": {
 "Booking": "https://www.booking.com/hotel/ph/badladz-beach-resort.ru.html?checkin=2027-01-07&checkout=2027-01-11&group_adults=2&no_rooms=1&selected_currency=USD"
 },
@@ -853,7 +787,8 @@ null
 "quiet": "—"
 }
 }
-]
+],
+"hnote": "Airbnb в Сабанге проверил: в доступных студиях нет то горячей воды, то кондиционера."
 },
 {
 "id": "coron",
@@ -891,28 +826,27 @@ null
 "hotels": [
 {
 "name": "Rain Haven Lodging House",
-"rating": "Agoda 8,9 (342) · Booking 8,8 (288)",
+"rating": "Agoda 8,9 (342) · Booking 8,8 (287)",
 "size": "двухместный с кондиционером",
 "coords": "12.002740,120.197571",
 "near": "верх города, 21 мин пешком до рынка",
 "prices": {
-"Booking": 61,
+"Booking": 60,
 "Agoda": null,
-"Trip.com": null
+"Trip.com": 55,
+"Airbnb": null
 },
-"best": 61,
+"best": 55,
 "links": {
+"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=104537047&checkIn=2027-01-12&checkOut=2027-01-14&adult=2&crn=1&curr=USD",
 "Booking": "https://www.booking.com/hotel/ph/rain-haven-lodging-house.ru.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=2&no_rooms=1&selected_currency=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=37275389&checkin=2027-01-12&checkout=2027-01-14&adults=2&rooms=1&currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=104537047&checkIn=2027-01-12&checkOut=2027-01-14&adult=2&crn=1&curr=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=37275389&checkin=2027-01-12&checkout=2027-01-14&adults=2&rooms=1&currency=USD"
 },
 "pros": [
 "Горячий душ — в 8 отзывах за 2025–2026",
-"Ночью тихо, Wi-Fi 9,5, помогают с турами",
-"Бесплатная отмена до 11.01"
+"Ночью тихо, Wi-Fi 9,5, помогают с турами"
 ],
 "cons": [
-"В июле жаловались на запах химии и шумный кондиционер",
 "До рынка 21 мин пешком"
 ],
 "checks": {
@@ -920,6 +854,38 @@ null
 "wifi": "9,5",
 "ac": "да",
 "clean": "9,0",
+"quiet": "тихо"
+}
+},
+{
+"name": "Bella Vita Guest House",
+"rating": "Booking 9,2 (401)",
+"size": "двухместный",
+"coords": "12.024421,120.181942",
+"near": "тихо, несколько минут на трайсикле до центра",
+"prices": {
+"Booking": 57,
+"Agoda": null,
+"Trip.com": null,
+"Airbnb": null
+},
+"best": 57,
+"links": {
+"Booking": "https://www.booking.com/hotel/ph/bella-vita-guest-house.ru.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=2&no_rooms=1&selected_currency=USD"
+},
+"pros": [
+"Горячая вода (раз отключали — быстро починили)",
+"Чистота 9,4, персонал 9,8"
+],
+"cons": [
+"Не в центре: нужен трайсикл",
+"Wi-Fi 8,0"
+],
+"checks": {
+"hot": "да",
+"wifi": "8,0",
+"ac": "да",
+"clean": "9,4",
 "quiet": "тихо"
 }
 },
@@ -932,7 +898,8 @@ null
 "prices": {
 "Booking": 40,
 "Agoda": null,
-"Trip.com": null
+"Trip.com": null,
+"Airbnb": null
 },
 "best": 40,
 "links": {
@@ -940,13 +907,11 @@ null
 },
 "pros": [
 "Интернет до 320 Мбит/с — для работы",
-"Дешевле всех хороших: $40 за 2 ночи",
-"В отзывах тихо"
+"Самый дешёвый: $40 за 2 ночи"
 ],
 "cons": [
-"Последние отзывы в среднем 8,3",
-"Шумит насос воды (1 отзыв)",
-"Горячую воду не нашёл — спросите"
+"Горячую воду не нашёл — спросите",
+"Свежие отзывы в среднем 8,3"
 ],
 "checks": {
 "hot": "?",
@@ -955,40 +920,9 @@ null
 "clean": "—",
 "quiet": "тихо"
 }
-},
-{
-"name": "Hiraya Homestay",
-"rating": "Booking 9,0 (293) · Agoda 9,0 (404)",
-"size": "бюджетный двухместный",
-"coords": "11.998443,120.209001",
-"near": "400 м до центра",
-"prices": {
-"Booking": 34,
-"Agoda": null,
-"Trip.com": null
-},
-"best": 34,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/the-yellow-house-coron.ru.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=2&no_rooms=1&selected_currency=USD",
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=44184735&checkin=2027-01-12&checkout=2027-01-14&adults=2&rooms=1&currency=USD"
-},
-"pros": [
-"Самый дешёвый: $34 за 2 ночи",
-"Оценка 9,0, тихий переулок у центра",
-"Бесплатная отмена до 05.01"
-],
-"cons": [
-"Похоже, душ и туалет общие — уточните перед бронью"
-],
-"checks": {
-"hot": "?",
-"wifi": "—",
-"ac": "да",
-"clean": "9,0",
-"quiet": "тихо"
 }
-}
-]
+],
+"hnote": "На Airbnb дешёвые домики без кондиционера и горячей воды, остальное от $77 — дороже отелей."
 },
 {
 "id": "elnido",
@@ -1040,30 +974,60 @@ null
 "acts_php": 5300,
 "hotels": [
 {
+"name": "Virginia Suites",
+"rating": "Agoda 8,7 (223)",
+"size": "16 м², двуспальная кровать",
+"coords": "Virginia Suites El Nido",
+"near": "центр, ~200 м до пляжа",
+"prices": {
+"Booking": null,
+"Agoda": 146,
+"Trip.com": null,
+"Airbnb": null
+},
+"best": 146,
+"links": {
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=59806565&checkin=2027-01-14&checkout=2027-01-19&adults=2&rooms=1&currency=USD"
+},
+"pros": [
+"«Напор и нагреватель в душе отличные», горячую воду хвалят в 15 отзывах",
+"В центре, рядом кафе и вид на скалы"
+],
+"cons": [
+"Номера на дорогу слышат улицу",
+"Номер 16 м²"
+],
+"checks": {
+"hot": "да",
+"wifi": "—",
+"ac": "да",
+"clean": "8,6",
+"quiet": "просите номер не на дорогу"
+}
+},
+{
 "name": "Raje Residence El Nido",
-"rating": "Booking 9,0 (22) · Agoda 8,6 (15)",
+"rating": "Booking 8,9 (25) · Agoda 8,6 (15)",
 "size": "двухместный с балконом",
 "coords": "11.172918,119.393093",
 "near": "12–15 мин пешком до центра",
 "prices": {
 "Booking": 140,
-"Agoda": null,
-"Trip.com": null
+"Agoda": 138,
+"Trip.com": null,
+"Airbnb": null
 },
-"best": 140,
+"best": 138,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/raje-residence-el-nido.ru.html?checkin=2027-01-14&checkout=2027-01-19&group_adults=2&no_rooms=1&selected_currency=USD",
 "Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=91158866&checkin=2027-01-14&checkout=2027-01-19&adults=2&rooms=1&currency=USD",
-"Trip.com": "https://www.trip.com/hotels/detail/?hotelId=3908918&checkIn=2027-01-14&checkOut=2027-01-19&adult=2&crn=1&curr=USD"
+"Booking": "https://www.booking.com/hotel/ph/raje-residence-el-nido.ru.html?checkin=2027-01-14&checkout=2027-01-19&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
 "Чисто и тихо",
-"Бесплатная отмена до 13.01",
-"Рядом пляж Лапус-Лапус и закаты Коронг-Коронга"
+"Рядом закаты Коронг-Коронга"
 ],
 "cons": [
-"Горячую воду в 22 отзывах никто не упоминает — спросите хозяина",
-"Номер простой"
+"Горячую воду в отзывах никто не упоминает — спросите хозяина"
 ],
 "checks": {
 "hot": "?",
@@ -1074,71 +1038,39 @@ null
 }
 },
 {
-"name": "Queen's Room Rental",
-"rating": "Booking 8,5 (43)",
-"size": "квартира с 1 спальней",
-"coords": "11.182008,119.392646",
-"near": "300 м до центра, тихий переулок",
+"name": "Queen's Rental Apartments",
+"rating": "Agoda 8,7 (77)",
+"size": "квартира",
+"coords": "Queen's Rental Apartments El Nido",
+"near": "~300 м до центра",
 "prices": {
-"Booking": 166,
-"Agoda": null,
-"Trip.com": null
+"Booking": null,
+"Agoda": 123,
+"Trip.com": null,
+"Airbnb": null
 },
-"best": 166,
+"best": 123,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/queens-room-rental.ru.html?checkin=2027-01-14&checkout=2027-01-19&group_adults=2&no_rooms=1&selected_currency=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=36630854&checkin=2027-01-14&checkout=2027-01-19&adults=2&rooms=1&currency=USD"
 },
 "pros": [
-"Квартира в 300 м от центра, тихий переулок",
-"Хозяева помогают с турами",
-"Бесплатная отмена до 12.01"
+"Дешевле всех: $123 за 5 ночей",
+"Квартира рядом с центром"
 ],
 "cons": [
-"Последние отзывы в среднем 8,1",
-"Горячую воду в отзывах не нашёл",
-"Дороже на $26"
+"Горячую воду не проверял — спросите при брони",
+"Только Agoda"
 ],
 "checks": {
 "hot": "?",
 "wifi": "—",
 "ac": "да",
 "clean": "—",
-"quiet": "тихо"
+"quiet": "—"
 }
-},
-{
-"name": "Aquing's Place",
-"rating": "Booking 8,5 (470)",
-"size": "небольшой двухместный",
-"coords": "11.179926,119.385888",
-"near": "у пляжа Эль-Нидо и порта",
-"prices": {
-"Booking": 118,
-"Agoda": null,
-"Trip.com": null
-},
-"best": 118,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/aquing-39-s-place-palawan.ru.html?checkin=2027-01-14&checkout=2027-01-19&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"Самый дешёвый, в 3 мин от порта",
-"Горячая вода в 4 отзывах за 2026 год"
+}
 ],
-"cons": [
-"Номер крошечный, бывает двухъярусная кровать — проверьте тип",
-"Плесень в ванной в одном отзыве",
-"Цена ~$106 + налог"
-],
-"checks": {
-"hot": "да",
-"wifi": "8,5",
-"ac": "да",
-"clean": "8,5",
-"quiet": "тихо"
-}
-}
-]
+"hnote": "Airbnb в Эль-Нидо на эти даты — от $353 за 5 ночей, в бюджет не входит."
 },
 {
 "id": "manila",
@@ -1175,48 +1107,18 @@ null
 "acts_php": 150,
 "hotels": [
 {
-"name": "Urban Haven Family&Barkada",
-"rating": "Booking 9,0 (35)",
-"size": "квартира с 1 спальней",
-"coords": "14.577341,120.980716",
-"near": "Эрмита, 700 м до парка Рисаля",
-"prices": {
-"Booking": 34,
-"Agoda": null,
-"Trip.com": null
-},
-"best": 34,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/grs-staycation-2024.ru.html?checkin=2027-01-20&checkout=2027-01-21&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"Квартира с кухней, бассейн в доме",
-"Пешком до парка Рисаля и музеев"
-],
-"cons": [
-"В 20 м бар Club M II — может быть шумно",
-"Горячую воду в отзывах не нашёл"
-],
-"checks": {
-"hot": "?",
-"wifi": "—",
-"ac": "да",
-"clean": "9,1",
-"quiet": "бар рядом"
-}
-},
-{
 "name": "Hop Inn Hotel Ermita",
-"rating": "Agoda 8,5 (12 061) · Booking 8,2",
+"rating": "Agoda 8,5 (12 118)",
 "size": "16 м², сетевой отель",
 "coords": "14.570172,120.983826",
 "near": "Малате, 10 мин на Grab до Интрамуроса",
 "prices": {
 "Booking": null,
-"Agoda": 28,
-"Trip.com": null
+"Agoda": 27,
+"Trip.com": null,
+"Airbnb": null
 },
-"best": 28,
+"best": 27,
 "links": {
 "Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=1271010&checkin=2027-01-20&checkout=2027-01-21&adults=2&rooms=1&currency=USD",
 "Booking": "https://www.booking.com/hotel/ph/hop-inn-ermita-manila.ru.html?checkin=2027-01-20&checkout=2027-01-21&group_adults=2&no_rooms=1&selected_currency=USD"
@@ -1226,9 +1128,7 @@ null
 "12 тысяч отзывов, охрана 24/7"
 ],
 "cons": [
-"Номер маленький",
-"Цена ~$28 по прошлым датам — проверьте",
-"На Booking оценка 8,2"
+"Номер маленький"
 ],
 "checks": {
 "hot": "да",
@@ -1239,34 +1139,65 @@ null
 }
 },
 {
-"name": "LuckyBNB in front of US Embassy",
-"rating": "Booking 9,4 (20)",
-"size": "39 м², студия",
-"coords": "14.577010,120.979444",
-"near": "Эрмита, напротив посольства США",
+"name": "lyf Malate Manila",
+"rating": "Agoda 9,1 (1 243)",
+"size": "номер в апарт-отеле",
+"coords": "lyf Malate Manila",
+"near": "Малате, ~800 м до парка Рисаля",
 "prices": {
-"Booking": 44,
-"Agoda": null,
-"Trip.com": null
+"Booking": null,
+"Agoda": 35,
+"Trip.com": null,
+"Airbnb": null
 },
-"best": 44,
+"best": 35,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/luckybnb-in-front-of-us-embassy.ru.html?checkin=2027-01-20&checkout=2027-01-21&group_adults=2&no_rooms=1&selected_currency=USD"
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=39924352&checkin=2027-01-20&checkout=2027-01-21&adults=2&rooms=1&currency=USD"
 },
 "pros": [
-"Большая студия с кухней",
-"Исправная горячая вода (отзыв за август)"
+"Оценка 9,1 по 1 243 отзывам",
+"Новый апарт-отель сети Ascott"
 ],
 "cons": [
-"Плесень на потолке ванной в одном отзыве",
-"Цена ~$44 по прошлым датам — проверьте"
+"Горячую воду не проверял — спросите"
 ],
 "checks": {
-"hot": "да",
+"hot": "?",
 "wifi": "—",
 "ac": "да",
 "clean": "—",
-"quiet": "тихо"
+"quiet": "—"
+}
+},
+{
+"name": "Red Planet Manila Bay",
+"rating": "Agoda 8,8 (9 026)",
+"size": "стандартный номер",
+"coords": "Red Planet Manila Bay",
+"near": "у Манильского залива",
+"prices": {
+"Booking": null,
+"Agoda": 37,
+"Trip.com": null,
+"Airbnb": null
+},
+"best": 37,
+"links": {
+"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=2632433&checkin=2027-01-20&checkout=2027-01-21&adults=2&rooms=1&currency=USD"
+},
+"pros": [
+"9 тысяч отзывов, оценка 8,8",
+"Рядом залив и закаты"
+],
+"cons": [
+"Горячую воду не проверял — спросите"
+],
+"checks": {
+"hot": "?",
+"wifi": "—",
+"ac": "да",
+"clean": "—",
+"quiet": "—"
 }
 }
 ]
@@ -1386,7 +1317,7 @@ null
 },
 {
 "id": "l4",
-"date": "вс 20.12",
+"date": "сб 19.12",
 "frm": "Думагете",
 "to": "Бакалод",
 "dur": "~6,5 ч",
@@ -1668,7 +1599,7 @@ null
 "Паспорта",
 "Ксерокопии страницы с фото и штампа въезда",
 "Анкета CGAF — дают на месте",
-"Адрес жилья в Думагете (Henia Hotel) и бронь дальше — иногда спрашивают",
+"Адрес жилья в Думагете (Fiesole Residence Inn) и бронь дальше — иногда спрашивают",
 "Наличные песо на сбор: ₱6 060 на двоих"
 ],
 "alt": "Запас по срокам: подаёте во вторник 15.12, в среду 16.12 ещё можно прийти повторно, четверг 17.12 — последний день. На Сикихоре офиса нет, поэтому раньше 15.12 подать не получится. Квитанцию об оплате сохраните — её спросят при втором продлении."
@@ -1771,7 +1702,7 @@ null
 "rows": [
 [
 "Жильё",
-698
+676
 ],
 [
 "Переезды с багажом",
@@ -1802,8 +1733,8 @@ null
 45
 ]
 ],
-"total": 1698,
-"rub": 140934,
+"total": 1676,
+"rub": 139108,
 "limit_rub": 150000
 },
 {
@@ -1814,7 +1745,7 @@ null
 "rows": [
 [
 "Жильё",
-499
+520
 ],
 [
 "Переезды с багажом",
@@ -1845,8 +1776,8 @@ null
 32
 ]
 ],
-"total": 1779,
-"rub": 147657,
+"total": 1800,
+"rub": 149400,
 "limit_rub": 150000
 }
 ],
@@ -1860,5 +1791,5 @@ null
 "elnido": 0,
 "manila": 0
 },
-"updated": "08.12.2026"
+"updated": "12.12.2026"
 };

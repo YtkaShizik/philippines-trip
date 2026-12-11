@@ -99,12 +99,13 @@ function hotelHTML(h, j, s){
   if (c.clean && c.clean !== "—") extra.push(/\d/.test(c.clean) ? `чистота ${c.clean}` : `чистоту ${c.clean}`);
   if (c.quiet && c.quiet !== "—") extra.push(c.quiet);
   if (extra.length) facts.push(esc(cap1(extra.join(", "))));
-  const plats = ["Booking", "Agoda", "Trip.com"].filter(p => (h.links || {})[p]).map(p => {
+  const plats = ["Booking", "Agoda", "Trip.com", "Airbnb"].filter(p => (h.links || {})[p]).map(p => {
     const v = h.prices[p];
     return ext(h.links[p], v == null ? `${p}: мест нет` : `${p} $${fmt(v)}`, v === h.best ? "best" : "");
   }).join("");
+  const tag = j === 0 ? (s && s.chosen ? "Ваш выбор" : "Входит в бюджет") : "";
   return `<article class="hotel${j === 0 ? " pick" : ""}">
-    <div><h4>${ext(gm(h.coords), esc(h.name))}</h4>${j === 0 ? '<p class="tag">Входит в бюджет</p>' : ""}</div>
+    <div><h4>${ext(gm(h.coords), esc(h.name))}</h4>${tag ? `<p class="tag">${tag}</p>` : ""}</div>
     <ul class="facts">${facts.map(f => `<li>${f}</li>`).join("")}</ul>
     <div class="pm"><p class="p">${esc(h.pros[0])}</p><p class="m">${esc(h.cons[0])}</p></div>
     <div class="plat">${plats}</div>
@@ -132,7 +133,7 @@ function stopHTML(s, i){
       <div class="photos" style="--n:${photos.length}">${photos.map((k, n) => `<button type="button" data-s="${i}" data-i="${n}" aria-label="Фото: ${esc(CAP[k])}"><img loading="lazy" src="img/${k}.jpg" alt=""><span>${esc(CAP[k])}</span></button>`).join("")}</div>
       ${days ? `<ul class="days">${days}</ul>` : ""}
       ${s.stay ? `<p class="stay">${esc(s.stay.name)}: ${esc(s.stay.note)}.</p>` : ""}
-      ${s.hotels ? `<h3 class="hh">Где жить</h3><p>Цены за ${nights(s.nights)} на двоих, с налогами. Подсвечена самая низкая.</p><div class="hotels">${s.hotels.map((h, j) => hotelHTML(h, j, s)).join("")}</div>` : ""}
+      ${s.hotels ? `<h3 class="hh">${s.chosen ? "Где живёте" : "Где жить"}</h3><p>${s.chosen ? `Цена за ${nights(s.nights)} на двоих, с налогами, на ${T.updated}.` : `Цены за ${nights(s.nights)} на двоих, с налогами и сборами, на ${T.updated}. Подсвечена самая низкая.`}</p><div class="hotels">${s.hotels.map((h, j) => hotelHTML(h, j, s)).join("")}</div>${s.hnote ? `<p class="hnote">${esc(s.hnote)}</p>` : ""}` : ""}
     </div></details>`;
 }
 $("#stops").innerHTML = S.map((s, i) => stopHTML(s, i) + (L[i] && day(S[i].co) >= today ? legHTML(L[i], i) : "")).join("");
