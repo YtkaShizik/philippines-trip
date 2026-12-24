@@ -24,7 +24,7 @@ summary::-webkit-details-marker{display:none}
 /* ---------- каркас: телефон и планшет — одна колонка ---------- */
 .page{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s3);max-width:1680px;margin:0 auto;padding:var(--s3) var(--s2) var(--s5)}
 .side{display:contents}
-.head{order:1}.now{order:2}.line{order:3}.tiles{order:4}.stops{order:5}.tools{order:6}.foot{order:7}
+.head{order:1}.now{order:2}.line{order:3}.todo{order:4}.tiles{order:5}.stops{order:6}.tools{order:7}.foot{order:8}
 
 /* ---------- шапка ---------- */
 .head h1{font:600 clamp(28px,3.4vw,46px)/1.1 var(--head);letter-spacing:-.015em}
@@ -53,6 +53,13 @@ summary::-webkit-details-marker{display:none}
 .st.cur i{background:var(--jeep);border-color:var(--jeep);color:#203238}
 .boat{position:absolute;top:-27px;left:7px;font-size:17px;line-height:1;animation:bob 2.6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-3px) rotate(-6deg)}}
+
+/* ---------- что забронировать первым ---------- */
+.todo{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:var(--s2)}
+.todo h2{font:600 18px/1.3 var(--head)}
+.todo ul{list-style:none;padding:0;margin-top:var(--s1);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:var(--s1) var(--s4);font-size:15px}
+.todo li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;align-items:baseline}
+.todo b{font-size:14px;font-weight:600;color:var(--flag)}
 
 /* ---------- виза и бюджет ---------- */
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -98,6 +105,8 @@ summary::-webkit-details-marker{display:none}
 .days li:first-child{border-top:0;padding-top:0}
 .days .dd{display:block;margin-bottom:2px;font-size:14px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
 .days .cost{display:inline-block;margin-left:6px;padding:0 7px;border-radius:6px;background:var(--tint);font-size:14px;font-weight:500;white-space:nowrap}
+.food{margin-top:var(--s2);max-width:80ch;font-size:15px}
+.food b{font-weight:600}
 .stay{margin-top:var(--s3);max-width:80ch;padding:12px var(--s2);border-radius:var(--r);background:var(--tint);font-size:15px}
 
 .hh{margin-top:var(--s4);font:600 18px/1.3 var(--head)}
@@ -151,7 +160,7 @@ summary::-webkit-details-marker{display:none}
 .tools summary:hover{color:var(--sea)}
 .in{padding-bottom:var(--s3);font-size:15px}
 #map{height:min(420px,70vh);border-radius:var(--r);border:1px solid var(--line);overflow:hidden;background:var(--tint)}
-.pin{width:26px;height:26px;border-radius:50%;border:2px solid #fff;background:#0e6584;color:#fff;font:600 13px/22px "Fira Sans",sans-serif;text-align:center}
+.pin{width:26px;height:26px;border-radius:13px;border:2px solid #fff;background:#0e6584;color:#fff;font:600 13px/22px "Fira Sans",sans-serif;text-align:center}
 .calc>p{margin-bottom:var(--s1);font-size:14px;color:var(--muted)}
 .bagrow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 12px;align-items:center;margin-top:12px}
 .bagrow output{font-weight:600;font-variant-numeric:tabular-nums}
@@ -193,10 +202,11 @@ summary::-webkit-details-marker{display:none}
 /* ---------- компьютер: во всю ширину, справа закреплённая панель ---------- */
 @media (min-width:1100px){
   body{font-size:17px}
-  .page{grid-template-columns:minmax(0,1fr) 360px;grid-template-areas:"head now" "line line" "stops side" "foot side";
+  .page{grid-template-columns:minmax(0,1fr) 360px;grid-template-areas:"head now" "line line" "todo todo" "stops side" "foot side";
     column-gap:var(--s5);row-gap:var(--s4);padding:var(--s4) clamp(24px,3.5vw,64px) var(--s5)}
   .head{grid-area:head;align-self:center}
   .now{grid-area:now;align-self:center}
+  .todo{grid-area:todo}
   .line{grid-area:line;margin:0;padding:30px 0 0}
   .stops{grid-area:stops;align-self:start}
   .foot{grid-area:foot}

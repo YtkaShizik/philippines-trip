@@ -2,7 +2,9 @@
 "use strict";
 const T = window.TRIP, R = T.rates, S = T.stops, L = T.legs;
 const $ = (s, el = document) => el.querySelector(s);
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+// числа «2 051» и даты «29.12–03.01» не разрываются между строками
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]))
+  .replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0").replace(/(\d)–(?=\d)/g, "$1\u2060–\u2060");
 const gm = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
 const ext = (href, text, cls = "") => `<a${cls ? ` class="${cls}"` : ""} href="${esc(href)}" target="_blank" rel="noopener">${text}</a>`;
 // [подпись](запрос для Google Карт) и **жирный**
@@ -28,6 +30,7 @@ const CAP = {moal_sardines:"Сардины у Панагсамы",moal_turtle:"�
  cor_kayangan:"Озеро Каянган",cor_twin:"Лагуна Twin Lagoon",cor_barracuda:"Озеро Барракуда",cor_tapyas:"Гора Тапьяс",cor_maquinit:"Источник Макинит",cor_town:"Корон вечером",
  eln_biglagoon:"Big Lagoon",eln_smalllagoon:"Small Lagoon",eln_bacuit:"Залив Бакуит",eln_nacpan:"Пляж Накпан",eln_corong:"Пляж Коронг-Коронг",eln_town:"Эль-Нидо",
  bac_ruins:"Руины The Ruins",bac_capitol:"Озеро у Капитолия",bac_cathedral:"Собор Сан-Себастьян",bac_silay:"Balay Negrense в Силае",bac_mambukal:"Источники Мамбукал",
+ tag_taal:"Вулкан Тааль",tag_park:"People's Park",tag_cross:"Crosswinds",tag_sky:"Sky Ranch",bgc_high:"Bonifacio High Street",bgc_sky:"Район BGC",bgc_burgos:"Burgos Circle",
  mnl_intramuros:"Интрамурос",mnl_santiago:"Форт Сантьяго",mnl_agustin:"Церковь Сан-Агустин",mnl_binondo:"Чайнатаун Бинондо",mnl_museum:"Национальный музей",mnl_bay:"Манильский залив"};
 // короткая строка билета: значок, перевозчики, когда выезжать
 const LEG = {
@@ -37,12 +40,12 @@ const LEG = {
   l4:["🚌","Автобус Ceres через Мабинай","выезд ~7:00, в пути ~6 ч"],
   l4b:["⛴","Паром OceanJet","13:00 или 16:00, в пути ~1 ч"],
   l5:["🚌","Автобус Ceres до Катиклана и лодка","выезд 7:00, в пути ~7,5 ч"],
-  l6:["⛴","Паром Starlite до Роксаса и автобус","выезд 7:00, в пути 9–10 ч"],
-  l7:["🚢","Паром до Батангаса и корабль Atienza","корабль в 18:00, ночь на борту"],
-  l8:["⛴","Паром Montenegro","6:00 или 8:00, в пути ~3,5 ч"],
-  l9:["🚢","Корабль Atienza","30–36 ч, ночь на борту"],
-  l10:["✈","Grab до аэропорта","выезд за 4 ч до вылета"]};
-const DEADLINE = {1:"2026-12-17", 2:"2027-01-15"};
+  l6:["🚢","2GO до Батангаса и корабль Atienza","выход в 14:00, две ночи на борту"],
+  l7:["⛴","Скоростной паром Atienza","7:00, в пути ~3,5 ч"],
+  l8:["⛴","Скоростной паром Atienza","12:30, в пути ~3,5 ч"],
+  l9:["🚢","2GO до Манилы и Grab","20:30, ночь на борту"],
+  l10:["🚕","Grab до BGC","выезд после 10:00, ~2 ч"],
+  l11:["✈","Grab до аэропорта","выезд за 4 ч до вылета"]};
 
 const now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
 const dayDiff = s => Math.round((day(s) - today) / 864e5);
@@ -77,15 +80,17 @@ if (curIdx > 1) requestAnimationFrame(() => { const el = $("#line"), st = el.que
 /* ---------- виза и бюджет ---------- */
 (function(){
   let html = "";
-  const v = T.visa.find(x => dayDiff(DEADLINE[x.n]) >= 0);
-  if (v) { const left = dayDiff(DEADLINE[v.n]);
-    html += `<a class="tile" href="#d-visa"><h2>Виза, продление №${v.n}</h2><div class="v${left <= 10 ? " warn" : ""}">до ${dm(DEADLINE[v.n])}</div><p>Подать ${esc(v.when.split(",")[0])}. Осталось ${daysW(left)}.</p></a>`; }
+  const vi = T.visa_info, left = dayDiff(vi.until);
+  if (left >= 0) html += `<a class="tile" href="#d-visa"><h2>Виза действует</h2><div class="v${left <= 5 ? " warn" : ""}">до ${dm(vi.until)}</div><p>${esc(vi.tile)}</p></a>`;
   html += `<a class="tile" href="#d-budget"><h2>Лимит 150 тыс. ₽ в месяц</h2>` + T.budget.map(b => {
     const r = b.total * R.rub_usd, p = Math.min(100, r / b.limit_rub * 100);
     return `<div class="mrow"><span>${esc(b.label.split(" ")[0])}</span><b>${(r / 1000).toFixed(1).replace(".", ",")} тыс.</b></div><div class="bar${p > 97 ? " hot" : ""}"><i style="width:${p.toFixed(1)}%"></i></div>`;
   }).join("") + `</a>`;
   $("#tiles").innerHTML = html;
 })();
+
+/* ---------- что забронировать первым ---------- */
+$("#todo").innerHTML = `<h2>Забронировать первым</h2><ul>${T.todo.map(([w, t, u]) => `<li><b>${esc(w)}</b>${ext(u, esc(t))}</li>`).join("")}</ul>`;
 
 /* ---------- остановки ---------- */
 const wifiText = w => !w || w === "—" ? "" : /^\d+([,.]\d)?$/.test(w) ? `Wi-Fi: ${w} из 10 в отзывах` : `Wi-Fi: ${w}`;
@@ -121,8 +126,8 @@ function legHTML(l, i){
 }
 function stopHTML(s, i){
   const cur = i === curIdx, past = day(s.co) <= today, pick = s.hotels && s.hotels[0];
-  const hn = s.past ? "" : s.stay ? s.stay.name : pick ? pick.name : "";
-  const pr = s.past ? `<small>пройдено</small>` : s.stay ? `<b>₱1 100</b><small>за ночь</small>` : pick ? `<b>$${fmt(pick.best)}</b><small>${usdRub(pick.best)}</small>` : "";
+  const hn = past ? "" : s.stay ? s.stay.name : pick ? pick.name : "";
+  const pr = past ? `<small>пройдено</small>` : s.stay ? `<b>₱1 100</b><small>за ночь</small>` : pick ? `<b>$${fmt(pick.best)}</b><small>${usdRub(pick.best)}</small>` : "";
   const photos = s.photos.filter(k => CAP[k]);
   const days = s.days.map(([d, t, c]) =>
     `<li><span class="dd">${esc(d)}</span><span>${rich(t)}${c ? ` <span class="cost">${esc(c)}</span>` : ""}</span></li>`).join("");
@@ -132,8 +137,9 @@ function stopHTML(s, i){
       <p class="lede">${rich(s.lede)}</p>
       <div class="photos" style="--n:${photos.length}">${photos.map((k, n) => `<button type="button" data-s="${i}" data-i="${n}" aria-label="Фото: ${esc(CAP[k])}"><img loading="lazy" src="img/${k}.jpg" alt=""><span>${esc(CAP[k])}</span></button>`).join("")}</div>
       ${days ? `<ul class="days">${days}</ul>` : ""}
-      ${s.stay ? `<p class="stay">${esc(s.stay.name)}: ${esc(s.stay.note)}.</p>` : ""}
-      ${s.hotels ? `<h3 class="hh">${s.chosen ? "Где живёте" : "Где жить"}</h3><p>${s.chosen ? `Цена за ${nights(s.nights)} на двоих, с налогами, на ${T.updated}.` : `Цены за ${nights(s.nights)} на двоих, с налогами и сборами, на ${T.updated}. Подсвечена самая низкая.`}</p><div class="hotels">${s.hotels.map((h, j) => hotelHTML(h, j, s)).join("")}</div>${s.hnote ? `<p class="hnote">${esc(s.hnote)}</p>` : ""}` : ""}
+      ${s.food && !past ? `<p class="food"><b>Где поесть.</b> ${rich(s.food)}</p>` : ""}
+      ${s.stay && !past ? `<p class="stay">${esc(s.stay.name)}: ${esc(s.stay.note)}.</p>` : ""}
+      ${s.hotels && !past ? `<h3 class="hh">${s.chosen ? "Где живёте" : "Где жить"}</h3><p>${s.chosen ? `Цена за ${nights(s.nights)} на двоих, с налогами, на ${T.updated}.` : `Цены за ${nights(s.nights)} на двоих, с налогами и сборами, на ${T.updated}. Подсвечена самая низкая.`}</p><div class="hotels">${s.hotels.map((h, j) => hotelHTML(h, j, s)).join("")}</div>${s.hnote ? `<p class="hnote">${esc(s.hnote)}</p>` : ""}` : ""}
     </div></details>`;
 }
 $("#stops").innerHTML = S.map((s, i) => stopHTML(s, i) + (L[i] && day(S[i].co) >= today ? legHTML(L[i], i) : "")).join("");
@@ -146,8 +152,8 @@ addEventListener("hashchange", () => openTarget(decodeURIComponent(location.hash
 
 /* ---------- карта: Leaflet грузится, только когда карту открыли ---------- */
 const WAY = [[9.9491,123.3692],[10.10,123.60],[9.880,123.600],[9.800,123.790],[9.5487,123.7737],[9.645,123.850],[9.215,123.515],[9.158,123.4955],[9.215,123.515],[9.3076,123.3087],
- [9.73,122.92],[10.67,122.95],[10.70,122.57],[11.15,122.33],[11.93,121.95],[11.96,121.926],[11.93,121.95],[12.59,121.52],[13.41,121.18],[13.5206,120.9755],[13.75,121.05],
- [13.3,120.6],[12.3,120.3],[11.999,120.203],[11.6,119.75],[11.18,119.39],[12.2,119.6],[13.5,120.3],[14.577,120.981]];
+ [9.73,122.92],[10.67,122.95],[10.70,122.57],[11.15,122.33],[11.93,121.95],[11.96,121.926],[11.93,121.95],[12.6,121.75],[13.3,121.45],[13.75,121.05],
+ [13.3,120.6],[12.3,120.3],[11.999,120.203],[11.6,119.75],[11.18,119.39],[11.6,119.75],[11.999,120.203],[12.6,119.95],[13.9,120.2],[14.61,120.96],[14.1153,120.9621],[14.556,121.053],[14.509,121.019]];
 const dMap = $("#d-map");
 dMap.addEventListener("toggle", () => {
   if (!dMap.open || dMap.dataset.done) return; dMap.dataset.done = "1";
@@ -158,8 +164,11 @@ function drawMap(){
   const Lf = window.L, m = Lf.map("map", {scrollWheelZoom:false});
   Lf.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:18, attribution:"© OpenStreetMap"}).addTo(m);
   Lf.polyline(WAY, {color:"#0e6584", weight:3, dashArray:"8 10"}).addTo(m);
-  S.forEach((s, i) => Lf.marker(s.coords, {title:s.name, icon:Lf.divIcon({className:"", html:`<div class="pin">${i + 1}</div>`, iconSize:[26,26], iconAnchor:[13,13]})})
-    .addTo(m).bindPopup(`<b>${esc(s.name)}</b>, ${rng(s.ci, s.co)}<br><a href="#${s.id}">Открыть остановку</a>`));
+  const pins = [];   // остановки в одном месте (Корон до и после Эль-Нидо) — одна метка «8, 10»
+  S.forEach((s, i) => { const p = pins.find(p => p.at.join() === s.coords.join()); p ? p.st.push([s, i]) : pins.push({at:s.coords, st:[[s, i]]}); });
+  pins.forEach(p => { const w = p.st.length > 1 ? 46 : 26;
+    Lf.marker(p.at, {title:p.st[0][0].name, icon:Lf.divIcon({className:"", html:`<div class="pin" style="width:${w}px">${p.st.map(x => x[1] + 1).join(", ")}</div>`, iconSize:[w,26], iconAnchor:[w / 2,13]})})
+      .addTo(m).bindPopup(p.st.map(([s]) => `<b>${esc(s.name)}</b>, ${rng(s.ci, s.co)}<br><a href="#${s.id}">Открыть остановку</a>`).join("<br>")); });
   m.fitBounds(Lf.latLngBounds(WAY).pad(.05));
 }
 if (matchMedia("(min-width:1100px)").matches) dMap.open = true;
@@ -167,14 +176,13 @@ if (matchMedia("(min-width:1100px)").matches) dMap.open = true;
 /* ---------- перевес багажа ---------- */
 const BAGS = [["Большой чемодан 1",25,0],["Большой чемодан 2",25,1],["Маленький чемодан 1",10.5,0],["Маленький чемодан 2",10.5,1]];
 const FERRY = [
-  {n:"OceanJet: Тагбиларан → Сикихор", free:10, t:[[10,15],[30,25],[1e9,30]]},
   {n:"OceanJet: Бакалод → Илоило", free:10, t:[[10,10],[30,20],[1e9,25]]},
-  {n:"Starlite: Катиклан → Роксас", free:50, t:[[1e9,10]]},
+  {n:"2GO: Катиклан → Батангас", free:50, t:[[1e9,25]], est:1},
   {n:"Atienza: Батангас → Корон", free:25, t:[[1e9,25]], est:1},
-  {n:"Atienza: Эль-Нидо → Манила", free:25, t:[[1e9,25]], est:1}];
+  {n:"2GO: Корон → Манила", free:50, t:[[1e9,25]], est:1}];
 const kg = w => String(w).replace(".", ",") + " кг";
 const fee = (f, w) => { const x = Math.max(0, w - f.free); return x ? x * f.t.find(([lim]) => x <= lim)[1] : 0; };
-$("#calc").innerHTML = `<p>Укажите вес каждого чемодана и на кого он записан. Тарифы OceanJet (с 06.02.2026) и Starlite — с сайтов перевозчиков. Тариф Atienza за килограмм — оценка.</p>` +
+$("#calc").innerHTML = `<p>Укажите вес каждого чемодана и на кого он записан. Нормы OceanJet и 2GO — с сайтов перевозчиков. Цена лишнего килограмма у Atienza и 2GO — оценка.</p>` +
   BAGS.map(([n, w, p], i) => `<div class="bagrow"><label for="b${i}">${n}</label><output id="o${i}" for="b${i}"></output>
     <select id="p${i}" aria-label="На кого записан: ${n}"><option value="0"${p ? "" : " selected"}>на 1-го</option><option value="1"${p ? " selected" : ""}>на 2-го</option></select>
     <input type="range" id="b${i}" min="0" max="35" step="0.5" value="${w}"></div>`).join("") + `<div class="fees" id="fees"></div>`;
@@ -190,28 +198,24 @@ BAGS.forEach((b, i) => { $("#b" + i).addEventListener("input", calc); $("#p" + i
 calc();
 
 /* ---------- виза, бюджет, советы, источники ---------- */
-$("#visa").innerHTML = T.visa.map(v => {
-  const [place, ...rest] = v.where.split(". ");
-  return `<div class="vis"><h3>${esc(v.title)}, ${esc(v.deadline)}</h3>
-    <p>${esc(cap1(v.when))}: ${ext(v.map, esc(place))}${rest.length ? ". " + esc(rest.join(". ")) : ""}</p>
-    <p>Срок после продления: ${esc(v.valid)}.</p><p>Стоимость: ${esc(v.cost)}.</p>
-    <ul>${v.docs.map(d => `<li>${esc(d)}</li>`).join("")}</ul><p class="alt">${esc(v.alt)}</p></div>`;
-}).join("");
+const V = T.visa_info;
+$("#visa").innerHTML = `<div class="vis"><h3>${esc(V.title)}.${V.until.slice(0, 4)} включительно</h3><ul>${V.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
 $("#budget").innerHTML = T.budget.map(b => `<div class="mon"><h3>${esc(b.label)}: ${usdRub(b.total)}</h3>` +
   b.rows.map(([k, v]) => `<div class="brow"><span>${esc(k)}</span><span>${usdRub(v)}</span></div>`).join("") + `</div>`).join("") +
-  `<p class="rate">Курс: $1 = ₱${String(R.php_usd).replace(".", ",")} = ${fmt(R.rub_usd)} ₽. Жильё посчитано по варианту «Входит в бюджет». Билет домой и страховка не входят.</p>`;
+  `<p class="rate">Курс: $1 = ₱${String(R.php_usd).replace(".", ",")} = ${fmt(R.rub_usd)} ₽. Жильё посчитано по варианту «Входит в бюджет». Билет домой и страховка не входят. ${esc(T.food_note)}</p>`;
 const TIPS = [
  "Цену трайсикла или лодки договаривайтесь до посадки: за всю машину, с багажом и до какой точки.",
- "Такси на Бохоле и в Маниле — только по счётчику, иначе вызывайте Grab.",
+ "В Маниле и Тагайтае вызывайте Grab: цена видна заранее.",
  "Носильщику в порту ₱20–50 за чемодан, сумму называйте заранее.",
- "На OceanJet сдавайте багаж на каждого отдельно: перевес до 30 кг стоит ₱25 за кг, а не ₱30.",
- "Снимайте деньги в банкоматах BDO, BPI или Metrobank, комиссия ~₱250. На Сикихоре и в Эль-Нидо держите наличные на 3 дня.",
- "Билеты Atienza и Montenegro на январь покупайте за неделю, с собой нужна копия паспорта."];
+ "На OceanJet в Илоило сдавайте багаж на каждого отдельно: так перевес дешевле.",
+ "В Эль-Нидо берите только маленькие чемоданы, большие оставьте в отеле на Короне.",
+ "Снимайте деньги в банкоматах BDO, BPI или Metrobank, комиссия ~₱250. В Короне и Эль-Нидо держите наличные на 3 дня.",
+ "На Atienza и 2GO берите с собой паспорта и копии: билеты именные."];
 $("#tips").innerHTML = TIPS.map(t => `<li>${esc(t)}</li>`).join("");
 fetch("img/credits.json").then(r => r.json()).then(c => {
   $("#sources").innerHTML = `<ul>${T.sources.map(([a, u]) => `<li>${ext(u, esc(a))}</li>`).join("")}</ul>
-    <p>Фото мест — с Wikimedia Commons, свободные лицензии. Фото номеров смотрите по ссылкам Booking, Agoda и Trip.com.</p>
-    <ul class="cr">${Object.keys(CAP).filter(k => c[k]).map(k => `<li>${esc(CAP[k])}: ${ext(c[k].page, esc((c[k].author || "Wikimedia Commons").slice(0, 40)))}, ${esc(c[k].license)}</li>`).join("")}</ul>`;
+    <p>Фото мест — с Wikimedia Commons, свободные лицензии. Фото номеров смотрите по ссылкам Booking, Agoda и Airbnb.</p>
+    <ul class="cr">${Object.keys(CAP).filter(k => c[k] && S.some(s => s.photos.includes(k))).map(k => `<li>${esc(CAP[k])}: ${ext(c[k].page, esc((c[k].author || "Wikimedia Commons").slice(0, 40)))}, ${esc(c[k].license)}</li>`).join("")}</ul>`;
 }).catch(() => {});
 $("#foot").textContent = `Цены проверены ${T.updated}. Отели — итог с налогами на двоих, паромы — по сайтам перевозчиков. Ничего не забронировано.`;
 
