@@ -320,7 +320,7 @@ null
 "ilo_molo",
 "ilo_jaro"
 ],
-"lede": "Три спокойных дня в новом районе Megaworld: широкие чистые улицы, кафе Festive Walk и набережная. Раньше 29.12 на Боракай не выгодно: Новый год там почти распродан.",
+"lede": "Три спокойных дня в новом районе Megaworld: широкие чистые улицы, кафе Festive Walk и набережная.",
 "days": [
 [
 "сб 26.12",
@@ -438,11 +438,11 @@ null
 },
 {
 "id": "boracay",
-"name": "Боракай",
+"name": "Боракай, Новый год",
 "island": "о. Боракай",
 "ci": "2026-12-29",
-"co": "2027-01-03",
-"nights": 5,
+"co": "2027-01-02",
+"nights": 4,
 "coords": [
 11.96,
 121.926
@@ -450,9 +450,7 @@ null
 "photos": [
 "bor_white",
 "bor_puka",
-"bor_paraw",
-"bor_luho",
-"bor_bulabog"
+"bor_paraw"
 ],
 "lede": "Новый год на лучшем пляже страны: чисто, спокойно, вдоль моря итальянские, греческие и испанские рестораны.",
 "days": [
@@ -473,13 +471,8 @@ null
 ],
 [
 "пт 01.01",
-"Тихий [пляж Пука](Puka Shell Beach Boracay). Вечером вид с [горы Лухо](Mount Luho View Park Boracay) (~₱120/чел).",
-"₱240"
-],
-[
-"сб 02.01",
-"Закат на парусной лодке парао у [Станции 2](White Beach Station 2 Boracay): ~₱1 000 с человека в общей лодке.",
-"₱2 000"
+"Тихий [пляж Пука](Puka Shell Beach Boracay), он ближе всего к Newcoast.",
+null
 ]
 ],
 "hotels": [
@@ -493,14 +486,14 @@ null
 "Booking": null,
 "Agoda": null,
 "Trip.com": null,
-"Airbnb": 296
+"Airbnb": 237
 },
-"best": 296,
+"best": 237,
 "links": {
-"Airbnb": "https://www.airbnb.com/rooms/1009039985033016307?check_in=2026-12-29&check_out=2027-01-03&adults=2"
+"Airbnb": "https://www.airbnb.com/rooms/1009039985033016307?check_in=2026-12-29&check_out=2027-01-02&adults=2"
 },
 "pros": [
-"Горячая вода, бассейн, свой пляж в нескольких минутах",
+"Горячая вода, бассейн, своя кухня",
 "Современный закрытый район"
 ],
 "cons": [
@@ -521,20 +514,20 @@ null
 "coords": "11.947539,121.932759",
 "near": "300 м до White Beach у Станции 3",
 "prices": {
-"Booking": 283,
+"Booking": 229,
 "Agoda": null,
 "Trip.com": null,
 "Airbnb": null
 },
-"best": 283,
+"best": 229,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/boracay-sunset-view-2-min-walk-to-white-beach.ru.html?checkin=2026-12-29&checkout=2027-01-03&group_adults=2&no_rooms=1&selected_currency=USD"
+"Booking": "https://www.booking.com/hotel/ph/boracay-sunset-view-2-min-walk-to-white-beach.ru.html?checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
 "Рестораны и пляж пешком, балкон с видом на море"
 ],
 "cons": [
-"Про горячую воду спросите: хозяин подтверждает бронь за 24 часа, потом возврата нет"
+"Про горячую воду спросите: после подтверждения возврата нет"
 ],
 "checks": {
 "hot": "?",
@@ -554,11 +547,11 @@ null
 "Booking": null,
 "Agoda": null,
 "Trip.com": null,
-"Airbnb": 303
+"Airbnb": 245
 },
-"best": 303,
+"best": 245,
 "links": {
-"Airbnb": "https://www.airbnb.com/rooms/22798255?check_in=2026-12-29&check_out=2027-01-03&adults=2"
+"Airbnb": "https://www.airbnb.com/rooms/22798255?check_in=2026-12-29&check_out=2027-01-02&adults=2"
 },
 "pros": [
 "Горячая вода, бассейн, частный пляж, охрана круглосуточно"
@@ -577,398 +570,286 @@ null
 ],
 "acts": {
 "2026-12": 0,
-"2027-01": 2240
+"2027-01": 0
 },
 "food": "[Aria Cucina Italiana](Aria Cucina Italiana Boracay) и [Cyma](Cyma Greek Taverna Boracay) в D'Mall — Италия и Греция, [Dos Mestizos](Dos Mestizos Boracay) — паэлья, [Bistro des Amis](Bistro des Amis Boracay) у Станции 3.",
-"hnote": "На Новый год остров почти распродан: на Agoda и Trip.com подходящего на эти даты нет. Бронируйте сразу."
+"hnote": "На Новый год остров почти распродан. С 2 января цены падают вдвое, поэтому 02.01 переезжаете в жильё дешевле."
 },
 {
-"id": "coron",
-"name": "Корон",
-"island": "о. Бусуанга, Палаван",
-"ci": "2027-01-05",
-"co": "2027-01-06",
-"nights": 1,
+"id": "boracay2",
+"name": "Боракай",
+"island": "о. Боракай",
+"ci": "2027-01-02",
+"co": "2027-01-05",
+"nights": 3,
 "coords": [
-11.999,
-120.203
+11.96,
+121.926
 ],
 "photos": [
-"cor_tapyas",
-"cor_maquinit",
-"cor_town"
+"bor_bulabog",
+"bor_luho"
 ],
-"lede": "Приход корабля утром, день на отдых и закат над бухтой. Большие чемоданы остаются здесь: через три дня вы вернётесь.",
+"lede": "Три дня после праздников: людей меньше, жильё вдвое дешевле, те же рестораны.",
 "days": [
 [
+"сб 02.01",
+"Переезд в полдень. Закат на [White Beach](White Beach Station 3 Boracay).",
+null
+],
+[
+"вс 03.01",
+"[Пляж Булабог](Bulabog Beach Boracay), где катаются кайтсёрферы, и вид с [горы Лухо](Mount Luho View Park Boracay) (~₱120/чел).",
+"₱240"
+],
+[
+"пн 04.01",
+"Работа и пляж.",
+null
+],
+[
 "вт 05.01",
-"Корабль приходит ~9:00. Отдых. Закат на [горе Тапьяс](Mount Tapyas Coron) (бесплатно, ~700 ступенек), потом горячий источник [Макинит](Maquinit Hot Spring Coron) (~₱200/чел + трайсикл ~₱400).",
-"₱800"
+"Выселение, чемоданы оставить в отеле. Пляж до вечера, в порт выезжать около 19:00: корабль в 23:00.",
+null
 ]
 ],
 "hotels": [
 {
-"name": "Rain Haven Lodging House",
-"rating": "Agoda 8,9 (342) · Booking 8,8 (287)",
-"size": "номер делюкс с кондиционером",
-"coords": "12.002740,120.197571",
-"near": "верх города, тихо; до порта на трайсикле",
+"name": "Gracias Inn Boracay",
+"rating": "Booking 8,9 (68)",
+"size": "стандартный двухместный",
+"coords": "11.950696,121.931374",
+"near": "~750 м до White Beach, ближе к Булабогу",
 "prices": {
-"Booking": 26,
+"Booking": 75,
 "Agoda": null,
 "Trip.com": null,
 "Airbnb": null
 },
-"best": 26,
+"best": 75,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/rain-haven-lodging-house.ru.html?checkin=2027-01-05&checkout=2027-01-06&group_adults=2&no_rooms=1&selected_currency=USD"
+"Booking": "https://www.booking.com/hotel/ph/gracias-inn.ru.html?checkin=2027-01-02&checkout=2027-01-05&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
-"Горячий душ в 8 отзывах, ночью тихо",
-"Можно попросить оставить большие чемоданы на время Эль-Нидо"
+"Горячий душ и холодный кондиционер в отзывах, Wi-Fi 9,0"
 ],
 "cons": [
-"До ресторанов 15–20 минут пешком"
+"Деньги возвращают только частично"
 ],
 "checks": {
 "hot": "да",
-"wifi": "9,5",
+"wifi": "9,0",
 "ac": "да",
 "clean": "9,0",
-"quiet": "тихо"
+"quiet": "—"
 }
 },
 {
-"name": "Nipa Hut Lodging House",
-"rating": "Booking 9,3 (139)",
-"size": "маленький двухместный, завтрак включён",
-"coords": "12.006070,120.200000",
-"near": "у города, тихая улица",
+"name": "Marnin's Place",
+"rating": "Booking 8,9 (168)",
+"size": "делюкс",
+"coords": "11.951560,121.946660",
+"near": "восток острова, ~2 км до White Beach",
 "prices": {
-"Booking": 28,
+"Booking": 73,
 "Agoda": null,
 "Trip.com": null,
 "Airbnb": null
 },
-"best": 28,
+"best": 73,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/nipa-hut-lodging-house.ru.html?checkin=2027-01-05&checkout=2027-01-06&group_adults=2&no_rooms=1&selected_currency=USD"
+"Booking": "https://www.booking.com/hotel/ph/marnin-39-s-bora-place.ru.html?checkin=2027-01-02&checkout=2027-01-05&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
-"Горячая вода в свежем отзыве, завтрак включён, Wi-Fi 10"
+"Горячий душ с напором, общая кухня"
 ],
 "cons": [
-"Душ и туалет у стандартных номеров, похоже, общие"
+"Далеко от White Beach и кафе"
 ],
 "checks": {
 "hot": "да",
-"wifi": "10",
+"wifi": "8,5",
 "ac": "да",
-"clean": "9,4",
+"clean": "9,2",
 "quiet": "тихо"
 }
 },
 {
-"name": "Orchrd Lodge",
-"rating": "Booking 9,3 (126)",
-"size": "номер делюкс",
-"coords": "12.013531,120.190000",
-"near": "~1,5 км до центра",
+"name": "Happy's Homestay",
+"rating": "Booking 8,6 (140)",
+"size": "двухместный делюкс",
+"coords": "Happy's Homestay Boracay",
+"near": "восток острова, тихо",
 "prices": {
-"Booking": 43,
+"Booking": 74,
 "Agoda": null,
 "Trip.com": null,
 "Airbnb": null
 },
-"best": 43,
+"best": 74,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/orchrd-lodge.ru.html?checkin=2027-01-05&checkout=2027-01-06&group_adults=2&no_rooms=1&selected_currency=USD"
+"Booking": "https://www.booking.com/hotel/ph/happy-39-s-homestay.ru.html?checkin=2027-01-02&checkout=2027-01-05&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
-"Новый и очень чистый (9,7), Wi-Fi 10"
+"Тёплая вода в душе, просторно, персонал 9,4"
 ],
 "cons": [
-"«Горячая вода бывает редко» — отзыв",
-"Слышно улицу"
+"Wi-Fi слабее: 7,5"
 ],
 "checks": {
-"hot": "слабый",
-"wifi": "10",
+"hot": "да",
+"wifi": "7,5",
 "ac": "да",
-"clean": "9,7",
-"quiet": "—"
+"clean": "8,5",
+"quiet": "тихо"
 }
 }
 ],
 "acts": {
-"2027-01": 800
+"2027-01": 240
 },
-"food": "[Trattoria Altrové](Trattoria Altrove Coron) — пицца из печи и паста."
+"food": "[Aria Cucina Italiana](Aria Cucina Italiana Boracay) и [Cyma](Cyma Greek Taverna Boracay) в D'Mall, [Dos Mestizos](Dos Mestizos Boracay) — паэлья. Свежая рыба на [рынке D'Talipapa](D'Talipapa Market Boracay)."
 },
 {
-"id": "elnido",
-"name": "Эль-Нидо",
-"island": "Палаван",
+"id": "galera",
+"name": "Пуэрто-Галера",
+"island": "о. Миндоро",
 "ci": "2027-01-06",
-"co": "2027-01-09",
-"nights": 3,
+"co": "2027-01-11",
+"nights": 5,
 "coords": [
-11.18,
-119.3905
+13.5206,
+120.9755
 ],
 "photos": [
-"eln_biglagoon",
-"eln_smalllagoon",
-"eln_bacuit",
-"eln_nacpan",
-"eln_corong",
-"eln_town"
+"pg_white",
+"pg_sabang",
+"pg_tamaraw"
 ],
-"lede": "Лагуны, пляж Накпан и ухоженный район Лио. Здесь лучшая европейская кухня на Палаване.",
+"acts": {
+"2027-01": 2060
+},
+"lede": "Зелёные бухты с кораллами у самого берега, водопад и тихий городок у воды. Замена Палавану, на который не хватает бюджета.",
+"food": "[Arcobaleno Pizza](Arcobaleno Pizza Puerto Galera) (4,6 на Google), [Giorgio's Pizza & Pasta](Giorgio's Pizza & Pasta White Beach Puerto Galera) на White Beach, [The View Point](The View Point Bar and Restaurant Sabang Puerto Galera) в Сабанге, кофе в [Ocean Brew](Ocean Brew Muelle Puerto Galera) у причала.",
 "days": [
 [
 "ср 06.01",
-"Паром приходит ~10:30. Купание и ужин на [пляже Лио](Lio Beach El Nido).",
+"Корабль в Батангасе в 10:00, паром в 14:00. Вечером [бухта Муэлье](Muelle Pier Puerto Galera).",
 null
 ],
 [
 "чт 07.01",
-"Tour A (~₱1 500/чел): [Big Lagoon](Big Lagoon El Nido), [Small Lagoon](Small Lagoon El Nido), [Secret Lagoon](Secret Lagoon El Nido). Экосбор ₱400/чел и сбор Big Lagoon ₱200/чел.",
-"₱4 200"
+"[White Beach](White Beach Puerto Galera) на джипни (~₱100/чел) и [водопад Тамарау](Tamaraw Falls Puerto Galera) (~₱30/чел).",
+"₱260"
 ],
 [
 "пт 08.01",
-"[Пляж Накпан](Nacpan Beach) на общем ване (~₱200/чел в одну сторону). Закат и ужин на [Коронг-Коронге](Corong Corong Beach El Nido).",
-"₱800"
+"Снорклинг с берега у [Small La Laguna](Small La Laguna Beach Puerto Galera), маска ~₱150.",
+"₱300"
+],
+[
+"сб 09.01",
+"Острова и кораллы на лодке, ~₱1 500 за всю лодку.",
+"₱1 500"
+],
+[
+"вс 10.01",
+"Работа, отдых, сборы.",
+null
 ]
 ],
 "hotels": [
 {
-"name": "Номер у Лио со Starlink",
-"rating": "Airbnb 4,87 (30)",
-"size": "большой номер, 3 кровати, своя ванная",
-"coords": "Lio El Nido Palawan",
-"near": "5 минут до пляжа Лио, 10 минут до города",
+"name": "Aguada Hills Residence",
+"rating": "Booking 9,3 (52)",
+"size": "15 м², балкон и мини-кухня",
+"coords": "13.499677,120.951484",
+"near": "~500 м до бухты Муэлье и кафе",
 "prices": {
-"Booking": null,
+"Booking": 120,
 "Agoda": null,
 "Trip.com": null,
-"Airbnb": 153
+"Airbnb": null
 },
-"best": 153,
+"best": 120,
 "links": {
-"Airbnb": "https://www.airbnb.com/rooms/951337305398611995?check_in=2027-01-06&check_out=2027-01-09&adults=2"
+"Booking": "https://www.booking.com/hotel/ph/aguada-hills-residence.ru.html?checkin=2027-01-06&checkout=2027-01-11&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
-"Горячая вода и быстрый интернет Starlink",
-"Гости хвалят хозяев и чистоту, рядом аренда трайсикла"
+"Горячий душ и работающий Wi-Fi в отзывах, очень тихо"
 ],
 "cons": [
-"Не в центре: до ресторанов на трайсикле"
+"До пляжей на джипни или трайсикле"
 ],
 "checks": {
 "hot": "да",
-"wifi": "Starlink",
+"wifi": "есть",
 "ac": "да",
-"clean": "—",
-"quiet": "—"
+"clean": "9,3",
+"quiet": "тихо"
 }
 },
 {
-"name": "El Nido Garden Stay",
-"rating": "Airbnb 4,88 (32)",
-"size": "номер с кухней и своей ванной",
-"coords": "El Nido Palawan",
-"near": "тихий район, 10 минут до города и Лио",
+"name": "DB3 Riverside",
+"rating": "Airbnb 4,9 (94)",
+"size": "номер с кухней",
+"coords": "Aninuan Beach Puerto Galera",
+"near": "Анинуан, пляж в 5 минутах пешком",
 "prices": {
 "Booking": null,
 "Agoda": null,
 "Trip.com": null,
-"Airbnb": 130
+"Airbnb": 133
 },
-"best": 130,
+"best": 133,
 "links": {
-"Airbnb": "https://www.airbnb.com/rooms/1298955413986113311?check_in=2027-01-06&check_out=2027-01-09&adults=2"
+"Airbnb": "https://www.airbnb.com/rooms/21650132?check_in=2027-01-06&check_out=2027-01-11&adults=2"
 },
 "pros": [
-"Горячая вода, кухня, дешевле на $23"
+"Горячая вода, чисто, рядом два красивых пляжа"
 ],
 "cons": [
-"Обычный жилой район вокруг"
+"Дороже на $13, от порта дальше"
 ],
 "checks": {
 "hot": "да",
 "wifi": "есть",
 "ac": "да",
 "clean": "—",
-"quiet": "тихо"
-}
-},
-{
-"name": "Barco El Nido Hotel",
-"rating": "Agoda 8,9 (2 054)",
-"size": "15 м², кровать queen",
-"coords": "Barco El Nido Hotel",
-"near": "~700 м до центра, рестораны пешком",
-"prices": {
-"Booking": null,
-"Agoda": 207,
-"Trip.com": null,
-"Airbnb": null
-},
-"best": 207,
-"links": {
-"Agoda": "https://www.agoda.com/partners/partnersearch.aspx?hid=49351487&checkin=2027-01-06&checkout=2027-01-09&adults=2&rooms=1&currency=USD"
-},
-"pros": [
-"Отель в городе, персонал 9,4, бесплатная отмена"
-],
-"cons": [
-"Горячую воду в отзывах не нашёл — спросите",
-"Дороже на $54"
-],
-"checks": {
-"hot": "?",
-"wifi": "—",
-"ac": "да",
-"clean": "9,1",
 "quiet": "—"
 }
-}
-],
-"hnote": "Дешёвый Bai Quaba убрал: в отзывах холодный душ и бедный район вокруг.",
-"acts": {
-"2027-01": 5000
-},
-"food": "[Bella Vita](Bella Vita El Nido Corong Corong) — Италия на пляже с закатом, [Trattoria Altrové](Trattoria Altrove El Nido) — пицца из дровяной печи, кафе на [пляже Лио](Lio Beach El Nido)."
 },
 {
-"id": "coron2",
-"name": "Корон, лагуны",
-"island": "о. Бусуанга, Палаван",
-"ci": "2027-01-09",
-"co": "2027-01-10",
-"nights": 1,
-"coords": [
-11.999,
-120.203
-],
-"photos": [
-"cor_kayangan",
-"cor_twin",
-"cor_barracuda"
-],
-"lede": "Самые красивые озёра страны за один день и вечером корабль в Манилу.",
-"days": [
-[
-"сб 09.01",
-"Паром из Эль-Нидо приходит ~16:00. Ужин, ранний отбой.",
-null
-],
-[
-"вс 10.01",
-"Тур на день: [озеро Каянган](Kayangan Lake Coron), [Twin Lagoon](Twin Lagoon Coron), [Барракуда](Barracuda Lake Coron), ~₱1 800–2 200/чел с обедом. Чемоданы ждут в отеле. В порту быть к 18:30.",
-"₱4 400"
-]
-],
-"hotels": [
-{
-"name": "Rain Haven Lodging House",
-"rating": "Agoda 8,9 (342) · Booking 8,8 (287)",
-"size": "номер делюкс с кондиционером",
-"coords": "12.002740,120.197571",
-"near": "верх города, тихо; до порта на трайсикле",
-"prices": {
-"Booking": 26,
-"Agoda": null,
-"Trip.com": null,
-"Airbnb": null
-},
-"best": 26,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/rain-haven-lodging-house.ru.html?checkin=2027-01-09&checkout=2027-01-10&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"Горячий душ в 8 отзывах, ночью тихо",
-"Можно попросить оставить большие чемоданы на время Эль-Нидо"
-],
-"cons": [
-"До ресторанов 15–20 минут пешком"
-],
-"checks": {
-"hot": "да",
-"wifi": "9,5",
-"ac": "да",
-"clean": "9,0",
-"quiet": "тихо"
-}
-},
-{
-"name": "Nipa Hut Lodging House",
-"rating": "Booking 9,3 (139)",
-"size": "маленький двухместный, завтрак включён",
-"coords": "12.006070,120.200000",
-"near": "у города, тихая улица",
-"prices": {
-"Booking": 28,
-"Agoda": null,
-"Trip.com": null,
-"Airbnb": null
-},
-"best": 28,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/nipa-hut-lodging-house.ru.html?checkin=2027-01-09&checkout=2027-01-10&group_adults=2&no_rooms=1&selected_currency=USD"
-},
-"pros": [
-"Горячая вода в свежем отзыве, завтрак включён, Wi-Fi 10"
-],
-"cons": [
-"Душ и туалет у стандартных номеров, похоже, общие"
-],
-"checks": {
-"hot": "да",
-"wifi": "10",
-"ac": "да",
-"clean": "9,4",
-"quiet": "тихо"
-}
-},
-{
-"name": "Elisha's Guest House",
-"rating": "Booking 8,9 (379)",
+"name": "Placido's Vacation Home",
+"rating": "Booking 9,5 (36)",
 "size": "двухместный с балконом",
-"coords": "11.998065,120.200000",
-"near": "центр, расположение 9,3",
+"coords": "13.501911,120.950120",
+"near": "у города, тихая сторона",
 "prices": {
-"Booking": 35,
+"Booking": 151,
 "Agoda": null,
 "Trip.com": null,
 "Airbnb": null
 },
-"best": 35,
+"best": 151,
 "links": {
-"Booking": "https://www.booking.com/hotel/ph/elishas-guest-house.ru.html?checkin=2027-01-09&checkout=2027-01-10&group_adults=2&no_rooms=1&selected_currency=USD"
+"Booking": "https://www.booking.com/hotel/ph/placidos-vacation-home.ru.html?checkin=2027-01-06&checkout=2027-01-11&group_adults=2&no_rooms=1&selected_currency=USD"
 },
 "pros": [
-"В центре, чистота 9,3, Wi-Fi 9,5"
+"Водонагреватель и хороший напор, чистота 9,6, своё кафе"
 ],
 "cons": [
-"Горячую воду в отзывах не нашёл",
-"Шумноватый район"
+"Дороже на $31"
 ],
 "checks": {
-"hot": "?",
-"wifi": "9,5",
+"hot": "да",
+"wifi": "есть",
 "ac": "да",
-"clean": "9,3",
-"quiet": "—"
+"clean": "9,6",
+"quiet": "тихо"
 }
 }
-],
-"acts": {
-"2027-01": 4400
-},
-"food": "Обед входит в тур. Ужин до корабля — в городе, у порта всё закрывается рано."
+]
 },
 {
 "id": "tagaytay",
@@ -984,29 +865,28 @@ null
 "photos": [
 "tag_taal",
 "tag_park",
-"tag_cross",
-"tag_sky"
+"tag_cross"
 ],
 "acts": {
-"2027-01": 1000
+"2027-01": 100
 },
-"lede": "Прохладный город на гребне над вулканом Тааль: сосны, виды и много европейских ресторанов. Сюда вместо лишних дней в Маниле.",
+"lede": "Прохладный город на гребне над вулканом Тааль: сосны, виды и много европейских ресторанов.",
 "food": "[Antonio's](Antonio's Tagaytay) — известный ресторан с садом, столик бронируйте заранее, [Buon Giorno](Buon Giorno Caffe and Bistro Tagaytay) — Италия с видом на озеро, [Taza Fresh Table](Taza Fresh Table Tagaytay) — средиземноморская кухня.",
 "days": [
 [
 "пн 11.01",
-"Корабль в Маниле в 9:30, к обеду вы в Тагайтае. Закат над озером из [Twin Lakes](Twin Lakes Tagaytay).",
+"Приезд к вечеру. Ужин в [Twin Lakes](Twin Lakes Tagaytay) с видом на озеро.",
 null
 ],
 [
 "вт 12.01",
-"[People's Park in the Sky](People's Park in the Sky Tagaytay) утром, пока нет облаков, потом колесо обозрения в [Sky Ranch](Sky Ranch Tagaytay).",
-"₱600"
+"[People's Park in the Sky](People's Park in the Sky Tagaytay) утром, пока нет облаков.",
+"₱100"
 ],
 [
 "ср 13.01",
-"Работа с видом. Кофе в соснах [Crosswinds](Crosswinds Tagaytay).",
-"₱400"
+"Работа с видом. Прогулка среди сосен в [Crosswinds](Crosswinds Tagaytay).",
+null
 ]
 ],
 "hotels": [
@@ -1042,33 +922,33 @@ null
 }
 },
 {
-"name": "Квартира с видом на Тааль",
-"rating": "Airbnb 4,87 (159)",
+"name": "Люкс с видом на гребень",
+"rating": "Airbnb 4,90 (527)",
 "size": "квартира с кухней",
-"coords": "Wind Residences Tagaytay",
-"near": "Wind Residences, магазины в 2–3 минутах",
+"coords": "Tagaytay Ridge",
+"near": "тихо, до центра несколько минут на машине",
 "prices": {
 "Booking": null,
 "Agoda": null,
 "Trip.com": null,
-"Airbnb": 110
+"Airbnb": 98
 },
-"best": 110,
+"best": 98,
 "links": {
-"Airbnb": "https://www.airbnb.com/rooms/32864698?check_in=2027-01-11&check_out=2027-01-14&adults=2"
+"Airbnb": "https://www.airbnb.com/rooms/14044240?check_in=2027-01-11&check_out=2027-01-14&adults=2"
 },
 "pros": [
-"Горячая вода, бассейн, вид на вулкан, всё пешком"
+"527 отзывов, горячая вода, дешевле на $5"
 ],
 "cons": [
-"Дороже на $7"
+"Без бассейна, рестораны не пешком"
 ],
 "checks": {
 "hot": "да",
 "wifi": "есть",
 "ac": "да",
 "clean": "—",
-"quiet": "—"
+"quiet": "тихо"
 }
 },
 {
@@ -1124,7 +1004,7 @@ null
 "days": [
 [
 "чт 14.01",
-"Из Тагайтая ~2 ч. Прогулка по [Bonifacio High Street](Bonifacio High Street Taguig), вечером каналы в [Venice Grand Canal](Venice Grand Canal Mall Taguig).",
+"Из Тагайтая ~3 ч на автобусе и Grab. Прогулка по [Bonifacio High Street](Bonifacio High Street Taguig).",
 null
 ],
 [
@@ -1134,6 +1014,36 @@ null
 ]
 ],
 "hotels": [
+{
+"name": "Лофт в Fort Victoria",
+"rating": "Airbnb 4,8 (406)",
+"size": "лофт с кухней",
+"coords": "Fort Victoria BGC Taguig",
+"near": "центр BGC, парк Greenway в 5 минутах",
+"prices": {
+"Booking": null,
+"Agoda": null,
+"Trip.com": null,
+"Airbnb": 43
+},
+"best": 43,
+"links": {
+"Airbnb": "https://www.airbnb.com/rooms/18938631?check_in=2027-01-14&check_out=2027-01-15&adults=2"
+},
+"pros": [
+"Горячая вода, бассейн, 406 отзывов"
+],
+"cons": [
+"Интернет до 10 Мбит/с"
+],
+"checks": {
+"hot": "да",
+"wifi": "до 10 Мбит/с",
+"ac": "да",
+"clean": "—",
+"quiet": "—"
+}
+},
 {
 "name": "Uptown BGC у фонтана",
 "rating": "Airbnb 4,96 (307)",
@@ -1154,7 +1064,7 @@ null
 "Горячая вода, бассейн, 307 отзывов"
 ],
 "cons": [
-"Заселение по инструкции хозяина"
+"Дороже на $14"
 ],
 "checks": {
 "hot": "да",
@@ -1184,37 +1094,7 @@ null
 "Горячая вода, бассейн, «всё включено» без доплат"
 ],
 "cons": [
-"Дороже на $5"
-],
-"checks": {
-"hot": "да",
-"wifi": "есть",
-"ac": "да",
-"clean": "—",
-"quiet": "—"
-}
-},
-{
-"name": "Люкс у Uptown Mall",
-"rating": "Airbnb 5,0 (177)",
-"size": "квартира с 1 спальней",
-"coords": "Uptown Mall Bonifacio Global City",
-"near": "несколько минут пешком до Uptown Mall",
-"prices": {
-"Booking": null,
-"Agoda": null,
-"Trip.com": null,
-"Airbnb": 61
-},
-"best": 61,
-"links": {
-"Airbnb": "https://www.airbnb.com/rooms/1161616804833714730?check_in=2027-01-14&check_out=2027-01-15&adults=2"
-},
-"pros": [
-"Рейтинг 5,0 по 177 отзывам, горячая вода, бассейн"
-],
-"cons": [
-"Дороже на $4"
+"Дороже на $19"
 ],
 "checks": {
 "hot": "да",
@@ -1440,10 +1320,27 @@ null
 },
 {
 "id": "l6",
-"date": "вс 03.01",
+"date": "сб 02.01",
+"frm": "Newcoast",
+"to": "Булабог",
+"dur": "~20 мин",
+"start": "",
+"steps": [
+[
+"Электро-трайсикл с чемоданами через остров",
+250
+]
+],
+"note": "Цену назовите до посадки: за весь трайсикл.",
+"src": "",
+"total": 250
+},
+{
+"id": "l7",
+"date": "вт 05.01",
 "frm": "Боракай",
-"to": "Корон",
-"dur": "две ночи на борту",
+"to": "Пуэрто-Галера",
+"dur": "ночь на борту",
 "start": "",
 "steps": [
 [
@@ -1455,152 +1352,94 @@ null
 400
 ],
 [
-"2GO Катиклан → Батангас: 03.01 в 14:00, приход 04.01 в 5:00, туристический класс ₱2 051,55/чел (сайт 2GO)",
-4104
+"2GO Катиклан → Батангас: 05.01 в 23:00, приход 06.01 в 10:00, класс Super Value ₱1 572,98/чел (сайт 2GO)",
+3146
 ],
 [
 "Багаж 2GO: 50 кг на человека бесплатно, ваши 71 кг проходят",
 0
 ],
 [
-"Комната на день в Батангасе: выспаться и помыться до вечера (оценка)",
-1500
-],
-[
 "Терминальный сбор Батангаса ₱90/чел",
 180
 ],
 [
-"Корабль Atienza Батангас → Корон: пн 18:00 → вт ~9:00, из того же порта, ₱1 700/чел",
-3400
+"Скоростной паром Montenegro Батангас → Пуэрто-Галера в 14:00, ₱782/чел (официальный сайт)",
+1564
 ],
 [
-"Багаж Atienza: 25 кг на человека бесплатно, перевес ~21 кг (оценка)",
-600
+"Багаж: норма Montenegro не опубликована — запас",
+200
 ],
 [
-"Сбор порта Корон ~₱20/чел",
-40
+"Экосбор Пуэрто-Галеры ₱120/чел",
+240
 ],
 [
-"Трайсикл от [порта Корон](Port of Coron) до жилья",
-100
+"Трайсикл от [порта Балатеро](Balatero Port Puerto Galera) до жилья",
+150
 ]
 ],
-"note": "Сначала подтвердите понедельничный рейс Atienza: 0928 457 7623 или их Facebook. Если его отменят: из Батангаса автобус в Манилу (~2,5 ч) и самолёт на Корон 05.01.",
-"src": "https://pamasahe.com/routes/batangas-coron-atienza-interisland-ferries-schedule-fares",
-"total": 10524
-},
-{
-"id": "l7",
-"date": "ср 06.01",
-"frm": "Корон",
-"to": "Эль-Нидо",
-"dur": "~3,5 ч",
-"start": "",
-"steps": [
-[
-"Трайсикл до порта",
-100
-],
-[
-"Скоростной паром Atienza в 7:00, ₱2 600/чел (официальный сайт)",
-5200
-],
-[
-"Портовые сборы",
-100
-],
-[
-"Трайсикл от [порта Эль-Нидо](El Nido Port) до жилья у Лио",
-300
-]
-],
-"note": "Берите только маленькие чемоданы, большие оставьте в отеле на Короне. Ещё ходят Montenegro в 6:00 и Phimal в 8:20.",
-"src": "https://atienzainterislandferriesinc.com/schedules/",
-"total": 5700
+"note": "Туристический класс на 2GO дороже на ₱479 с человека (₱2 051,55). Время парома на Пуэрто-Галеру — с сайта бронирования, уточните в порту: в Батангасе у вас 4 часа запаса.",
+"src": "https://montenegrolines.com.ph/search_fares.php?orig=73&dest=65&category=Regular",
+"total": 6080
 },
 {
 "id": "l8",
-"date": "сб 09.01",
-"frm": "Эль-Нидо",
-"to": "Корон",
-"dur": "~3,5 ч",
+"date": "пн 11.01",
+"frm": "Пуэрто-Галера",
+"to": "Тагайтай",
+"dur": "~5 ч",
 "start": "",
 "steps": [
 [
-"Трайсикл до порта",
-300
+"Трайсикл до [порта Балатеро](Balatero Port Puerto Galera)",
+150
 ],
 [
-"Скоростной паром Atienza в 12:30, ₱2 600/чел (официальный сайт)",
-5200
+"Терминальный сбор ₱30/чел",
+60
 ],
 [
-"Портовые сборы",
-100
+"Паром Montenegro Балатеро → Батангас в 13:00, ₱544/чел (официальный сайт)",
+1088
 ],
 [
-"Трайсикл до жилья",
-100
+"Багаж: запас",
+200
+],
+[
+"Такси или Grab из порта Батангаса в Тагайтай, ~1,5 ч (оценка)",
+1500
 ]
 ],
-"note": "В январе рейсы отменяют из-за ветра. Запас — сутки: если 09.01 не пойдёт, дневной паром 10.01 приходит к 16:00, а корабль в Манилу в 20:30.",
-"src": "https://elnidoferry.com/coron-el-nido-schedule/",
-"total": 5700
+"note": "Прямого автобуса из Батангаса в Тагайтай нет. Таксисту в порту называйте цену сразу, не больше ₱1 500.",
+"src": "https://montenegrolines.com.ph/search_fares.php?orig=7&dest=1&category=Regular",
+"total": 2998
 },
 {
 "id": "l9",
-"date": "вс 10.01",
-"frm": "Корон",
-"to": "Тагайтай",
-"dur": "ночь на борту",
-"start": "",
-"steps": [
-[
-"Трайсикл до порта",
-100
-],
-[
-"2GO Корон → Манила: 10.01 в 20:30, приход 11.01 в 9:30, туристический класс ₱3 221,61/чел (сайт 2GO)",
-6444
-],
-[
-"Багаж 2GO: 50 кг на человека бесплатно",
-0
-],
-[
-"Сбор порта Корон",
-40
-],
-[
-"Grab из порта Манилы в Тагайтай с платными дорогами, ~2,5 ч (оценка)",
-3000
-]
-],
-"note": "Следующий рейс 2GO только 17.01, уже после вылета. Если 10.01 отменят из-за шторма: самолёт Корон → Манила, до вылета остаётся 4 дня.",
-"src": "https://travel.2go.com.ph/",
-"total": 9584
-},
-{
-"id": "l10",
 "date": "чт 14.01",
 "frm": "Тагайтай",
 "to": "Манила",
-"dur": "~2 ч",
+"dur": "~3 ч",
 "start": "",
 "steps": [
 [
-"Grab до BGC с платными дорогами (оценка)",
-2500
+"Автобус до Манилы, до ₱250/чел (оценка)",
+500
+],
+[
+"Grab от автовокзала до BGC (оценка)",
+450
 ]
 ],
-"note": "Выезжайте после 10:00, когда спадают пробки.",
+"note": "Выезжайте до 10:00. Grab от двери до двери стоит около ₱2 500.",
 "src": "",
-"total": 2500
+"total": 950
 },
 {
-"id": "l11",
+"id": "l10",
 "date": "пт 15.01",
 "frm": "Манила",
 "to": "аэропорт NAIA",
@@ -1636,16 +1475,8 @@ null
 "https://pamasahe.com/routes/bacolod-dumaguete-mabinay-ceres-liner-bus-schedule-fares"
 ],
 [
-"Atienza Батангас → Корон",
-"https://pamasahe.com/routes/batangas-coron-atienza-interisland-ferries-schedule-fares"
-],
-[
 "Сборы на Катиклане",
 "https://myboracayguide.com/info/caticlan"
-],
-[
-"Эль-Нидо: туры и экосбор ₱400",
-"https://suroy.ph/el-nido-travel-guide/"
 ],
 [
 "Боракай: айленд-хоппинг ₱1 700/чел (2026)",
@@ -1660,24 +1491,8 @@ null
 "https://moneyexchangerate.org/currencyexchange/usd/php/12000"
 ],
 [
-"2GO: рейсы 03.01 и 10.01, цены",
-"https://travel.2go.com.ph/"
-],
-[
-"Atienza: Корон ↔ Эль-Нидо",
-"https://atienzainterislandferriesinc.com/schedules/"
-],
-[
-"Паромы Корон ↔ Эль-Нидо, все компании",
-"https://elnidoferry.com/coron-el-nido-schedule/"
-],
-[
 "Рестораны Боракая",
 "https://myboracayguide.com/info/boracay-food-guide"
-],
-[
-"Рестораны Эль-Нидо",
-"https://girlonazebra.com/restaurants-in-el-nido-palawan/"
 ],
 [
 "Рестораны Тагайтая",
@@ -1686,6 +1501,30 @@ null
 [
 "Европейские рестораны Festive Walk в Илоило",
 "https://www.dailyguardian.com.ph/blog/two-new-authentic-european-dining-destinations-now-open-at-festive-walk-iloilo"
+],
+[
+"2GO: Катиклан → Батангас 05.01",
+"https://travel.2go.com.ph/"
+],
+[
+"Montenegro: Батангас → Пуэрто-Галера",
+"https://montenegrolines.com.ph/search_fares.php?orig=73&dest=65&category=Regular"
+],
+[
+"Montenegro: Пуэрто-Галера → Батангас",
+"https://montenegrolines.com.ph/search_fares.php?orig=7&dest=1&category=Regular"
+],
+[
+"Расписание и сборы Батангас ↔ Пуэрто-Галера",
+"https://pamasahe.com/routes/batangas-puerto-galera-montenegro-shipping-roro-schedule-fares"
+],
+[
+"Батангас → Тагайтай: такси и автобусы",
+"https://www.rome2rio.com/s/Batangas/Tagaytay"
+],
+[
+"Автобусы Манила ↔ Тагайтай",
+"https://bustickets.ph/dltb-manila-to-tagaytay-bus/"
 ]
 ],
 "budget": [
@@ -1697,7 +1536,7 @@ null
 "rows": [
 [
 "Жильё",
-762
+763
 ],
 [
 "Переезды с багажом",
@@ -1728,35 +1567,35 @@ null
 45
 ]
 ],
-"total": 1792,
-"rub": 148736,
+"total": 1793,
+"rub": 148819,
 "limit_rub": 150000
 },
 {
-"label": "Январь 2027",
+"label": "1–15 января 2027",
 "start": "2027-01-01",
 "end": "2027-01-15",
 "days": 15,
 "rows": [
 [
 "Жильё",
-483
+400
 ],
 [
 "Переезды с багажом",
-540
+168
 ],
 [
 "Экскурсии и входные",
-211
+38
 ],
 [
 "Еда на двоих",
-471
+235
 ],
 [
 "Транспорт на месте",
-47
+28
 ],
 [
 "SIM и интернет",
@@ -1767,9 +1606,9 @@ null
 22
 ]
 ],
-"total": 1784,
-"rub": 148072,
-"limit_rub": 150000
+"total": 901,
+"rub": 74783,
+"limit_rub": 75000
 }
 ],
 "pick": {
@@ -1777,9 +1616,8 @@ null
 "bacolod": 0,
 "iloilo": 0,
 "boracay": 0,
-"coron": 0,
-"elnido": 0,
-"coron2": 0,
+"boracay2": 0,
+"galera": 0,
 "tagaytay": 0,
 "manila": 0
 },
@@ -1803,29 +1641,29 @@ null
 ],
 [
 "25.12",
-"Жильё на Боракае на 29.12–03.01, почти всё занято",
-"https://www.airbnb.com/rooms/1009039985033016307?check_in=2026-12-29&check_out=2027-01-03&adults=2"
+"Боракай на Новый год, 29.12–02.01: почти всё занято",
+"https://www.airbnb.com/rooms/1009039985033016307?check_in=2026-12-29&check_out=2027-01-02&adults=2"
 ],
 [
-"25.12",
-"Позвонить в Atienza: рейс Батангас → Корон 04.01 в 18:00, тел. 0928 457 7623",
-"https://www.facebook.com/people/Atienza-Interisland-Ferries-Inc/100063818842564/"
-],
-[
-"25.12",
-"2GO Катиклан → Батангас 03.01 в 14:00 — пик возвращений, мест мало",
-"https://travel.2go.com.ph/"
+"до 27.12",
+"Боракай на 02–05.01",
+"https://www.booking.com/hotel/ph/gracias-inn.ru.html?checkin=2027-01-02&checkout=2027-01-05&group_adults=2&no_rooms=1&selected_currency=USD"
 ],
 [
 "до 28.12",
-"2GO Корон → Манила 10.01 в 20:30",
+"2GO Катиклан → Батангас, 05.01 в 23:00",
 "https://travel.2go.com.ph/"
 ],
 [
-"до 31.12",
-"Паромы Корон ↔ Эль-Нидо 06.01 и 09.01",
-"https://atienzainterislandferriesinc.com/schedules/"
+"до 01.01",
+"Пуэрто-Галера на 06–11.01",
+"https://www.booking.com/hotel/ph/aguada-hills-residence.ru.html?checkin=2027-01-06&checkout=2027-01-11&group_adults=2&no_rooms=1&selected_currency=USD"
+],
+[
+"до 05.01",
+"Тагайтай на 11–14.01",
+"https://www.airbnb.com/rooms/31097576?check_in=2027-01-11&check_out=2027-01-14&adults=2"
 ]
 ],
-"food_note": "Еда: до 26.12 ₱1 000 в день на двоих, до 31.12 ₱1 300, в январе ₱2 000 — с запасом на европейские кафе."
+"food_note": "Еда на двоих: ₱1 000 в день, с 26 по 31.12 ₱1 300. Этого хватает на одно кафе в день, завтраки готовьте сами: кухня есть почти везде."
 };
