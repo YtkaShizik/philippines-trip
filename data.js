@@ -402,7 +402,7 @@ null
 ],
 [
 "ср 30.12",
-"Тихий [пляж Пука](Puka Shell Beach Boracay) на севере острова.",
+"Переезд в Romantic Sunset, 150 м, заселение с 14:00. Потом тихий [пляж Пука](Puka Shell Beach Boracay) на севере острова.",
 null
 ],
 [
@@ -412,7 +412,7 @@ null
 ],
 [
 "пт 01.01",
-"Отдых, работа.",
+"Отдых, работа. Переезд в Danny's Den, 850 м на электро-трайсикле: выезд до 11:00, заселение с 15:00.",
 null
 ],
 [
@@ -423,87 +423,62 @@ null
 ],
 "hotels": [
 {
-"name": "Kingfisher Farm Apartelle",
-"rating": "Airbnb 4,6 (5)",
-"size": "отдельная комната со своей ванной, двухъярусные кровати",
-"coords": "Kingfisher Farm Boracay",
-"near": "Манок-Манок, 10 минут пешком до White Beach",
-"prices": {
-"Booking": null,
-"Agoda": null,
-"Trip.com": null,
-"Airbnb": 156
-},
-"best": 156,
-"links": {
-"Airbnb": "https://www.airbnb.com/rooms/1110785210595191002?check_in=2026-12-28&check_out=2027-01-02&adults=2"
-},
-"pros": [
-"Все пять ночей без переезда, есть кухня и стиральная машина. Гости пишут «чисто» и «тихо»"
-],
-"cons": [
-"Кровати односпальные, гостиная и кухня общие, у хозяев два шпица. Отзывов всего пять"
-],
-"checks": {
-"hot": "да",
-"wifi": "есть",
-"ac": "да",
-"clean": "4,8 из 5",
-"quiet": "тихо"
-}
-},
-{
-"name": "Tara Staycation 2, потом Kingfisher",
-"rating": "Agoda 9,0 (46), Airbnb 4,6 (5)",
-"size": "две ночи в квартире 30 м² с кухней и двуспальной кроватью, три ночи в Kingfisher",
+"name": "Tara, Romantic Sunset, Danny's Den",
+"rating": "9,0 (46), 9,5 (2) и 9,9 (15)",
+"size": "две квартиры с кухней, 30 и 24 м², последняя ночь в студии",
 "coords": "11.948753,121.932085",
-"near": "Tara у Станции 3, 80 м до White Beach",
+"near": "у Станции 3, до White Beach 1–2 минуты пешком",
 "prices": {},
-"best": 154,
+"best": 190,
 "links": {},
 "pros": [
-"Те же деньги, но две ночи у самого пляжа. Гости Tara хвалят горячую воду и быстрый интернет"
+"Дешевле всех, каждое жильё только ваше. Tara и Romantic Sunset в 150 м друг от друга, в Tara хвалят горячую воду и интернет"
 ],
 "cons": [
-"Переезд с чемоданами 30.12"
+"Два переезда: 30.12 на 150 м и 01.01 на 850 м"
 ],
 "checks": {
 "hot": "да",
-"wifi": "быстрый в Tara",
+"wifi": "быстрый",
 "ac": "да",
-"clean": "9,0",
+"clean": "от 8,8",
 "quiet": "—"
 },
 "parts": [
 [
-"Tara 28–30.12, Agoda",
+"Tara Staycation 2, 28–30.12, Agoda",
 60,
 "https://www.agoda.com/partners/partnersearch.aspx?hid=45333678&checkin=2026-12-28&checkout=2026-12-30&adults=2&rooms=1&currency=USD"
 ],
 [
-"Kingfisher 30.12–02.01, Airbnb",
-94,
-"https://www.airbnb.com/rooms/1110785210595191002?check_in=2026-12-30&check_out=2027-01-02&adults=2"
+"Romantic Sunset 30.12–01.01, Booking",
+109,
+"https://www.booking.com/hotel/ph/romantic-sunset-apartment-with-balcony-2-min-walk-to-the-beach.ru.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=2&no_rooms=1&selected_currency=USD"
+],
+[
+"Danny's Den 01–02.01, Booking",
+21,
+"https://www.booking.com/hotel/ph/dannys-den-boracay.ru.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD"
 ]
 ]
 },
 {
 "name": "Romantic Sunset, потом Danny's Den",
 "rating": "Booking 9,5 (2) и 9,9 (15)",
-"size": "четыре ночи в квартире 24 м² с кухней и видом на море, последняя ночь в гестхаусе",
+"size": "четыре ночи в квартире 24 м² с кухней и видом на море, последняя ночь в студии",
 "coords": "11.947563,121.932694",
 "near": "у Станции 3, 2 минуты до пляжа",
 "prices": {},
 "best": 225,
 "links": {},
 "pros": [
-"Своя квартира с балконом, в отзыве хвалят быстрый Wi-Fi и чистоту. В Danny's Den горячий душ"
+"Один переезд. Балкон с видом на море, кровать на двоих, в душе водонагреватель, в отзыве хвалят быстрый Wi-Fi"
 ],
 "cons": [
-"Дороже $200. Про горячую воду в Romantic Sunset не написано, а деньги не возвращают: сначала спросите"
+"У Romantic Sunset всего два отзыва"
 ],
 "checks": {
-"hot": "?",
+"hot": "да",
 "wifi": "быстрый",
 "ac": "да",
 "clean": "8,8",
@@ -521,6 +496,36 @@ null
 "https://www.booking.com/hotel/ph/dannys-den-boracay.ru.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD"
 ]
 ]
+},
+{
+"name": "Boracay Sunset View",
+"rating": "Booking 9,0 (2)",
+"size": "квартира 24 м² с кухней и балконом",
+"coords": "11.947539,121.932759",
+"near": "у Станции 3, 2 минуты до пляжа, тот же дом, что Romantic Sunset",
+"prices": {
+"Booking": 283,
+"Agoda": null,
+"Trip.com": null,
+"Airbnb": null
+},
+"best": 283,
+"links": {
+"Booking": "https://www.booking.com/hotel/ph/boracay-sunset-view-2-min-walk-to-white-beach.ru.html?checkin=2026-12-28&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD"
+},
+"pros": [
+"Все пять ночей без переезда. Двуспальная кровать, в душе водонагреватель"
+],
+"cons": [
+"Дороже на $93, скорость Wi-Fi в отзывах не упоминают, рядом лают собаки"
+],
+"checks": {
+"hot": "да",
+"wifi": "есть",
+"ac": "да",
+"clean": "10",
+"quiet": "—"
+}
 }
 ],
 "acts": {
@@ -528,7 +533,7 @@ null
 "2027-01": 240
 },
 "food": "[Aria Cucina Italiana](Aria Cucina Italiana Boracay) и [Cyma](Cyma Greek Taverna Boracay) в D'Mall — Италия и Греция, [Dos Mestizos](Dos Mestizos Boracay) — паэлья, [Bistro des Amis](Bistro des Amis Boracay) у Станции 3.",
-"hnote": "На Новый год на Agoda и Booking занято 96–98% жилья острова. До оплаты спросите хозяина Kingfisher, что комната только ваша, и какая скорость Wi-Fi: деньги там не возвращают."
+"hnote": "На Новый год на Agoda и Booking занято 96–98% жилья острова, а деньги за эти варианты не возвращают. Romantic Sunset и Sunset View сдаёт Vernice: спросите в чате Booking, можно ли остаться и на ночь 01.01, тогда Danny's Den не нужен. В Danny's Den на фото широкая кровать, а в описании указана односпальная: уточните до оплаты."
 },
 {
 "id": "batangas",
@@ -1344,7 +1349,7 @@ null
 "rows": [
 [
 "Жильё",
-701
+728
 ],
 [
 "Переезды с багажом",
@@ -1375,8 +1380,8 @@ null
 45
 ]
 ],
-"total": 1696,
-"rub": 140768,
+"total": 1723,
+"rub": 143009,
 "limit_rub": 150000
 },
 {
@@ -1387,7 +1392,7 @@ null
 "rows": [
 [
 "Жильё",
-247
+254
 ],
 [
 "Переезды с багажом",
@@ -1414,8 +1419,8 @@ null
 22
 ]
 ],
-"total": 857,
-"rub": 71131,
+"total": 864,
+"rub": 71712,
 "limit_rub": 75000
 }
 ],
@@ -1443,8 +1448,8 @@ null
 "todo": [
 [
 "25.12",
-"Боракай на 28.12–02.01: написать хозяину Kingfisher и забронировать",
-"https://www.airbnb.com/rooms/1110785210595191002?check_in=2026-12-28&check_out=2027-01-02&adults=2"
+"Боракай на 28.12–02.01: забронировать Tara, Romantic Sunset и Danny's Den",
+"https://www.agoda.com/partners/partnersearch.aspx?hid=45333678&checkin=2026-12-28&checkout=2026-12-30&adults=2&rooms=1&currency=USD"
 ],
 [
 "26.12",
