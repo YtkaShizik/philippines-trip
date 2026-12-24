@@ -95,14 +95,14 @@ const wifiText = w => !w || w === "—" ? "" : /^\d+([,.]\d)?$/.test(w) ? `Wi-Fi
 const cap1 = s => s.charAt(0).toUpperCase() + s.slice(1);
 function hotelHTML(h, j, s){
   const c = h.checks || {};
-  const facts = [esc(h.rating.replace(/ · /g, ", ")), esc(h.size), esc(cap1(h.near))];
+  const facts = [esc(h.rating.replace(/ · /g, ", ")), esc(cap1(h.size)), esc(cap1(h.near))];
   facts.push(c.hot === "да" ? `<span class="ok">Горячая вода есть</span>` : c.hot === "слабый" ? `<span class="no">Нагреватель есть, но слабый</span>` : `<span class="no">Горячую воду уточнить у хозяина</span>`);
   const w = wifiText(c.wifi); if (w) facts.push(esc(w));
   const extra = [];
   if (c.clean && c.clean !== "—") extra.push(/\d/.test(c.clean) ? `чистота ${c.clean}` : `чистоту ${c.clean}`);
   if (c.quiet && c.quiet !== "—") extra.push(c.quiet);
   if (extra.length) facts.push(esc(cap1(extra.join(", "))));
-  const plats = ["Booking", "Agoda", "Trip.com", "Airbnb"].filter(p => (h.links || {})[p]).map(p => {
+  const plats = h.parts ? `<b class="both">Вместе $${fmt(h.best)}</b>` + h.parts.map(([n, v, u]) => ext(u, `${n} $${fmt(v)}`, "part")).join("") : ["Booking", "Agoda", "Trip.com", "Airbnb"].filter(p => (h.links || {})[p]).map(p => {
     const v = h.prices[p];
     return ext(h.links[p], v == null ? `${p}: мест нет` : `${p} $${fmt(v)}`, v === h.best ? "best" : "");
   }).join("");
@@ -206,7 +206,7 @@ const TIPS = [
  "В Маниле вызывайте Grab: цена видна заранее.",
  "Носильщику в порту ₱20–50 за чемодан, сумму называйте заранее.",
  "На OceanJet в Илоило сдавайте багаж на каждого отдельно: так перевес дешевле.",
- "Завтраки готовьте сами: кухня есть везде, кроме Корона.",
+ "Завтраки готовьте сами: кухня есть на Боракае, в Батангасе и Маниле.",
  "Снимайте деньги в банкоматах BDO, BPI или Metrobank, комиссия ~₱250. На Короне держите наличные на 3 дня.",
  "На 2GO и Atienza берите с собой паспорта и копии: билеты именные."];
 $("#tips").innerHTML = TIPS.map(t => `<li>${esc(t)}</li>`).join("");

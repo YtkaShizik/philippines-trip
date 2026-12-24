@@ -328,72 +328,11 @@ null
 ],
 [
 "вс 27.12",
-"[Набережная Esplanade](Iloilo River Esplanade) пешком, работа, бассейн. Вечером сборы: автобус утром 28.12.",
+"[Набережная Esplanade](Iloilo River Esplanade) пешком, работа. Вечером сборы: автобус утром 28.12.",
 null
 ]
 ],
 "hotels": [
-{
-"name": "Студия Avida с бассейном",
-"rating": "Airbnb 4,89 (244)",
-"size": "студия с кухней и балконом",
-"coords": "Avida Towers Atria Iloilo",
-"near": "10 минут пешком до набережной, рядом Atria Shops",
-"prices": {
-"Booking": null,
-"Agoda": null,
-"Trip.com": null,
-"Airbnb": 50
-},
-"best": 50,
-"links": {
-"Airbnb": "https://www.airbnb.com/rooms/22978460?check_in=2026-12-26&check_out=2026-12-28&adults=2"
-},
-"pros": [
-"Горячая вода, кухня, бассейн; 244 отзыва",
-"Самый дешёвый: $50 за 2 ночи"
-],
-"cons": [
-"Заезд 26.12: бронируйте сразу"
-],
-"checks": {
-"hot": "да",
-"wifi": "есть",
-"ac": "да",
-"clean": "—",
-"quiet": "—"
-}
-},
-{
-"name": "Avida Tower 3, квартира 1028",
-"rating": "Airbnb 4,95 (38)",
-"size": "студия с кухней и балконом",
-"coords": "Avida Towers Atria Iloilo",
-"near": "10 минут пешком до набережной",
-"prices": {
-"Booking": null,
-"Agoda": null,
-"Trip.com": null,
-"Airbnb": 58
-},
-"best": 58,
-"links": {
-"Airbnb": "https://www.airbnb.com/rooms/1551388611588977789?check_in=2026-12-26&check_out=2026-12-28&adults=2"
-},
-"pros": [
-"Горячая вода, бассейн, рейтинг 4,95"
-],
-"cons": [
-"Дороже на $8"
-],
-"checks": {
-"hot": "да",
-"wifi": "есть",
-"ac": "да",
-"clean": "—",
-"quiet": "—"
-}
-},
 {
 "name": "Hop Inn Hotel Iloilo",
 "rating": "Agoda 9,0 (5 478)",
@@ -414,7 +353,7 @@ null
 "«Много горячей воды», стойка 24/7 — удобно, если паром задержится"
 ],
 "cons": [
-"Номера на дорогу шумные — просите тихий"
+"Номера на дорогу шумные, при заселении просите тихий"
 ],
 "checks": {
 "hot": "да",
@@ -428,7 +367,8 @@ null
 "acts": {
 "2026-12": 0
 },
-"food": "[Carpaccio](Carpaccio by Chef Antonio Consoli Festive Walk Iloilo) — итальянская кухня, [El Rincón de los Sabores](El Rincon de los Sabores Festive Walk Iloilo) — испанская. Обе на улице Festive Walk."
+"food": "[Carpaccio](Carpaccio by Chef Antonio Consoli Festive Walk Iloilo) — итальянская кухня, [El Rincón de los Sabores](El Rincon de los Sabores Festive Walk Iloilo) — испанская. Обе на улице Festive Walk.",
+"chosen": true
 },
 {
 "id": "boracay",
@@ -462,7 +402,7 @@ null
 ],
 [
 "ср 30.12",
-"Тихий [пляж Пука](Puka Shell Beach Boracay), он ближе всего к Newcoast.",
+"Тихий [пляж Пука](Puka Shell Beach Boracay) на севере острова.",
 null
 ],
 [
@@ -472,7 +412,7 @@ null
 ],
 [
 "пт 01.01",
-"Отдых, бассейн, работа.",
+"Отдых, работа.",
 null
 ],
 [
@@ -483,95 +423,104 @@ null
 ],
 "hotels": [
 {
-"name": "Кондоминиум в Newcoast",
-"rating": "Airbnb 5,0 (2)",
-"size": "квартира с кухней и балконом",
-"coords": "Boracay Newcoast",
-"near": "охраняемый курорт на востоке, автобус до D'Mall и пляжа Пука",
+"name": "Kingfisher Farm Apartelle",
+"rating": "Airbnb 4,6 (5)",
+"size": "отдельная комната со своей ванной, двухъярусные кровати",
+"coords": "Kingfisher Farm Boracay",
+"near": "Манок-Манок, 10 минут пешком до White Beach",
 "prices": {
 "Booking": null,
 "Agoda": null,
 "Trip.com": null,
-"Airbnb": 296
+"Airbnb": 156
 },
-"best": 296,
+"best": 156,
 "links": {
-"Airbnb": "https://www.airbnb.com/rooms/1009039985033016307?check_in=2026-12-28&check_out=2027-01-02&adults=2"
+"Airbnb": "https://www.airbnb.com/rooms/1110785210595191002?check_in=2026-12-28&check_out=2027-01-02&adults=2"
 },
 "pros": [
-"Горячая вода, бассейн, своя кухня",
-"Все пять ночей без переезда"
+"Все пять ночей без переезда, есть кухня и стиральная машина. Гости пишут «чисто» и «тихо»"
 ],
 "cons": [
-"До ресторанов White Beach нужен автобус или трайсикл"
+"Кровати односпальные, гостиная и кухня общие, у хозяев два шпица. Отзывов всего пять"
 ],
 "checks": {
 "hot": "да",
 "wifi": "есть",
 "ac": "да",
-"clean": "—",
-"quiet": "—"
+"clean": "4,8 из 5",
+"quiet": "тихо"
 }
 },
 {
-"name": "Boracay Sunset View",
-"rating": "Booking 9,0 (2)",
-"size": "24 м², квартира с кухней и видом на море",
-"coords": "11.947539,121.932759",
-"near": "300 м до White Beach у Станции 3",
-"prices": {
-"Booking": 283,
-"Agoda": null,
-"Trip.com": null,
-"Airbnb": null
-},
-"best": 283,
-"links": {
-"Booking": "https://www.booking.com/hotel/ph/boracay-sunset-view-2-min-walk-to-white-beach.ru.html?checkin=2026-12-28&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD"
-},
+"name": "Tara Staycation 2, потом Kingfisher",
+"rating": "Agoda 9,0 (46), Airbnb 4,6 (5)",
+"size": "две ночи в квартире 30 м² с кухней и двуспальной кроватью, три ночи в Kingfisher",
+"coords": "11.948753,121.932085",
+"near": "Tara у Станции 3, 80 м до White Beach",
+"prices": {},
+"best": 154,
+"links": {},
 "pros": [
-"Рестораны и пляж пешком, дешевле на $13"
+"Те же деньги, но две ночи у самого пляжа. Гости Tara хвалят горячую воду и быстрый интернет"
 ],
 "cons": [
-"Про горячую воду спросите: после подтверждения возврата нет"
+"Переезд с чемоданами 30.12"
+],
+"checks": {
+"hot": "да",
+"wifi": "быстрый в Tara",
+"ac": "да",
+"clean": "9,0",
+"quiet": "—"
+},
+"parts": [
+[
+"Tara 28–30.12, Agoda",
+60,
+"https://www.agoda.com/partners/partnersearch.aspx?hid=45333678&checkin=2026-12-28&checkout=2026-12-30&adults=2&rooms=1&currency=USD"
+],
+[
+"Kingfisher 30.12–02.01, Airbnb",
+94,
+"https://www.airbnb.com/rooms/1110785210595191002?check_in=2026-12-30&check_out=2027-01-02&adults=2"
+]
+]
+},
+{
+"name": "Romantic Sunset, потом Danny's Den",
+"rating": "Booking 9,5 (2) и 9,9 (15)",
+"size": "четыре ночи в квартире 24 м² с кухней и видом на море, последняя ночь в гестхаусе",
+"coords": "11.947563,121.932694",
+"near": "у Станции 3, 2 минуты до пляжа",
+"prices": {},
+"best": 225,
+"links": {},
+"pros": [
+"Своя квартира с балконом, в отзыве хвалят быстрый Wi-Fi и чистоту. В Danny's Den горячий душ"
+],
+"cons": [
+"Дороже $200. Про горячую воду в Romantic Sunset не написано, а деньги не возвращают: сначала спросите"
 ],
 "checks": {
 "hot": "?",
-"wifi": "есть",
+"wifi": "быстрый",
 "ac": "да",
-"clean": "—",
+"clean": "8,8",
 "quiet": "—"
-}
 },
-{
-"name": "Oceanway, 1 спальня",
-"rating": "Airbnb, пока без оценок",
-"size": "квартира с 1 спальней и кухней",
-"coords": "Oceanway Residences Boracay Newcoast",
-"near": "Newcoast, у моря",
-"prices": {
-"Booking": null,
-"Agoda": null,
-"Trip.com": null,
-"Airbnb": 307
-},
-"best": 307,
-"links": {
-"Airbnb": "https://www.airbnb.com/rooms/22798255?check_in=2026-12-28&check_out=2027-01-02&adults=2"
-},
-"pros": [
-"Горячая вода, бассейн, частный пляж, охрана круглосуточно"
+"parts": [
+[
+"Romantic Sunset 28.12–01.01, Booking",
+204,
+"https://www.booking.com/hotel/ph/romantic-sunset-apartment-with-balcony-2-min-walk-to-the-beach.ru.html?checkin=2026-12-28&checkout=2027-01-01&group_adults=2&no_rooms=1&selected_currency=USD"
 ],
-"cons": [
-"Нет ни одного отзыва"
-],
-"checks": {
-"hot": "да",
-"wifi": "есть",
-"ac": "да",
-"clean": "—",
-"quiet": "—"
-}
+[
+"Danny's Den 01–02.01, Booking",
+21,
+"https://www.booking.com/hotel/ph/dannys-den-boracay.ru.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=2&no_rooms=1&selected_currency=USD"
+]
+]
 }
 ],
 "acts": {
@@ -579,7 +528,7 @@ null
 "2027-01": 240
 },
 "food": "[Aria Cucina Italiana](Aria Cucina Italiana Boracay) и [Cyma](Cyma Greek Taverna Boracay) в D'Mall — Италия и Греция, [Dos Mestizos](Dos Mestizos Boracay) — паэлья, [Bistro des Amis](Bistro des Amis Boracay) у Станции 3.",
-"hnote": "На Новый год остров почти распродан: из недорогого осталось только это. Бронируйте сразу."
+"hnote": "На Новый год на Agoda и Booking занято 96–98% жилья острова. До оплаты спросите хозяина Kingfisher, что комната только ваша, и какая скорость Wi-Fi: деньги там не возвращают."
 },
 {
 "id": "batangas",
@@ -1395,7 +1344,7 @@ null
 "rows": [
 [
 "Жильё",
-802
+701
 ],
 [
 "Переезды с багажом",
@@ -1426,8 +1375,8 @@ null
 45
 ]
 ],
-"total": 1797,
-"rub": 149151,
+"total": 1696,
+"rub": 140768,
 "limit_rub": 150000
 },
 {
@@ -1438,7 +1387,7 @@ null
 "rows": [
 [
 "Жильё",
-275
+247
 ],
 [
 "Переезды с багажом",
@@ -1465,8 +1414,8 @@ null
 22
 ]
 ],
-"total": 885,
-"rub": 73455,
+"total": 857,
+"rub": 71131,
 "limit_rub": 75000
 }
 ],
@@ -1494,13 +1443,8 @@ null
 "todo": [
 [
 "25.12",
-"Жильё в Илоило на 26–28.12",
-"https://www.airbnb.com/rooms/22978460?check_in=2026-12-26&check_out=2026-12-28&adults=2"
-],
-[
-"25.12",
-"Боракай на 28.12–02.01: почти всё занято",
-"https://www.airbnb.com/rooms/1009039985033016307?check_in=2026-12-28&check_out=2027-01-02&adults=2"
+"Боракай на 28.12–02.01: написать хозяину Kingfisher и забронировать",
+"https://www.airbnb.com/rooms/1110785210595191002?check_in=2026-12-28&check_out=2027-01-02&adults=2"
 ],
 [
 "26.12",
@@ -1533,5 +1477,5 @@ null
 "https://www.airbnb.com/rooms/33228373?check_in=2027-01-11&check_out=2027-01-15&adults=2"
 ]
 ],
-"food_note": "Еда на двоих: ₱1 000 в день. Этого хватает на одно кафе, завтраки готовьте сами: кухня есть в Илоило, на Боракае, в Батангасе и Маниле."
+"food_note": "Еда на двоих: ₱1 000 в день. Этого хватает на одно кафе, завтраки готовьте сами: кухня есть на Боракае, в Батангасе и Маниле."
 };
