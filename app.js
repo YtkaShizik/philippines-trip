@@ -40,11 +40,10 @@ const LEG = {
   l4:["🚌","Автобус Ceres через Мабинай","выезд ~7:00, в пути ~6 ч"],
   l4b:["⛴","Паром OceanJet","13:00 или 16:00, в пути ~1 ч"],
   l5:["🚌","Автобус Ceres до Катиклана и лодка","выезд 7:00, в пути ~7,5 ч"],
-  l6:["🛺","Электро-трайсикл","днём, ~20 минут"],
-  l7:["🚢","2GO до Батангаса и паром Montenegro","23:00, ночь на борту"],
-  l8:["⛴","Паром Montenegro и такси","13:00, всего ~5 ч"],
-  l9:["🚌","Автобус до Манилы и Grab","выезд до 10:00, ~3 ч"],
-  l10:["✈","Grab до аэропорта","выезд за 4 ч до вылета"]};
+  l6:["🚢","Корабль 2GO","23:00, ночь на борту"],
+  l7:["🚢","Корабль Atienza","18:00, ночь на борту"],
+  l8:["🚢","Корабль 2GO","20:30, ночь на борту"],
+  l9:["✈","Grab до аэропорта","выезд за 4 ч до вылета"]};
 
 const now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
 const dayDiff = s => Math.round((day(s) - today) / 864e5);
@@ -134,7 +133,7 @@ function stopHTML(s, i){
     <summary><span class="n">${i + 1}</span><span><h2>${esc(s.name)}</h2><span class="d">${rng(s.ci, s.co)}, ${nights(s.nights)}</span></span><span class="hn">${esc(hn)}</span><span class="pr">${pr}</span></summary>
     <div class="body">
       <p class="lede">${rich(s.lede)}</p>
-      <div class="photos" style="--n:${photos.length}">${photos.map((k, n) => `<button type="button" data-s="${i}" data-i="${n}" aria-label="Фото: ${esc(CAP[k])}"><img loading="lazy" src="img/${k}.jpg" alt=""><span>${esc(CAP[k])}</span></button>`).join("")}</div>
+      ${photos.length ? `<div class="photos" style="--n:${photos.length}">${photos.map((k, n) => `<button type="button" data-s="${i}" data-i="${n}" aria-label="Фото: ${esc(CAP[k])}"><img loading="lazy" src="img/${k}.jpg" alt=""><span>${esc(CAP[k])}</span></button>`).join("")}</div>` : ""}
       ${days ? `<ul class="days">${days}</ul>` : ""}
       ${s.food && !past ? `<p class="food"><b>Где поесть.</b> ${rich(s.food)}</p>` : ""}
       ${s.stay && !past ? `<p class="stay">${esc(s.stay.name)}: ${esc(s.stay.note)}.</p>` : ""}
@@ -152,7 +151,7 @@ addEventListener("hashchange", () => openTarget(decodeURIComponent(location.hash
 /* ---------- карта: Leaflet грузится, только когда карту открыли ---------- */
 const WAY = [[9.9491,123.3692],[10.10,123.60],[9.880,123.600],[9.800,123.790],[9.5487,123.7737],[9.645,123.850],[9.215,123.515],[9.158,123.4955],[9.215,123.515],[9.3076,123.3087],
  [9.73,122.92],[10.67,122.95],[10.70,122.57],[11.15,122.33],[11.93,121.95],[11.96,121.926],[11.93,121.95],[12.6,121.75],[13.3,121.45],[13.75,121.05],
- [13.52,120.95],[13.75,121.05],[14.1153,120.9621],[14.556,121.053],[14.509,121.019]];
+ [13.62,120.70],[13.50,120.15],[12.60,120.35],[12.20,120.42],[11.999,120.203],[12.20,120.42],[12.60,120.25],[13.55,120.02],[14.30,120.50],[14.61,120.96],[14.5263,121.070],[14.509,121.019]];
 const dMap = $("#d-map");
 dMap.addEventListener("toggle", () => {
   if (!dMap.open || dMap.dataset.done) return; dMap.dataset.done = "1";
@@ -163,7 +162,7 @@ function drawMap(){
   const Lf = window.L, m = Lf.map("map", {scrollWheelZoom:false});
   Lf.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:18, attribution:"© OpenStreetMap"}).addTo(m);
   Lf.polyline(WAY, {color:"#0e6584", weight:3, dashArray:"8 10"}).addTo(m);
-  const pins = [];   // остановки в одном месте (два жилья на Боракае) — одна метка «7, 8»
+  const pins = [];   // остановки в одном месте — одна метка
   S.forEach((s, i) => { const p = pins.find(p => p.at.join() === s.coords.join()); p ? p.st.push([s, i]) : pins.push({at:s.coords, st:[[s, i]]}); });
   pins.forEach(p => { const w = p.st.length > 1 ? 46 : 26;
     Lf.marker(p.at, {title:p.st[0][0].name, icon:Lf.divIcon({className:"", html:`<div class="pin" style="width:${w}px">${p.st.map(x => x[1] + 1).join(", ")}</div>`, iconSize:[w,26], iconAnchor:[w / 2,13]})})
@@ -176,10 +175,12 @@ if (matchMedia("(min-width:1100px)").matches) dMap.open = true;
 const BAGS = [["Большой чемодан 1",25,0],["Большой чемодан 2",25,1],["Маленький чемодан 1",10.5,0],["Маленький чемодан 2",10.5,1]];
 const FERRY = [
   {n:"OceanJet: Бакалод → Илоило", free:10, t:[[10,10],[30,20],[1e9,25]]},
-  {n:"2GO: Катиклан → Батангас", free:50, t:[[1e9,25]], est:1}];
+  {n:"2GO: Катиклан → Батангас", free:50, t:[[1e9,25]], est:1},
+  {n:"Atienza: Батангас → Корон", free:25, t:[[1e9,25]], est:1},
+  {n:"2GO: Корон → Манила", free:50, t:[[1e9,25]], est:1}];
 const kg = w => String(w).replace(".", ",") + " кг";
 const fee = (f, w) => { const x = Math.max(0, w - f.free); return x ? x * f.t.find(([lim]) => x <= lim)[1] : 0; };
-$("#calc").innerHTML = `<p>Укажите вес каждого чемодана и на кого он записан. Нормы OceanJet и 2GO — с сайтов перевозчиков. Цена лишнего килограмма у 2GO — оценка, у Montenegro норма не опубликована.</p>` +
+$("#calc").innerHTML = `<p>Укажите вес каждого чемодана и на кого он записан. Нормы OceanJet и 2GO — с сайтов перевозчиков. Цена лишнего килограмма у 2GO и Atienza — оценка.</p>` +
   BAGS.map(([n, w, p], i) => `<div class="bagrow"><label for="b${i}">${n}</label><output id="o${i}" for="b${i}"></output>
     <select id="p${i}" aria-label="На кого записан: ${n}"><option value="0"${p ? "" : " selected"}>на 1-го</option><option value="1"${p ? " selected" : ""}>на 2-го</option></select>
     <input type="range" id="b${i}" min="0" max="35" step="0.5" value="${w}"></div>`).join("") + `<div class="fees" id="fees"></div>`;
@@ -202,12 +203,12 @@ $("#budget").innerHTML = T.budget.map(b => `<div class="mon"><h3>${esc(b.label)}
   `<p class="rate">Курс: $1 = ₱${String(R.php_usd).replace(".", ",")} = ${fmt(R.rub_usd)} ₽. Жильё посчитано по варианту «Входит в бюджет». Билет домой и страховка не входят. ${esc(T.food_note)}</p>`;
 const TIPS = [
  "Цену трайсикла или лодки договаривайтесь до посадки: за всю машину, с багажом и до какой точки.",
- "В Маниле и Тагайтае вызывайте Grab: цена видна заранее.",
+ "В Маниле вызывайте Grab: цена видна заранее.",
  "Носильщику в порту ₱20–50 за чемодан, сумму называйте заранее.",
  "На OceanJet в Илоило сдавайте багаж на каждого отдельно: так перевес дешевле.",
- "Завтраки готовьте сами: кухня есть почти в каждом жилье.",
- "Снимайте деньги в банкоматах BDO, BPI или Metrobank, комиссия ~₱250. В Пуэрто-Галере держите наличные на 3 дня.",
- "На 2GO берите с собой паспорта и копии: билеты именные."];
+ "Завтраки готовьте сами: кухня есть везде, кроме Корона.",
+ "Снимайте деньги в банкоматах BDO, BPI или Metrobank, комиссия ~₱250. На Короне держите наличные на 3 дня.",
+ "На 2GO и Atienza берите с собой паспорта и копии: билеты именные."];
 $("#tips").innerHTML = TIPS.map(t => `<li>${esc(t)}</li>`).join("");
 fetch("img/credits.json").then(r => r.json()).then(c => {
   $("#sources").innerHTML = `<ul>${T.sources.map(([a, u]) => `<li>${ext(u, esc(a))}</li>`).join("")}</ul>
